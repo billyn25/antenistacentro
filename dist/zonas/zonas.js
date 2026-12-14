@@ -8,6 +8,7 @@ const start=new URLSearchParams(location.search);
 const provinces={madrid:'Madrid',toledo:'Toledo',guadalajara:'Guadalajara'};
 const key=s=>s.normalize('NFD').replace(/\p{Diacritic}/gu,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 const aliases={'san blas canillejas':'san blas','puente de vallecas':'vallecas','villa de vallecas':'vallecas'};
+const localPages={'toledo:ocana':'toledo/ocana/','guadalajara:torija':'guadalajara/torija/','madrid:san blas canillejas':'madrid/san-blas-canillejas/'};
 let data,pending,run=0;
 function load(){
  if(data)return Promise.resolve(data);
@@ -19,7 +20,9 @@ function item([,name,province,level,parent]){
  title.textContent=name;
  hint.textContent=level==='barrio'?parent+' · barrio de Madrid':level==='distrito'?'Madrid capital · distrito':provinces[province]+' · municipio';
  const place=level==='municipio'?name:level==='distrito'?'Madrid · '+name:'Madrid · '+name+' ('+parent+')';
- a.href='../#consulta?'+new URLSearchParams({zona:province,lugar:place});
+ const page=Object.hasOwn(localPages,province+':'+key(name)) ? localPages[province+':'+key(name)] : null;
+ a.href=page||('../#consulta?'+new URLSearchParams({zona:province,lugar:place}));
+ if(page) hint.textContent += ' · ver ficha';
  a.append(title,hint);li.append(a);return li;
 }
 async function search(){
@@ -39,7 +42,7 @@ async function search(){
  const max=16;
  list.replaceChildren(...filtered.slice(0,max).map(x=>item(x.r)));
  status.textContent=filtered.length===0?'Sin coincidencias. Prueba otro nombre o cambia la provincia.':
- filtered.length===1?'1 coincidencia. Elige la localidad para preparar la consulta.':
+ filtered.length===1?'1 coincidencia. Abre la localidad para ver sus opciones.':
  filtered.length>max?`Mostrando ${max} de ${filtered.length}. Escribe más letras para acotar.`:`${filtered.length} coincidencias. Elige tu localidad.`;
 }
 form.hidden=false;
