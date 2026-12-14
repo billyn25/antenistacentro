@@ -22,3 +22,16 @@ document.querySelector('#copy').addEventListener('click',async()=>{
  try{await navigator.clipboard.writeText(summary.value);status.textContent='Resumen copiado.';}catch{summary.select();status.textContent='Texto seleccionado para copiar.';}
 });
 form.hidden=false;
+
+const startHash=location.hash.match(/^#consulta\?(.+)$/);
+if(startHash){
+ const params=new URLSearchParams(startHash[1]);
+ const provinces={madrid:'Madrid',toledo:'Toledo',guadalajara:'Guadalajara'};
+ const zone=params.get('zona'),place=params.get('lugar');
+ if(Object.hasOwn(provinces,zone)){
+  form.elements.zona.value=provinces[zone];
+  if(place)form.elements.pueblo.value=place.slice(0,form.elements.pueblo.maxLength);
+  history.replaceState(null,'','#consulta');
+  document.querySelector('#consulta').scrollIntoView();
+ }
+}
