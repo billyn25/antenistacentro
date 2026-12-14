@@ -1,0 +1,75 @@
+from lxml import html
+from collections import Counter
+from itertools import combinations
+from pathlib import Path
+from urllib.parse import urlsplit
+import json,re
+root=Path('dist')
+files=sorted(root.rglob('*.html'))
+seen=Counter()
+local=json.loads(Path('content/localidades.json').read_text())
+directory=json.loads((root/'zonas/lugares.json').read_text())
+pages={e[5]['url'] for e in directory['entries'] if len(e)==6}
+poster=[]
+for p in files:
+ soup=html.parse(str(p))
+ assert len(soup.xpath('//h1'))==1,p
+ assert len(soup.xpath('//title'))==1,p
+ assert soup.xpath('//meta[@name="robots"]/@content')[0]=='noindex,nofollow',p
+ assert soup.getroot().get('lang')=='es',p
+ assert not soup.xpath('//link[@rel="canonical"]'),p
+ desc=soup.xpath('//meta[@name="description"]/@content')[0]
+ assert 40 <= len(desc) <= 175,(p,len(desc))
+ for field,value in [('title',soup.xpath('normalize-space(//title)')),('desc',desc),('h1',soup.xpath('normalize-space(//h1)'))]:
+  seen[field,value]+=1
+ ids=soup.xpath('//*[@id]/@id')
+ assert len(ids)==len(set(ids)),p
+ for l in soup.xpath('//*[@href or @src]'):
+  u=urlsplit(l.get('href') or l.get('src'))
+  if u.scheme or u.netloc:
+   assert u.scheme=='https', (p,u.geturl())
+   continue
+  target=(root/u.path.lstrip('/')) if u.path.startswith('/') else p.parent/u.path if u.path else p
+  if target.is_dir(): target=target/'index.html'
+  assert target.exists(),(p,target)
+  if u.fragment and '?' not in u.fragment and target.suffix=='.html':
+   assert html.parse(str(target)).xpath('//*[@id=$id]',id=u.fragment),(p,u.geturl())
+ url='/' + str(p.relative_to(root)).removesuffix('index.html')
+ if url in pages:
+  assert soup.xpath('//article//*[@class="local-context"]/p') and len(soup.xpath('//article//*[@class="text-step"]'))==3,p
+  assert soup.xpath('normalize-space(//aside//*[@class="eyebrow"])')=='Disponibilidad por confirmar',p
+  prose=[' '.join(v.text_content().split()) for v in soup.xpath('//main//p[@class="lead"] | //*[@class="local-context" or @class="text-step"]/p')]
+  poster.append((p,prose))
+assert all(v==1 for v in seen.values()),[(k,v) for k,v in seen.items() if v>1]
+prose=[s.casefold() for p,ps in poster for s in ps]
+assert len(prose)==len(set(prose))
+def shingle(ss):
+ words=re.findall(r'\w+', ' '.join(ss).casefold())
+ return set(zip(words,words[1:],words[2:]))
+pairs=[]
+for (pa,a),(pb,b) in combinations(poster,2):
+ sa,sb=shingle(a),shingle(b)
+ score=len(sa&sb)/len(sa|sb)
+ pairs.append((score,str(pa),str(pb)))
+mx=max(pairs)
+assert mx[0]<0.12,mx
+expect={f"/zonas/{r['p']}/{r['slug']}/" for r in local}
+assert pages==expect and len(poster)==len(local)
+counts=Counter((e[2],e[3]) for e in directory['entries'])
+assert counts=={('madrid','municipio'):179,('toledo','municipio'):204,('guadalajara','municipio'):288,('madrid','distrito'):21,('madrid','barrio'):131},counts
+assert not (root/'sitemap.xml').exists()
+assert not list(root.glob('_*'))
+assert (root/'assets/tejado-centro.webp').stat().st_size<110000
+def lum(color):
+ nums=[int(color[i:i+2],16)/255 for i in range(0,6,2)]
+ norm=[v/12.92 if v<=.04045 else ((v+.055)/1.055)**2.4 for v in nums]
+ return sum(a*b for a,b in zip(norm,(.2126,.7152,.0722)))
+ratios={}
+for a,b in [('ffffff','07585a'),('07585a','f2f6f7'),('435969','f2f6f7'),('a54800','f2f6f7'),('182c3a','ffffff')]:
+ x,y=sorted((lum(a),lum(b))); val=(y+.05)/(x+.05)
+ assert val>=4.5,(a,b,val)
+ ratios[f'{a}/{b}']=round(val,2)
+print(f'{len(files)} HTML: metadatos, noindex, enlaces, id, guías y fichas correctos.')
+print(f'{len(poster)} fichas, {len(prose)} párrafos locales sin repetición exacta. Similitud máxima de tríos: {mx[0]:.2%}.')
+print(f'{len(directory["entries"])} entradas territoriales; contrastes comprobados: {ratios}')
+print(Counter(x['p'] for x in local), Counter(x.get('kind','municipio') for x in local))

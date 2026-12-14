@@ -1,0 +1,8 @@
+# SEO y salida del entorno privado
+- Esta edición permanece en un Site privado, con noindex en todas las páginas y sin sitemap público. Ni una ficha local ni una aparición en el buscador son prueba de cobertura.
+- Las rutas de fichas y servicios son estables, con enlaces HTML desde directorio, provincia, servicio y páginas afines. La búsqueda es una comodidad, no el único enlace.
+- Antes de activar publicación: verificar titular, teléfono, condiciones y cobertura por localidad y servicio. No asumir plazos, sedes, testimonios o empresas colaboradoras. Definir si habrá contacto real y el tratamiento de los datos antes de activar envíos.
+- Una vez el propietario confirme dominio y publicación, asignar canonical HTTPS absoluto, propio y sin parámetros a cada ruta indexable; redirigir alternativas en un salto, usar una sola convención de barra final y comprobar 200 en página y 404 en rutas inexistentes. Mantener el prototipo y borradores en noindex.
+- Hacer el sitemap con las rutas autorizadas e indexables (no resultados del buscador, borradores ni anclas); verificar que las fichas tengan enlaces y no competir con otra URL que responda a lo mismo. Conectar Search Console solo en el dominio final con permiso.
+- Seguimiento inicial: distinguir «antenista en [municipio]», «reparación de portero» e «instalación de videoportero» por consulta y página. Publicar fichas con información local y servicio real; no multiplicar por keyword.
+- Las fuentes geográficas del directorio son el INE y los datos abiertos del Ayuntamiento de Madrid. Los ejemplos orientan, no son expedientes de trabajo. La imagen de portada es generada, solo ambientación.

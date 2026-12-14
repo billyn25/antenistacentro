@@ -1,0 +1,609 @@
+[
+  {
+    "p": "madrid",
+    "slug": "san-blas-canillejas",
+    "name": "San Blas-Canillejas",
+    "kind": "distrito",
+    "topic": "garajes",
+    "services": [
+      "camaras",
+      "porteros",
+      "antenas"
+    ],
+    "h": "Cámaras para garajes en San Blas-Canillejas",
+    "desc": "Qué revisar para instalar cámaras en un garaje de San Blas-Canillejas: rampas, accesos y zonas comunes de la comunidad.",
+    "lead": "Una cámara en la rampa y otra en el acceso peatonal no resuelven el mismo problema. Antes de decidir cuántas hacen falta, define qué quieres ver y en qué condiciones.",
+    "local": "Si la comunidad está en Simancas, Rosas o Rejas, indica el barrio además del distrito. «Canillejas» puede referirse al barrio o al distrito entero; conviene identificar cuál es el acceso afectado, sobre todo si una finca tiene entrada por dos calles.",
+    "source": [
+      "Ayuntamiento de Madrid · barrios del distrito",
+      "https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/San-Blas-Canillejas/Informacion-del-distrito/San-Blas-Canillejas/?vgnextchannel=04745e933ecd9010VgnVCM100000d90ca8c0RCRD&vgnextoid=dabb8361bc3c4810VgnVCM2000001f4a900aRCRD"
+    ],
+    "tips": [
+      [
+        "Rampa o puerta peatonal",
+        "Para la rampa, comprueba el efecto de los faros con la puerta abierta y cerrada. En el acceso peatonal, mira si la iluminación cambia al apagarse el portal. Un fotograma de prueba dice más que añadir cámaras sin un objetivo."
+      ],
+      [
+        "Grabador existente",
+        "Si hay señal en directo pero no grabaciones, apunta desde cuándo, en qué canales y si sigue apareciendo la fecha correcta. No reinicies ni formatees el equipo para probar."
+      ],
+      [
+        "Antes de incluirlo en la junta",
+        "Lleva un esquema de los accesos sin datos de vecinos. La AEPD pide acuerdo previo de la junta para instalar cámaras en zonas comunes. El encuadre debe ajustarse al acceso y no a la calle o las propiedades ajenas."
+      ]
+    ],
+    "ask": "Barrio, número de accesos y si ya hay grabador.",
+    "extra": [
+      "AEPD · cámaras en comunidades",
+      "https://www.aepd.es/preguntas-frecuentes/9-comunidades-de-propietarios/FAQ-0910-en-nuestra-comunidad-de-vecinos-hay-camaras-de-videovigilancia-son-legales"
+    ]
+  },
+  {
+    "p": "madrid",
+    "slug": "torrejon-de-ardoz",
+    "name": "Torrejón de Ardoz",
+    "topic": "videoportero con dos entradas",
+    "services": [
+      "videoportero",
+      "porteros",
+      "antenas"
+    ],
+    "h": "Instalación de videoportero en Torrejón de Ardoz",
+    "desc": "Cómo preparar la instalación o cambio de un videoportero en Torrejón de Ardoz, con varios portales o acceso desde la calle y el garaje.",
+    "lead": "Al cambiar un portero de audio por vídeo, la primera decisión no es el modelo de pantalla. Es si la llamada debe llegar desde una entrada o desde varias, y qué puerta abre cada llamada.",
+    "local": "Soto del Henares forma parte del distrito II. Si tu comunidad tiene varios portales en una misma finca, indica el portal y distingue el acceso de la calle de la puerta interior. El nombre del barrio no identifica por sí solo qué placa llama.",
+    "source": [
+      "Ayuntamiento de Torrejón · distritos y movilidad",
+      "https://www.ayto-torrejon.es/sites/default/files/PLAN%20DE%20MOVILIDAD%20URBANA%20SOSTENIBLE%20DE%20TORREJON%20DE%20ARDOZ%20APROB-DEFINITIVA.pdf#page=27"
+    ],
+    "tips": [
+      [
+        "Una placa llama a dos portales",
+        "Antes de sustituir la placa, anota si cada portal tiene numeración propia y si la botonera común llama a todos. El esquema debe incluir también la puerta secundaria si los residentes la usan."
+      ],
+      [
+        "¿Se puede conservar el cable?",
+        "El número de hilos no basta. Hay que identificar el sistema, las derivaciones, la alimentación y la distancia a las viviendas extremas. Una prueba debe incluir al menos un monitor al final de cada ramal relevante."
+      ],
+      [
+        "Qué pedir en la entrega",
+        "Probar llamada, audio, imagen y apertura desde cada entrada. Identificar qué queda común y qué puede renovarse dentro de un piso sin repercutir en los demás."
+      ]
+    ],
+    "ask": "Número de viviendas y portales, accesos y referencia visible de la placa si la tienes."
+  },
+  {
+    "p": "madrid",
+    "slug": "alcala-de-henares",
+    "name": "Alcalá de Henares",
+    "topic": "antena y cable en casco histórico",
+    "services": [
+      "antenas",
+      "videoportero"
+    ],
+    "h": "Antenista en Alcalá de Henares",
+    "desc": "Diagnóstico de antena TDT en Alcalá de Henares y opciones para añadir tomas sin empezar por cable visible en el casco histórico.",
+    "lead": "Si vas a reformar una vivienda y hace falta mover la toma de TV, se puede estudiar la distribución interior antes de pensar en una antena nueva o en abrir un paso por fachada.",
+    "local": "El Ayuntamiento distingue la gestión del recinto histórico. Si la vivienda está en ese ámbito y la propuesta implica elementos visibles en fachada o cubierta, consulta al administrador y a Patrimonio del Ayuntamiento antes de dar por válido el recorrido. No todo Alcalá está sujeto a las mismas condiciones.",
+    "source": [
+      "Ayuntamiento de Alcalá · Patrimonio Histórico",
+      "https://patrimoniohistorico.ayto-alcaladehenares.es/"
+    ],
+    "tips": [
+      [
+        "Antes de cerrar la reforma",
+        "Marca en un croquis las tomas activas, dónde va la nueva y qué registros siguen accesibles. Pide una comprobación de señal en la toma existente antes de desmontarla para tener con qué comparar."
+      ],
+      [
+        "Hay imagen pero algunos canales se cortan",
+        "Compara la nueva toma con otra anterior en el mismo momento. Un conector, un reparto distinto o un tramo nuevo pueden producir fallos sin que haya que actuar en la cubierta."
+      ],
+      [
+        "Instalación colectiva",
+        "Aclara con la comunidad qué parte se puede tocar dentro de la vivienda y cómo se accede a la distribución. Conserva fotos del registro y de su ubicación antes de taparlo."
+      ]
+    ],
+    "ask": "Zona de la vivienda, número de tomas y si es reforma o avería existente."
+  },
+  {
+    "p": "madrid",
+    "slug": "san-sebastian-de-los-reyes",
+    "name": "San Sebastián de los Reyes",
+    "topic": "pantalla y llamada de portero",
+    "services": [
+      "porteros",
+      "videoportero",
+      "camaras"
+    ],
+    "h": "Reparación de porteros en San Sebastián de los Reyes",
+    "desc": "Diagnóstico de portero automático o videoportero en San Sebastián de los Reyes: una vivienda, varios vecinos o toda una entrada.",
+    "lead": "Cuando un portero no llama, conviene separar una vivienda sin timbre de una entrada que ha dejado de llamar a todo el bloque. Ese dato orienta la visita antes de comprar un terminal.",
+    "local": "Dehesa Vieja es uno de los sectores residenciales al norte del casco antiguo. En un aviso de ese sector indica qué portal y qué entrada fallan: que otra placa del entorno funcione no aclara si comparte tu instalación.",
+    "source": [
+      "Ayuntamiento de San Sebastián de los Reyes · descripción del municipio",
+      "https://transparencia.ssreyes.org/web/ayuntamiento-de-san-sebasti%C3%A1n-de-los-reyes/medio-natural"
+    ],
+    "tips": [
+      [
+        "Suena el timbre pero la pantalla queda negra",
+        "Indica si la pantalla se ilumina y si sigue habiendo conversación. Si varios vecinos sin imagen pueden hablar, el fallo no se describe como un corte total del portero."
+      ],
+      [
+        "Una vivienda no recibe llamada",
+        "Comprueba si está activado un modo silencio en ese terminal. Antes de resetearlo, pregunta si otro piso de la misma entrada recibe llamadas normales."
+      ],
+      [
+        "Falla solo el acceso principal",
+        "Prueba, con permiso, una llamada desde la segunda entrada. Explica si también deja de abrir la misma puerta. Es un aviso distinto de «no funciona el monitor»."
+      ]
+    ],
+    "ask": "Entrada, viviendas afectadas, si se oye y si se abre."
+  },
+  {
+    "p": "toledo",
+    "slug": "ocana",
+    "name": "Ocaña",
+    "topic": "señal TDT en varias tomas",
+    "services": [
+      "antenas"
+    ],
+    "h": "Antenista en Ocaña",
+    "desc": "Orientación para avisos de antena y TDT en Ocaña: canales que desaparecen, tomas flojas y señal que falla en varias viviendas.",
+    "lead": "Si unos canales desaparecen pero otros se mantienen, no borres la sintonización para empezar. Comprueba antes qué emisoras fallan y en cuántas tomas ocurre.",
+    "local": "En una vivienda del casco, cerca de la Plaza Mayor, mover el televisor no obliga a pasar cable por fuera. Antes de plantear una salida visible, localiza un registro interior y comprueba si la antigua toma todavía recibe señal.",
+    "source": [
+      "Ayuntamiento de Ocaña · Plaza Mayor",
+      "https://ocana.es/que-ver/001-plaza-mayor"
+    ],
+    "tips": [
+      [
+        "Una toma pierde canales",
+        "Prueba el mismo televisor en otra toma conocida y, si lo tienes, otro cable corto. Así se distingue un problema de la toma de uno del propio televisor sin entrar en la cubierta."
+      ],
+      [
+        "No se ve una emisora autonómica",
+        "Anota el nombre exacto de la emisora que falta y otras que se mantienen. Ver bien los canales nacionales no demuestra que llegue igual cualquier señal regional. No se elige un canal a mano sin verificar el punto de recepción."
+      ],
+      [
+        "La comunidad entera lo nota",
+        "Anota si empezó después de una obra, un apagón o sin cambio aparente. El técnico puede comparar llegada a cabecera y salida hacia el reparto en vez de sustituir módulos a prueba."
+      ]
+    ],
+    "ask": "Calle o zona, canal de ejemplo y número de tomas o viviendas afectadas (no hace falta la dirección completa)."
+  },
+  {
+    "p": "toledo",
+    "slug": "illescas",
+    "name": "Illescas",
+    "topic": "videoportero de chalet",
+    "services": [
+      "videoportero",
+      "porteros",
+      "alarmas"
+    ],
+    "h": "Instalación de videoportero en Illescas",
+    "desc": "Videoporteros para viviendas en Illescas: sustituir un timbre o portero, calcular el recorrido al acceso y comprobar si se puede conservar cable.",
+    "lead": "Si el acceso está en la cancela y el monitor va dentro, importa más el recorrido real entre ambos que la distancia medida en línea recta. No todos los cables de timbre sirven al pasar a vídeo.",
+    "local": "Si la vivienda está en el Señorío de Illescas, concreta si el portero a renovar es el de la cancela del chalet o el de una entrada comunitaria. Una misma dirección de urbanización puede tener los dos tipos de acceso y la intervención no afecta a los mismos propietarios.",
+    "source": [
+      "Illescas al Día · urbanización del Señorío",
+      "https://illescasaldia.com/illescas/sociedad/primera-piedra-de-la-iglesia-de-la-urbanizacion-del-senorio-de-illescas/"
+    ],
+    "tips": [
+      [
+        "Instalación desde cero",
+        "Describe dónde está la cancela, dónde verás la llamada y si hay un conducto libre. Si quieres abrir dos elementos distintos, aclara cuál es peatonal y cuál es el acceso de vehículos."
+      ],
+      [
+        "Sustituir timbre o portero",
+        "Fotografía la referencia visible y apunta por dónde entra el cable. No desmontes el abrepuertas ni midas circuitos con tensión. La revisión determina qué alimentación y qué cable se pueden reutilizar."
+      ],
+      [
+        "Si la puerta abre unas veces y otras no",
+        "Prueba primero si el problema depende de que la hoja esté presionada o mal alineada. Conviene distinguir un cerradero que se atasca de un fallo del videoportero."
+      ]
+    ],
+    "ask": "Tipo de vivienda, distancia aproximada a la cancela y si el equipo actual da audio o imagen."
+  },
+  {
+    "p": "toledo",
+    "slug": "talavera-de-la-reina",
+    "name": "Talavera de la Reina",
+    "topic": "alarma para local",
+    "services": [
+      "alarmas",
+      "camaras"
+    ],
+    "h": "Alarmas para locales en Talavera de la Reina",
+    "desc": "Prepara la instalación o revisión de una alarma para un local en Talavera de la Reina: accesos, horarios y zonas de uso.",
+    "lead": "Antes de elegir sensores, conviene dibujar por dónde entra el personal cuando el local está cerrado, por dónde entra mercancía y qué zonas deben seguir protegidas.",
+    "local": "El casco antiguo es un conjunto histórico. Si el aviso es en ese ámbito y el presupuesto contempla una sirena exterior o cable visible, comprueba antes con Urbanismo si la ubicación propuesta requiere autorización. Una sirena interior y una exterior no plantean lo mismo.",
+    "source": [
+      "Ayuntamiento de Talavera · normativa y catálogos",
+      "https://urbanismo.talavera.es/normativa-y-catalogos/"
+    ],
+    "tips": [
+      [
+        "Separar tienda y almacén",
+        "Indica si alguien trabaja en el almacén mientras se cierra al público. Una zona independiente evita que el personal termine desconectando la protección de toda la tienda para entrar atrás."
+      ],
+      [
+        "Falsos avisos al cerrar",
+        "Anota la zona que avisa, si la persiana queda totalmente cerrada y si coincide con climatización o movimiento interior. No desactives la detección como solución permanente."
+      ],
+      [
+        "Presupuesto comparable",
+        "Pide que quede por escrito qué equipos se incluyen, si hay mantenimiento, qué ocurre con los avisos y si se propone una cuota. No hace falta enviar claves por formulario."
+      ]
+    ],
+    "ask": "Tipo de local, accesos y si se trata de instalación nueva o de una alarma que ya falla."
+  },
+  {
+    "p": "toledo",
+    "slug": "torrijos",
+    "name": "Torrijos",
+    "topic": "televisión en comunidades",
+    "services": [
+      "antenas",
+      "porteros"
+    ],
+    "h": "Reparación de antenas colectivas en Torrijos",
+    "desc": "Qué anotar si falla la TDT en una comunidad de Torrijos: canales, escaleras y puntos de la red afectados.",
+    "lead": "Si falla una sola escalera y las demás ven los mismos canales, informa primero de esa separación. Se puede comprobar la distribución por ramales antes de orientar o sustituir una antena en el tejado.",
+    "local": "Si el aviso es en el entorno de la estación de Torrijos, indicar solo «junto a la estación» puede ser insuficiente para un administrador que lleva varios bloques. Identifica el portal y si comparte la sala de antenas con otra entrada; el punto de referencia sirve para ubicar, no para diagnosticar la señal.",
+    "source": [
+      "Agenda municipal de Torrijos · estación y otros lugares",
+      "https://agendat.torrijos.es/turismo/monumentos/monumentos/"
+    ],
+    "tips": [
+      [
+        "Cuadro de afectados",
+        "Anota para cada portal un ejemplo de piso que ve bien y otro que no. No necesitas nombres de residentes. Si solo falla una rama, el vecino que sí ve los canales es una referencia útil."
+      ],
+      [
+        "Después de una reforma",
+        "Distingue una obra en cubierta de una intervención en un cuarto común o en un registro de planta. El lugar donde se actuó ayuda a elegir en qué orden comprobar la red."
+      ],
+      [
+        "Al terminar",
+        "Pedid verificar el mismo canal de referencia en la escalera afectada y en una toma que estaba bien. Una prueba en el cuarto técnico no sustituye la comprobación en vivienda."
+      ]
+    ],
+    "ask": "Portal o escaleras afectadas, ejemplo de canal y desde cuándo pasa."
+  },
+  {
+    "p": "guadalajara",
+    "slug": "torija",
+    "name": "Torija",
+    "topic": "cámaras en fincas sin internet fijo",
+    "services": [
+      "camaras",
+      "antenas",
+      "alarmas"
+    ],
+    "h": "Cámaras para fincas en Torija",
+    "desc": "Qué comprobar para una cámara en una finca de Torija o Rebollosa de Hita sin wifi o corriente: grabar, ver en directo y autonomía.",
+    "lead": "Una cámara puede grabar sin internet fijo, pero para ver la imagen desde fuera necesita una conexión disponible allí. Son dos encargos distintos y conviene elegir cuál importa más.",
+    "local": "Torija incluye Rebollosa de Hita. Si el aviso es en la pedanía o en una finca fuera del casco, indica el núcleo y qué parte de la finca quieres cubrir. La conexión que funciona en el pueblo no prueba que funcione en el tejado o el poste desde el que quieres vigilar.",
+    "source": [
+      "Diputación de Guadalajara · municipio de Torija",
+      "https://www.dguadalajara.es/web/guest/content-detail/-/journal_content/56_INSTANCE_bE0I/10128/60645"
+    ],
+    "tips": [
+      [
+        "Grabar aunque falle la conexión",
+        "Si solo necesitas recuperar grabaciones tras una incidencia, valora grabación local. Si además quieres recibir avisos o ver en directo, pide una prueba de señal móvil donde irá el equipo."
+      ],
+      [
+        "Si tampoco hay corriente",
+        "Define si necesitas grabar de continuo o por evento. Sombra y autonomía cambian la elección; no se debe dar por hecho que un pequeño panel solar cubre grabación continua."
+      ],
+      [
+        "Si el aviso es de TDT",
+        "Indica si falla una toma o todo el edificio, y si hay canales que se mantienen. La medición debe hacerse en el inmueble; no uses el resultado de la finca vecina como prueba."
+      ]
+    ],
+    "ask": "Ubicación aproximada, corriente, si hay señal móvil y si quieres avisos en directo."
+  },
+  {
+    "p": "guadalajara",
+    "slug": "el-casar",
+    "name": "El Casar",
+    "topic": "videoportero de puerta exterior",
+    "services": [
+      "videoportero",
+      "porteros",
+      "camaras"
+    ],
+    "h": "Videoporteros para viviendas en El Casar",
+    "desc": "Instalación o sustitución de videoportero en El Casar, Guadalajara: distancia al portón, placa exterior y monitor de vivienda.",
+    "lead": "Si la placa exterior está lejos de la vivienda, comprueba dónde se aplicará la apertura y cómo llegará la señal. Un aviso al móvil no sustituye la comprobación de llamada y apertura en el acceso.",
+    "local": "El Casar cuenta con casco y varias urbanizaciones. Indica expresamente en qué núcleo o urbanización está la puerta y si quieres actuar en el acceso común o en el de tu parcela. No son dos nombres para el mismo circuito.",
+    "source": [
+      "Ayuntamiento de El Casar · urbanizaciones y polígono",
+      "https://elcasar.es/noticias/reuni%C3%B3n-entre-ayuntamiento-urbanizaciones-y-pol%C3%ADgono-industrial-de-el-casar"
+    ],
+    "tips": [
+      [
+        "Portón y puerta son dos cosas",
+        "Aclara si solo se abre la puerta peatonal o si quieres gestionar también vehículos. Identifica qué control de acceso seguirá funcionando por separado."
+      ],
+      [
+        "La placa queda a la intemperie",
+        "Explica si recibe lluvia directa o contraluz a la hora habitual de entrada. Antes de elegir debe comprobarse si se distingue un rostro y si la voz se oye con el ruido real de la calle."
+      ],
+      [
+        "Notificaciones al teléfono",
+        "Diferencia una llamada que no llega al monitor de una que solo falla en la app. Para la app, comprueba primero si el monitor sigue conectado y si el teléfono recibe sus notificaciones, sin compartir credenciales."
+      ]
+    ],
+    "ask": "Núcleo o urbanización, tipo de puerta y si necesitas llamada al monitor, al móvil o a ambos."
+  },
+  {
+    "p": "guadalajara",
+    "slug": "azuqueca-de-henares",
+    "name": "Azuqueca de Henares",
+    "topic": "alarma en nave con turnos",
+    "services": [
+      "alarmas",
+      "camaras"
+    ],
+    "h": "Alarmas para naves en Azuqueca de Henares",
+    "desc": "Revisión e instalación de alarmas para locales y naves en Azuqueca: horarios, cierres, muelles y verificación de avisos.",
+    "lead": "Una alarma para una nave con varios turnos tiene que funcionar sin obligar a desarmar todo el edificio en cada entrega. Antes de presupuestar, separa los accesos por uso y por horario.",
+    "local": "Si la nave está en Miralcampo, indica el polígono y aclara si el aviso viene del acceso de personal o de una entrada de carga. El nombre de la empresa por sí solo no explica si las dos entradas tienen horarios o zonas de alarma independientes.",
+    "source": [
+      "BOE · ubicación del polígono de Miralcampo en Azuqueca",
+      "https://boe.es/diario_boe/txt.php?id=BOE-B-2025-20589&lang=es"
+    ],
+    "tips": [
+      [
+        "Carga fuera del horario de oficina",
+        "Indica qué entradas usa el último turno y si oficina y nave se cierran a horas distintas. Una prueba de entrega debería incluir un ciclo real de cierre, no solo la sirena."
+      ],
+      [
+        "El aviso se repite al cerrar el muelle",
+        "Identifica qué zona indica el teclado y si la puerta llega al cierre completo. Una mala alineación, un contacto inestable o un procedimiento de cierre distinto requieren comprobaciones diferentes."
+      ],
+      [
+        "Si hay cámaras de apoyo",
+        "Aclara si su función es verificar un aviso o grabar todo el tránsito. Pide que el presupuesto distinga almacenamiento, mantenimiento y gestión de avisos."
+      ]
+    ],
+    "ask": "Polígono, accesos, turnos y zona que da el aviso, sin compartir códigos."
+  },
+  {
+    "p": "guadalajara",
+    "slug": "cabanillas-del-campo",
+    "name": "Cabanillas del Campo",
+    "topic": "CCTV de accesos industriales",
+    "services": [
+      "camaras",
+      "alarmas"
+    ],
+    "h": "Videovigilancia en Cabanillas del Campo",
+    "desc": "Cámaras para naves y comercios de Cabanillas del Campo: acceso, muelle y comprobación de imágenes de día y de noche.",
+    "lead": "Para una nave, ver que ha entrado alguien y poder revisar el detalle del acceso no son el mismo objetivo. Acuerda antes qué necesita quedar visible en cada punto.",
+    "local": "Cantos Blancos agrupa dos polígonos y Medina y Mendoza es su eje. En una consulta distingue la entrada principal de la calle y un acceso lateral o de muelle. Sirve para preparar la visita mejor que pedir simplemente «cámaras para todo el polígono».",
+    "source": [
+      "Ayuntamiento de Cabanillas · Cantos Blancos",
+      "https://aytocabanillas.org/el-ayuntamiento-invertira-mas-de-750-000-euros-en-la-reforma-de-la-calle-medina-y-mendoza-el-eje-principal-de-cantos-blancos/"
+    ],
+    "tips": [
+      [
+        "Qué imagen necesitas recuperar",
+        "Define si hace falta comprobar llegada a barrera, paso por puerta o movimiento en la zona de carga. Pide una muestra en condiciones reales de movimiento y luz."
+      ],
+      [
+        "Cableado y red existentes",
+        "Indica si tienes grabador y si las cámaras actuales se conectan por red o coaxial. Que el cable esté canalizado no significa que el equipo sea compatible con los nuevos puntos."
+      ],
+      [
+        "Comprobación de entrega",
+        "Pide verificar hora, reproducción de un evento y exportación de un clip de prueba. Define quién tendrá acceso a la grabación; no compartas usuarios o contraseñas en la consulta."
+      ]
+    ],
+    "ask": "Accesos, tipo de imagen que necesitas y si ya hay grabador o instalación."
+  },
+  {
+    "p": "madrid",
+    "slug": "getafe",
+    "name": "Getafe",
+    "topic": "alcance de alarma en vivienda",
+    "services": [
+      "alarmas",
+      "videoportero"
+    ],
+    "h": "Alarmas para viviendas en Getafe",
+    "desc": "Qué preparar para instalar o revisar una alarma en Getafe: puertas, zonas de paso y uso nocturno.",
+    "lead": "En una alarma para vivienda, proteger el acceso sin bloquear el movimiento de las personas dentro es una decisión de uso, no de catálogo.",
+    "local": "Sector III es una de las zonas que describe el Ayuntamiento de Getafe. Si tu aviso procede de allí, indica el tipo de acceso real: entrada desde calle, patio, plaza en garaje o portal. El barrio no basta para asumir que la vivienda es de un tipo concreto.",
+    "source": [
+      "Ayuntamiento de Getafe · Sector III",
+      "https://getafe.es/la-ciudad/poblacion/sector-iii/"
+    ],
+    "tips": [
+      [
+        "Protección que se pueda usar por la noche",
+        "Explica por dónde deben poder pasar los residentes con la alarma activada. La comprobación de entrega debe incluir ese recorrido normal, además de armar y desarmar."
+      ],
+      [
+        "Si cambiaste una ventana o una puerta",
+        "Indica si el aviso empezó después de una obra en esa abertura. No muevas sensores ni imanes hasta que se compruebe la causa."
+      ],
+      [
+        "Alarma y videoportero",
+        "Aclara si quieres recibir avisos por separado. Un videoportero para conversar y abrir no sustituye a un sistema de intrusión."
+      ]
+    ],
+    "ask": "Barrio, accesos y si necesitas protección nocturna o revisar un equipo existente."
+  },
+  {
+    "p": "toledo",
+    "slug": "toledo",
+    "name": "Toledo",
+    "topic": "cambio de telefonillos en comunidad",
+    "services": [
+      "porteros",
+      "videoportero",
+      "antenas"
+    ],
+    "h": "Porteros automáticos y videoporteros en Toledo",
+    "desc": "Reparación y sustitución de porteros automáticos en Toledo: terminales de vivienda, portales y paso de audio a vídeo.",
+    "lead": "En una comunidad con telefonillos de distintos años, comprar otro con el mismo aspecto no asegura que funcione. Hay que reconocer el sistema y qué viviendas comparten la alimentación.",
+    "local": "En Santa María de Benquerencia (el Polígono), identifica si se trata de un portal de viviendas o de un acceso a un local. Indica la entrada y si hay una placa común y otra por bloque: decir «en el Polígono» no permite deducir dónde falla la llamada.",
+    "source": [
+      "Ayuntamiento de Toledo · distrito de Benquerencia",
+      "https://www.toledo.es/servicios-municipales/oficinas-de-atencion-al-ciudadano/benquerencia/"
+    ],
+    "tips": [
+      [
+        "Viviendas con modelos diferentes",
+        "Haz una foto de la referencia visible del terminal que falla y pregunta al administrador si existe una intervención anterior documentada. Que dos terminales se parezcan no confirma su compatibilidad."
+      ],
+      [
+        "Cambiar a vídeo por fases",
+        "Decidid qué portales participan y si se mantendrán terminales de audio en alguna vivienda. La compatibilidad debe comprobarse en el sistema concreto antes de aprobar esa solución."
+      ],
+      [
+        "El abrepuertas no responde desde una sola vivienda",
+        "Anota si otros vecinos abren esa misma puerta. Una prueba cruzada evita confundir un problema del pulsador interior con otro de la cerradura común."
+      ]
+    ],
+    "ask": "Barrio, portal, modelos visibles y si es una avería o un cambio acordado por la junta."
+  },
+  {
+    "p": "madrid",
+    "slug": "puente-de-vallecas",
+    "name": "Puente de Vallecas",
+    "kind": "distrito",
+    "topic": "audio del portero colectivo",
+    "services": [
+      "porteros",
+      "antenas"
+    ],
+    "h": "Reparación de porteros automáticos en Puente de Vallecas",
+    "desc": "Comprueba llamada, audio y apertura de un portero automático en Puente de Vallecas. Orientación para averías de comunidad.",
+    "lead": "Si la calle oye al vecino pero el vecino no oye la calle, decir solo «no se oye» provoca pruebas innecesarias. Indica qué lado ha perdido el audio y desde qué placa ocurre.",
+    "local": "Numancia, Entrevías y Palomeras son barrios de Puente de Vallecas, no de Villa de Vallecas. Si preparas un aviso para un administrador con varios edificios, añade el barrio y distingue si las llamadas que fallan salen de una sola entrada.",
+    "source": [
+      "Ayuntamiento de Madrid · mapa de Puente de Vallecas",
+      "https://www.madrid.es/UnidadesDescentralizadas/UDCEstadistica/Nuevaweb/Territorio%2C%20Clima%20y%20Medio%20Ambiente/Territorio/Mapas%20de%20dist%20y%20bar/13%20-%20Puente%20de%20Vallecas/Distrito13PuenteVallecas.pdf#page=1"
+    ],
+    "tips": [
+      [
+        "Solo se pierde la conversación en un sentido",
+        "Anota quién oye a quién. Si el resto del edificio oye bien, interesa conocer el modelo del terminal de la vivienda; si nadie oye desde la misma entrada, la prueba debe empezar por la parte común."
+      ],
+      [
+        "La placa devuelve llamada pero el vecino no la oye",
+        "Pregunta si oye el aviso desde más de un pulsador, cuando exista más de un acceso. La confirmación en la calle y el timbre dentro son señales distintas."
+      ],
+      [
+        "Antes de reemplazar el telefonillo",
+        "Mantén la referencia del equipo existente. Un terminal que se anuncia como compatible no sirve necesariamente en una instalación digital o de otra familia."
+      ]
+    ],
+    "ask": "Barrio, entrada desde la que llamas, quién oye a quién y cuántas viviendas fallan."
+  },
+  {
+    "p": "madrid",
+    "slug": "chinchon",
+    "name": "Chinchón",
+    "topic": "placa de videoportero en fachada",
+    "services": [
+      "videoportero",
+      "porteros"
+    ],
+    "h": "Instalación de videoportero en Chinchón",
+    "desc": "Qué preparar si quieres instalar videoportero en Chinchón: hueco de la placa, recorrido interior y prueba del acceso en fachada.",
+    "lead": "Cuando se cambia la placa de un portero, importa tanto dónde cabe el equipo como si se distingue al visitante. Conviene definir el hueco, la luz y el recorrido del cable antes de proponer una instalación exterior nueva.",
+    "local": "La Plaza Mayor de Chinchón tiene soportales y balcones. Si tu acceso está bajo un soportal o en una fachada del entorno histórico, pide comprobar contraluz y visibilidad sin suponer que se puede ampliar el hueco o pasar cable por fuera. Las condiciones de la fachada se consultan con el Ayuntamiento cuando proceda.",
+    "source": [
+      "Ayuntamiento de Chinchón · entorno histórico y Plaza Mayor",
+      "https://www.ciudad-chinchon.com/turismo/conoce-chinchon/lugares-interes/edificios-historico-artisticos.php"
+    ],
+    "tips": [
+      [
+        "Luz exterior frente a una entrada en sombra",
+        "Al valorar el emplazamiento, pide una prueba mirando hacia la calle en una hora de luz fuerte. No es lo mismo ver el contorno del visitante que distinguir la cara bajo un soportal."
+      ],
+      [
+        "El hueco actual es estrecho",
+        "Anota sus medidas visibles, sin retirar la placa. Una pieza de adaptación puede ser una opción, pero hay que revisar profundidad, anclaje y recorrido interior antes de decidirlo."
+      ],
+      [
+        "Conservar u ocultar el paso de cable",
+        "Identifica en casa dónde termina el tubo, si se conoce. Si la caja antigua se queda como paso, debe quedar accesible para averías."
+      ]
+    ],
+    "ask": "Tipo de acceso, si hay placa anterior y si la entrada está en un porche o bajo un soportal."
+  },
+  {
+    "p": "toledo",
+    "slug": "sesena",
+    "name": "Seseña",
+    "topic": "TDT intermitente por portal",
+    "services": [
+      "antenas",
+      "porteros"
+    ],
+    "h": "Antenista en Seseña: averías de TDT por portal",
+    "desc": "Diagnóstico de TDT en Seseña, Seseña Nuevo o El Quiñón: localiza si la avería afecta al inmueble, portal, bloque o toma.",
+    "lead": "En un residencial no basta con saber que dos vecinos pierden canales. Si viven en bloques distintos, pueden tener cabeceras separadas; si están en la misma columna, conviene revisar qué distribución comparten.",
+    "local": "Seseña tiene varios núcleos, entre ellos Seseña, Seseña Nuevo y El Quiñón. Nombra el núcleo al preparar el aviso y añade qué bloques o escaleras están afectados. La misma referencia a una urbanización no acredita que los equipos sean comunes.",
+    "source": [
+      "Ayuntamiento de Seseña · interconexión de núcleos",
+      "https://ayto-sesena.org/documentos/PROYECTO_CARRIL_BICI_INTERCONEXI%C3%93N_NUCLEOS_SESE%C3%91A.pdf#page=1"
+    ],
+    "tips": [
+      [
+        "Falla ciertos días o a una hora concreta",
+        "Anota dos episodios con hora y un canal de ejemplo. Si es intermitente, conviene dejar claro si en otra vivienda se corta en el mismo momento en vez de juntar avisos sin fecha."
+      ],
+      [
+        "Se congela la imagen con todos los televisores nuevos",
+        "Compara una toma conocida de señal estable y una afectada. Estrenar un aparato no arregla una distribución que ya perdía calidad."
+      ],
+      [
+        "¿Hay varias salas de antenas?",
+        "Antes de desplazar al técnico, el administrador puede señalar qué edificio o llave da acceso a la instalación correspondiente. No publiques llaves, códigos ni datos de los vecinos."
+      ]
+    ],
+    "ask": "Núcleo, número de bloques o escaleras y si se pierde la señal siempre o solo a ciertas horas."
+  },
+  {
+    "p": "guadalajara",
+    "slug": "guadalajara",
+    "name": "Guadalajara",
+    "topic": "videoportero por fases en comunidades",
+    "services": [
+      "videoportero",
+      "porteros",
+      "camaras"
+    ],
+    "h": "Instalación y cambio de videoportero en Guadalajara capital",
+    "desc": "Prepara un cambio de videoportero en Guadalajara: fases, portales, lectores y pruebas por vivienda.",
+    "lead": "Si una comunidad quiere renovar el portero por fases, necesita saber qué equipos convivirán mientras dura el cambio y qué puertas deben seguir operativas.",
+    "local": "El Ayuntamiento distingue el casco histórico y los barrios colindantes en su planificación. En una finca del ámbito histórico, separa en la consulta el cambio de placa a pie de calle del trabajo dentro del portal: si se propone modificar fachada, puede requerir una comprobación urbanística previa.",
+    "source": [
+      "Ayuntamiento de Guadalajara · planeamiento del casco histórico y barrios colindantes",
+      "https://drive.guadalajara.es/datos/Obras_urbanismo/2026_-_PERIM-Casco-Historico-y-barrios-colindantes/"
+    ],
+    "tips": [
+      [
+        "Última vivienda y llamada de prueba",
+        "Si la instalación tiene varios bloques, acuerda una vivienda de prueba junto a la entrada y otra alejada. Pide verificar comunicación y apertura durante la fase en la que conviven terminales distintos."
+      ],
+      [
+        "Acceso mediante llave o lector",
+        "Si se mantiene un lector de acceso, distingue qué abre por credencial y qué abre por llamada de videoportero. Una placa nueva no debería dar por hecho que las credenciales existentes son compatibles."
+      ],
+      [
+        "Dejar un aviso claro al vecindario",
+        "Separa qué se hace en zona común, qué necesita acceso a viviendas y en qué momento se comprueba la recepción de llamadas. El parte puede montarse sin publicar teléfonos personales."
+      ]
+    ],
+    "ask": "Número de viviendas, entradas y qué sistema de apertura debe seguir funcionando."
+  }
+]
