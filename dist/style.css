@@ -7,3 +7,18 @@
 @media(max-width:640px){.head{display:block;padding-top:.48rem}.head nav{gap:1.18rem}.head nav a{font-size:.9rem}.hero-layout,.article-grid,.service-list{grid-template-columns:1fr}.hero-layout{row-gap:.95rem;padding-block:1.22rem}.hero-image img{aspect-ratio:2.15;object-position:65% 52%}.hero-actions{margin-top:.85rem}.hero-copy .fine{margin-top:.54rem}.service-list a{min-height:65px}.province-row{grid-template-columns:1fr;gap:1.35rem}.province-row .link-list{display:grid;grid-template-columns:1fr 1fr;gap:0 .7rem}.places{grid-template-columns:1fr 1fr}.finder{grid-template-columns:1fr 1fr}.finder label:first-child{grid-column:1/-1}.intro{padding-top:1.15rem}.brief.side{order:-1}.article-grid{gap:1rem}.brief .fields{grid-template-columns:1fr}.foot{font-size:.92rem}}
 @media(max-width:345px){.head nav{gap:.86rem}.hero-actions{display:grid;justify-items:start}.hero-actions .button{width:100%}.hero-actions .quiet-link{min-height:38px}.places{grid-template-columns:1fr}.hero-image img{aspect-ratio:2.05}}
 @media(min-width:900px){.hero h1{font-size:clamp(3.1rem,4.4vw,4.05rem);max-width:12em}}
+
+.foot-phone{color:inherit;font-weight:700;white-space:nowrap}
+.site-footer{padding-bottom:max(5.2rem,calc(4.5rem + env(safe-area-inset-bottom,0px)))}
+.float-contact{position:fixed;z-index:5;right:max(1rem,env(safe-area-inset-right,0px));bottom:calc(.85rem + env(safe-area-inset-bottom,0px));min-height:48px;padding:.68rem 1.18rem;box-shadow:0 6px 20px #152a3a38;border-radius:999px}
+.float-contact[hidden]{display:none}
+.contact-sheet{width:min(26rem,calc(100% - 1.5rem));max-height:calc(100dvh - 1.5rem);border:1px solid var(--line);border-radius:1rem;margin:auto;padding:0;color:#182c3a;background:#fff;box-shadow:0 20px 70px #152a3a50;overflow:auto}
+.contact-sheet::backdrop{background:#152a3ab0}
+.contact-inner{padding:1.35rem}
+.contact-inner h2{margin:0;padding-right:2.55rem;font-size:1.3rem}
+.contact-inner p{margin:.45rem 0 .75rem}
+.contact-inner .fine{margin:.7rem 0 0}
+.contact-close{float:right;display:grid;place-items:center;min-width:44px;min-height:44px;border:1px solid var(--line);border-radius:50%;background:#f2f6f7;color:#182c3a;font:inherit;font-size:1.5rem;cursor:pointer}
+.contact-number{display:block;width:fit-content;margin:.65rem 0 .8rem;font-weight:760;color:#07585a;font-size:1.45rem;font-variant-numeric:tabular-nums}
+.contact-inner .button{width:100%;justify-content:center}
+@media(max-width:640px){.contact-sheet{margin:auto auto calc(.55rem + env(safe-area-inset-bottom,0px))}}

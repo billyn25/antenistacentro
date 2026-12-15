@@ -24,8 +24,15 @@ for p in files:
   seen[field,value]+=1
  ids=soup.xpath('//*[@id]/@id')
  assert len(ids)==len(set(ids)),p
+ assert soup.xpath('//button[@aria-controls="contacto-rapido"]/text()')==['Contactar'],p
+ assert soup.xpath('//dialog[@id="contacto-rapido" and not(@open)]'),p
+ assert soup.xpath('count(//dialog//a[@href="tel:+34614789945"])')==2,p
+ assert soup.xpath('count(//footer//a[@href="tel:+34614789945"])')==1,p
  for l in soup.xpath('//*[@href or @src]'):
   u=urlsplit(l.get('href') or l.get('src'))
+  if u.scheme=='tel':
+   assert u.geturl()=='tel:+34614789945' and l.tag=='a',(p,u.geturl())
+   continue
   if u.scheme or u.netloc:
    assert u.scheme=='https', (p,u.geturl())
    continue

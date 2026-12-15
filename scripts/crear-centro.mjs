@@ -21,12 +21,21 @@ const paths={
  mark:'M3 19h18M5 16h14M7 13h10m-5 0V5m-4 3a5 5 0 0 1 8 0m-11-3a9 9 0 0 1 14 0'
 };
 const icon=id=>`<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="${paths[id]}"/></svg>`;
+const phone='614 78 99 45', call='tel:+34614789945';
+const contact=`<button hidden type="button" class="button float-contact" data-contact-open aria-haspopup="dialog" aria-controls="contacto-rapido">Contactar</button>
+<dialog id="contacto-rapido" class="contact-sheet" aria-labelledby="contact-title">
+ <div class="contact-inner"><form method="dialog"><button class="contact-close" aria-label="Cerrar contacto" autofocus>×</button></form>
+ <h2 id="contact-title">Contactar con el técnico</h2><p>Madrid, Toledo y Guadalajara</p>
+ ${link(call,phone,'class="contact-number" aria-label="Llamar al 614 78 99 45"')}
+ ${link(call,'Llamar ahora','class="button"')}
+ <p class="fine">La disponibilidad se confirma según la localidad y el servicio.</p></div>
+</dialog>`;
 function page({title,desc,body,tab='',script='',hero=false}){
  return `<!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="description" content="${E(desc)}"><meta name="theme-color" content="#152a3a"><title>${E(title)} | Antenista Centro</title><link rel="stylesheet" href="/style.css?v=centro-overnight-1">${hero?'<link rel="preload" as="image" href="/assets/tejado-centro.webp">':''}${script?`<script src="${E(script)}" defer></script>`:''}</head>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="description" content="${E(desc)}"><meta name="theme-color" content="#152a3a"><title>${E(title)} | Antenista Centro</title><link rel="stylesheet" href="/style.css?v=centro-contacto-1">${hero?'<link rel="preload" as="image" href="/assets/tejado-centro.webp">':''}${script?`<script src="${E(script)}" defer></script>`:''}<script src="/contacto.js?v=1" defer></script></head>
 <body><a class="skip" href="#contenido">Saltar al contenido</a><header class="site-header"><div class="shell head"><a class="brand" href="/"><span class="brand-mark">${icon('mark')}</span>Antenista <strong>Centro</strong></a><nav aria-label="Principal">${link('/#servicios','Servicios',tab==='servicios'?'aria-current="true"':'')}${link('/zonas/','Pueblos y barrios',tab==='zonas'?'aria-current="true"':'')}${link('/#consulta','Consulta')}</nav></div></header>
 <main id="contenido">${body}</main>
-<footer class="site-footer"><div class="shell foot"><a class="brand" href="/">Antenista <strong>Centro</strong></a><span>Madrid · Toledo · Guadalajara</span><p>Vista privada. No envía consultas ni confirma visitas.</p></div></footer></body></html>\n`;
+<footer class="site-footer"><div class="shell foot"><a class="brand" href="/">Antenista <strong>Centro</strong></a><span>Madrid · Toledo · Guadalajara</span>${link(call,phone,'class="foot-phone" aria-label="Llamar al 614 78 99 45"')}<p>El formulario prepara un resumen, no envía datos ni reserva visitas.</p></div></footer>${contact}</body></html>\n`;
 }
 function put(url,html){
  const file=path.join(root,'dist',url.replace(/^\//,''),'index.html');
