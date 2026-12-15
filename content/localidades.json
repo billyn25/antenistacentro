@@ -1079,6 +1079,10 @@
     "portalGuide": [
       "Cuando el lector RFID no abre",
       "lector-rfid"
+    ],
+    "communityGuide": [
+      "entrega-llaveros",
+      "Prueba final de los llaveros y del lector"
     ]
   },
   {
@@ -1327,6 +1331,10 @@
     "portalGuide": [
       "Pantalla azul o negra durante la llamada",
       "pantalla-sin-imagen"
+    ],
+    "communityGuide": [
+      "entrega-entradas",
+      "Cómo probar cada entrada tras renovar el videoportero"
     ]
   },
   {
@@ -1489,6 +1497,54 @@
     "portalGuide": [
       "Monitor conectado que no avisa al móvil",
       "monitor-wifi"
+    ]
+  },
+  {
+    "p": "madrid",
+    "slug": "madrid",
+    "name": "Madrid",
+    "topic": "antena de vivienda o comunidad",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "h": "Antenista en Madrid capital: TDT, porteros y videoporteros",
+    "desc": "Instalación y reparación de antenas TDT, porteros automáticos y videoporteros en Madrid capital. Comprueba qué falla antes de pedir cita.",
+    "lead": "Si la TDT falla en una habitación o el portero solo deja de funcionar desde la entrada del garaje, no hace falta tratarlo desde el principio como una avería de toda la finca.",
+    "local": "En Madrid capital, indica el distrito y la entrada desde la que se reproduce el problema. Una comunidad puede tener un único número de calle y varios accesos. «Vallecas» tampoco basta para localizar una visita: Puente de Vallecas y Villa de Vallecas son distritos distintos.",
+    "source": [
+      "Ayuntamiento de Madrid · distritos",
+      "https://www.madrid.es/portales/munimadrid/es/Inicio/Distritos/?vgnextchannel=f9792593e5d48810VgnVCM1000008a4a900aRCRD&vgnextfmt=default"
+    ],
+    "tips": [
+      [
+        "Solo falla en una habitación",
+        "Si puedes mover el televisor sin riesgo, comprueba si el mismo canal se ve en otra toma con ese equipo y cable. Si cambia el resultado, anota cuál es la toma afectada. No hagas una búsqueda nueva mientras la señal va y viene."
+      ],
+      [
+        "Hay varias escaleras y unas ven la TDT y otras no",
+        "Pedid a una vivienda de cada escalera que compruebe el mismo canal a la misma hora. Indicad qué escaleras coinciden en el fallo y quién puede abrir el cuarto de telecomunicaciones. Eso ayuda a revisar el punto común sin dar por averiada la antena."
+      ],
+      [
+        "Se oye al visitante pero no se abre desde un acceso",
+        "Apunta si alguien puede abrir la puerta de calle pero no la del garaje, y si ocurre al llamar a más de un piso. Para sustituir el videoportero, enumera qué puertas debe accionar el equipo nuevo antes de elegir monitor."
+      ]
+    ],
+    "ask": "Indica el barrio o distrito, qué función falla y si afecta a una toma, a un acceso o a varias viviendas.",
+    "districtLinks": [
+      [
+        "san-blas-canillejas",
+        "San Blas-Canillejas · cámaras en garajes"
+      ],
+      [
+        "puente-de-vallecas",
+        "Puente de Vallecas · portero colectivo"
+      ],
+      [
+        "villaverde",
+        "Villaverde · fallos en accesos compartidos"
+      ]
     ]
   }
 ]
