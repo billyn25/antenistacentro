@@ -35,6 +35,10 @@ for p in files:
  assert soup.xpath('//dialog[@id="contacto-rapido" and not(@open)]'),p
  assert soup.xpath('count(//dialog//a[@href="tel:+34614789945"])')==2,p
  assert soup.xpath('count(//footer//a[@href="tel:+34614789945"])')==1,p
+ assert soup.xpath('//footer//a[@href="/privacidad/"]/text()')==['Privacidad'],p
+ assert soup.xpath('//footer//a[@href="/privacidad/#cookies"]/text()')==['Cookies'],p
+ assert 'Nos desplazamos a todos los pueblos de Madrid, Toledo y Guadalajara con cita previa.' in soup.xpath('normalize-space(//footer)'),p
+
  for l in soup.xpath('//*[@href or @src]'):
   u=urlsplit(l.get('href') or l.get('src'))
   if u.scheme=='tel':
@@ -59,7 +63,7 @@ for p in files:
    assert len(effective)==3 and all('lugar=' in v and 'zona=' in v for v in effective),p
  if url in pages:
   assert soup.xpath('//article//*[@class="local-context"]/p') and len(soup.xpath('//article//*[@class="text-step"]'))==3,p
-  assert soup.xpath('normalize-space(//aside//*[@class="eyebrow"])')=='Disponibilidad por confirmar',p
+  assert soup.xpath('normalize-space(//aside//*[@class="eyebrow"])')=='Visitas con cita previa',p
   prose=[' '.join(v.text_content().split()) for v in soup.xpath('//main//p[@class="lead"] | //*[@class="local-context" or @class="text-step"]/p')]
   poster.append((p,prose))
 assert all(v==1 for v in seen.values()),[(k,v) for k,v in seen.items() if v>1]
