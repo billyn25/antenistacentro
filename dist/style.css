@@ -52,3 +52,6 @@
 @media(max-width:640px){.home-row,.home-case-list,.home-secondary li{grid-template-columns:1fr}.home-row{gap:.15rem}.home-entry h1{max-width:18ch}}
 @media(max-width:470px){.entry-search{grid-template-columns:1fr}.entry-search .button{justify-content:center}.entry-shortcuts>span{width:100%}}
 .brand-symbol{display:block;flex:none;margin-right:.18rem}
+.entry-photo{margin:1rem 0 0;max-width:69rem;position:relative}
+.entry-photo img{width:100%;height:clamp(170px,28vw,330px);display:block;object-fit:cover;object-position:70% 43%;border-radius:.45rem}
+.entry-photo figcaption{font-size:.77rem;color:#dce7ee;margin-top:.38rem}

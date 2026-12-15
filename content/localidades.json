@@ -70,7 +70,11 @@
         "Probar llamada, audio, imagen y apertura desde cada entrada. Identificar qué queda común y qué puede renovarse dentro de un piso sin repercutir en los demás."
       ]
     ],
-    "ask": "Número de viviendas y portales, accesos y referencia visible de la placa si la tienes."
+    "ask": "Número de viviendas y portales, accesos y referencia visible de la placa si la tienes.",
+    "decision": [
+      "Qué poner en el encargo de una comunidad",
+      "Si un visitante puede llamar a dos bloques desde la misma placa, pide un listado de pruebas por entrada y bloque. Incluye la apertura de la calle y la del portal interior si ambas se controlan desde el monitor. Comprueba una vivienda por cada recorrido, no solo el primer piso que abra."
+    ]
   },
   {
     "p": "madrid",
@@ -169,7 +173,11 @@
         "Anota si empezó después de una obra, un apagón o sin cambio aparente. El técnico puede comparar llegada a cabecera y salida hacia el reparto en vez de sustituir módulos a prueba."
       ]
     ],
-    "ask": "Calle o zona, canal de ejemplo y número de tomas o viviendas afectadas (no hace falta la dirección completa)."
+    "ask": "Calle o zona, canal de ejemplo y número de tomas o viviendas afectadas (no hace falta la dirección completa).",
+    "decision": [
+      "Anota una prueba útil",
+      "Si los mismos canales se ven abajo y fallan arriba, apunta ambas plantas y qué tomas probaste. Si todo el edificio pierde el grupo a la vez, pide medir tanto la señal que entra como la que sale de la cabecera. Guarda el dato del canal que sí se ve: también orienta."
+    ]
   },
   {
     "p": "toledo",
@@ -203,7 +211,11 @@
         "Prueba primero si el problema depende de que la hoja esté presionada o mal alineada. Conviene distinguir un cerradero que se atasca de un fallo del videoportero."
       ]
     ],
-    "ask": "Tipo de vivienda, distancia aproximada a la cancela y si el equipo actual da audio o imagen."
+    "ask": "Tipo de vivienda, distancia aproximada a la cancela y si el equipo actual da audio o imagen.",
+    "decision": [
+      "Antes de comparar dos presupuestos",
+      "Pide que separen placa exterior, monitor, cable y adaptación de la entrada existente. Si uno reutiliza la línea del timbre y otro propone renovar cableado, que indiquen qué han comprobado en esa línea; no estás comparando la misma intervención."
+    ]
   },
   {
     "p": "toledo",
@@ -605,5 +617,211 @@
       ]
     ],
     "ask": "Número de viviendas, entradas y qué sistema de apertura debe seguir funcionando."
+  },
+  {
+    "p": "madrid",
+    "slug": "morata-de-tajuna",
+    "name": "Morata de Tajuña",
+    "kind": "municipio",
+    "topic": "TDT después de reformar el tejado",
+    "services": [
+      "antenas",
+      "videoportero"
+    ],
+    "h": "Antenista en Morata de Tajuña: TDT tras una reforma",
+    "desc": "Qué revisar si la tele deja de verse tras una obra de cubierta en Morata de Tajuña: recorrido, tomas y ventilación de la instalación.",
+    "lead": "Si los cortes empiezan justo cuando se termina una obra, averigua qué se desmontó o desplazó antes de resintonizar. Perder canales de golpe no obliga a cambiar el televisor.",
+    "local": "El Catálogo de Bienes de Morata recoge viviendas del casco urbano. Si la intervención es en un inmueble catalogado, comprueba antes dónde puede colocarse el soporte y qué pasos de cable se pueden conservar. No presupongas que aplica a toda la calle.",
+    "source": [
+      "Ayuntamiento de Morata · catálogo de patrimonio",
+      "https://www.ayuntamientodemorata.es/notas-de-prensa/826-np-morata-impulsa-su-catalogo-de-bienes-para-preservar-su-patrimonio-cultural-e-historico"
+    ],
+    "ask": "Fecha de la obra, tomas afectadas y si se movió la antena, anotado desde una zona segura.",
+    "tips": [
+      [
+        "Si funcionaba antes de cerrar la cubierta",
+        "Pide a quien hizo la obra que indique por dónde pasaba el coaxial y si retiró una fuente o cambió el mástil. Una foto antigua de la instalación, si la tienes, ayuda a reconocer qué cambió."
+      ],
+      [
+        "Si falla una toma nueva",
+        "Compara ese mismo canal en una toma que no se tocó, con el mismo televisor y un cable que funcione. Si la que no se tocó va bien, empieza por el tramo nuevo."
+      ],
+      [
+        "Si falla toda la casa",
+        "No toques la antena en el tejado. Pide que midan en la entrada de la instalación y en la toma más alejada antes de proponerte otro amplificador."
+      ]
+    ]
+  },
+  {
+    "p": "madrid",
+    "slug": "villaverde",
+    "name": "Villaverde",
+    "kind": "distrito",
+    "topic": "el portero falla en un acceso compartido",
+    "services": [
+      "porteros",
+      "videoportero",
+      "antenas"
+    ],
+    "h": "Reparación de porteros y videoporteros en Villaverde",
+    "desc": "Distingue si falla la placa de la calle, el portal interior o la comunicación con una vivienda en Villaverde.",
+    "lead": "Si el recinto tiene cancela a la calle y entrada al bloque, anota en cuál ocurre el fallo. «No abre el portal» no basta si los vecinos llaman y abren desde dos sitios distintos.",
+    "local": "Villaverde incluye Los Ángeles, Los Rosales, Butarque y otros barrios. En una finca con varios portales, pon barrio y acceso en el parte. No incluyas códigos de puerta ni nombres de vecinos.",
+    "source": [
+      "Ayuntamiento de Madrid · mapas de distritos",
+      "https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Estadistica/Nuestra-ciudad-en-cifras/Mapas-de-Distritos-y-Barrios/?vgnextchannel=a270dce4b5a1b210VgnVCM1000000b205a0aRCRD&vgnextoid=240d64c49579f410VgnVCM1000000b205a0aRCRD"
+    ],
+    "ask": "Barrio, entrada desde la que falla y si se mantiene la comunicación.",
+    "tips": [
+      [
+        "Llamar desde las dos entradas",
+        "Para una misma vivienda, compara si suena y se oye desde la calle y desde la placa interior. Si solo falla un acceso, dilo así, en vez de pedir un monitor nuevo."
+      ],
+      [
+        "La pantalla enciende y no abre",
+        "Anota si se oye un clic en la puerta al dar a abrir y si otro vecino consigue abrirla desde su terminal. No fuerces el cerradero ni toques su cableado."
+      ],
+      [
+        "Después de reparar",
+        "Repite llamada y apertura desde los dos accesos con las llaves que usa la comunidad. Pide que se distinga qué se reparó de lo que ya funcionaba."
+      ]
+    ]
+  },
+  {
+    "p": "toledo",
+    "slug": "yuncos",
+    "name": "Yuncos",
+    "kind": "municipio",
+    "topic": "cambiar timbre por videoportero con portón",
+    "services": [
+      "videoportero",
+      "porteros"
+    ],
+    "h": "Instalación de videoportero en Yuncos: puerta y portón",
+    "desc": "Guía para instalar un videoportero en Yuncos: timbre existente, recorrido de cable y apertura independiente de puerta y portón.",
+    "lead": "Una llamada desde la entrada y la apertura del portón son funciones diferentes. Antes de pedir un kit, decide cuál abrirá el monitor y cuál debe seguir con su mando original.",
+    "local": "En un cambio de fachada en Yuncos, la consulta municipal de urbanismo permite comprobar dudas sobre obra o paso del cable. Para el presupuesto, lleva un croquis de la entrada, el recorrido y el sitio del monitor.",
+    "source": [
+      "Ayuntamiento de Yuncos · Urbanismo",
+      "https://yuncos.es/urbanismo/"
+    ],
+    "ask": "Número de entradas, ubicación interior del monitor, referencia de placa si existe y distancia aproximada.",
+    "tips": [
+      [
+        "El timbre actual usa dos hilos",
+        "El número de conductores no garantiza que valgan para vídeo. Pide revisar sección, continuidad y recorrido antes de cerrar rozas o elegir la placa."
+      ],
+      [
+        "La entrada está lejos de casa",
+        "Mide el recorrido real del tubo, contando el tramo enterrado y las curvas. Si no se sabe dónde termina, indícalo: no sirve estimar solo la distancia recta."
+      ],
+      [
+        "Prueba con el portón cerrado",
+        "Al terminar, comprueba llamada, imagen y mando de ambas aperturas por separado. Si se añadió aviso al móvil, pruébalo fuera del wifi de casa."
+      ]
+    ]
+  },
+  {
+    "p": "toledo",
+    "slug": "bargas",
+    "name": "Bargas",
+    "kind": "municipio",
+    "topic": "televisión que falla al usar el amplificador",
+    "services": [
+      "antenas",
+      "porteros"
+    ],
+    "h": "Antenista en Bargas: diagnóstico antes de amplificar",
+    "desc": "Si la TDT empeora al subir la ganancia en Bargas, distingue un problema de señal en la antena de pérdidas en el reparto.",
+    "lead": "Que la barra de potencia del televisor suba no garantiza que mejore la imagen. Si después de un ajuste aparecen cortes, anota qué canales cambiaron y cuándo antes de volver a tocarlo.",
+    "local": "La documentación urbanística de Bargas distingue el núcleo con edificaciones agrupadas de zonas de actividad fuera de él. Para una avería de TV, da el tipo de red: en una vivienda puede haber una única antena; en un grupo de edificios no hay que asumir que todos comparten la misma.",
+    "source": [
+      "Ayuntamiento de Bargas · documento urbanístico",
+      "https://www.bargas.es/wp-content/uploads/2017/11/modificacion-nnss-proyecto.pdf#page=8"
+    ],
+    "ask": "Canal que se corta, dónde falla, qué ajuste o equipo cambió y si afecta a más vecinos.",
+    "tips": [
+      [
+        "El problema aparece al aumentar la ganancia",
+        "Registra qué canales aguantaban antes del ajuste. El técnico puede comparar nivel y calidad antes y después de amplificar; añadir varios equipos a ciegas puede complicar el diagnóstico."
+      ],
+      [
+        "La toma larga falla, la cercana no",
+        "Prueba el mismo canal a la misma hora con un cable corto que sepas que funciona. Si el fallo se queda en el recorrido largo, hay que comprobar conectores, derivaciones y toma."
+      ],
+      [
+        "Hay bajadas o subidas a ciertas horas",
+        "Anota dos momentos en que el canal falla y uno en que funciona. Una lectura puntual puede no reproducir un corte intermitente."
+      ]
+    ]
+  },
+  {
+    "p": "guadalajara",
+    "slug": "marchamalo",
+    "name": "Marchamalo",
+    "kind": "municipio",
+    "topic": "videoportero en acceso de nave",
+    "services": [
+      "videoportero",
+      "porteros",
+      "camaras"
+    ],
+    "h": "Instalación de videoporteros en Marchamalo: accesos de nave",
+    "desc": "Organiza la llamada de un acceso de nave en Marchamalo: peatones, recepción, cambios de turno y prueba del cierre.",
+    "lead": "En una nave con puerta peatonal y entrada de vehículos, decide primero dónde se atiende cada llamada y qué apertura se puede accionar desde cada puesto.",
+    "local": "El municipio diferencia su núcleo urbano del Polígono Industrial del Henares. Si el aviso viene de una nave, indica el acceso y qué puesto la atiende: el videoportero de una entrada peatonal no tiene por qué controlar el portón de carga.",
+    "source": [
+      "Ayuntamiento de Marchamalo · situación",
+      "https://www.marchamalo.com/municipio/sobre-nosotros/situacion/"
+    ],
+    "ask": "Accesos, distancia a recepción y qué ocurre si la recepción queda vacía.",
+    "tips": [
+      [
+        "Hay un puesto sin personal al cambiar el turno",
+        "Aclara qué debe pasar si la llamada no se atiende: redirigirla a otro terminal, no cambiar nada, o usar una opción compatible al móvil. No asumas que todos los sistemas hacen las tres cosas."
+      ],
+      [
+        "Se ve bien por el día y mal al cerrar",
+        "Pide una prueba con la iluminación de la entrada en el horario real de uso. La cámara del videoportero tiene que permitir reconocer a quien llama, no sustituir la vigilancia de toda la nave."
+      ],
+      [
+        "La apertura del portón es independiente",
+        "Antes de instalar, acuerda qué abre cada mando. Mantén separadas las pruebas de audio, imagen y cierre del acceso."
+      ]
+    ]
+  },
+  {
+    "p": "guadalajara",
+    "slug": "yebes",
+    "name": "Yebes",
+    "kind": "municipio",
+    "topic": "TDT en Yebes y Valdeluz",
+    "services": [
+      "antenas",
+      "porteros"
+    ],
+    "h": "Antenista en Yebes y Valdeluz: tomas y antena colectiva",
+    "desc": "Cómo preparar una avería de TDT en Yebes o Valdeluz distinguiendo vivienda, portal y tomas afectadas sin resintonizar a ciegas.",
+    "lead": "Si faltan canales tras una mudanza, comprueba que la toma elegida está activa y que el televisor está en TDT, no en satélite ni en la entrada HDMI.",
+    "local": "El Ayuntamiento identifica Yebes y Valdeluz por separado. Indica el núcleo y, si vives en un edificio, el portal. El hecho de compartir municipio no demuestra que dos edificios reciban por el mismo sistema ni que tengan la misma avería.",
+    "source": [
+      "Ayuntamiento de Yebes · núcleos e infraestructuras",
+      "https://www.aytoyebes.es/servicios/urbanismo-e-infraestructuras/"
+    ],
+    "ask": "Núcleo, portal si procede, canales que faltan y si funcionan usando otra toma.",
+    "tips": [
+      [
+        "Un televisor recién instalado no encuentra nada",
+        "Prueba primero la entrada de antena y un cable conocido, no un adaptador de satélite. Si hay otro televisor que sí funciona, prueba en esa misma toma antes de borrar su lista de canales."
+      ],
+      [
+        "La comunidad pierde un grupo de canales",
+        "Pide a alguien del mismo portal que confirme qué canales concretos faltan. Si otro portal sí los recibe, que el técnico compruebe por dónde se separa la distribución."
+      ],
+      [
+        "Solo hay cortes con dos televisores conectados",
+        "Indica si se añadió un repartidor o una toma. No des por válida una medición hecha antes de ese cambio: interesa probar con la instalación en su estado de uso."
+      ]
+    ]
   }
 ]
