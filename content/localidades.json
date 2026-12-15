@@ -99,15 +99,19 @@
         "Marca en un croquis las tomas activas, dónde va la nueva y qué registros siguen accesibles. Pide una comprobación de señal en la toma existente antes de desmontarla para tener con qué comparar."
       ],
       [
-        "Hay imagen pero algunos canales se cortan",
-        "Compara la nueva toma con otra anterior en el mismo momento. Un conector, un reparto distinto o un tramo nuevo pueden producir fallos sin que haya que actuar en la cubierta."
+        "La TV del salón ve Telemadrid, la de la toma nueva no",
+        "Si usas el mismo televisor y el mismo cable corto, toma nota de si en la toma antigua ves tanto Telemadrid como laOtra. Si ambas se ven allí pero no en la nueva, revisa el tramo añadido antes de proponer una modificación en fachada."
       ],
       [
         "Instalación colectiva",
         "Aclara con la comunidad qué parte se puede tocar dentro de la vivienda y cómo se accede a la distribución. Conserva fotos del registro y de su ubicación antes de taparlo."
       ]
     ],
-    "ask": "Zona de la vivienda, número de tomas y si es reforma o avería existente."
+    "ask": "Zona de la vivienda, número de tomas y si es reforma o avería existente.",
+    "tdtGuide": [
+      "Telemadrid, laOtra y otras señales autonómicas",
+      "tv-autonomica"
+    ]
   },
   {
     "p": "madrid",
@@ -165,8 +169,8 @@
         "Prueba el mismo televisor en otra toma conocida y, si lo tienes, otro cable corto. Así se distingue un problema de la toma de uno del propio televisor sin entrar en la cubierta."
       ],
       [
-        "No se ve una emisora autonómica",
-        "Anota el nombre exacto de la emisora que falta y otras que se mantienen. Ver bien los canales nacionales no demuestra que llegue igual cualquier señal regional. No se elige un canal a mano sin verificar el punto de recepción."
+        "Se pierde La Séptima, pero no toda la TDT",
+        "Pide a dos vecinos de plantas distintas que comprueben si La Séptima aparece tras una búsqueda con señal estable. Si no la encuentra ninguno y otros canales se ven, deja ese contraste en el aviso para localizar el grupo que falta en vez de pedir un cambio de antena completo."
       ],
       [
         "La comunidad entera lo nota",
@@ -177,6 +181,10 @@
     "decision": [
       "Anota una prueba útil",
       "Si los mismos canales se ven abajo y fallan arriba, apunta ambas plantas y qué tomas probaste. Si todo el edificio pierde el grupo a la vez, pide medir tanto la señal que entra como la que sale de la cabecera. Guarda el dato del canal que sí se ve: también orienta."
+    ],
+    "tdtGuide": [
+      "La Séptima y otros cambios recientes",
+      "nuevos-canales-tdt"
     ]
   },
   {
@@ -811,8 +819,8 @@
     "ask": "Núcleo, portal si procede, canales que faltan y si funcionan usando otra toma.",
     "tips": [
       [
-        "Un televisor recién instalado no encuentra nada",
-        "Prueba primero la entrada de antena y un cable conocido, no un adaptador de satélite. Si hay otro televisor que sí funciona, prueba en esa misma toma antes de borrar su lista de canales."
+        "En Valdeluz, una tele que acabas de traer solo encuentra canales por cable",
+        "Si la toma está marcada TV/SAT, comprueba que conectas al lado TV y que el equipo busca por antena terrestre. Si otro equipo sintoniza en ese punto, revisa el modo del tuyo antes de abrir un aviso para todo el portal."
       ],
       [
         "La comunidad pierde un grupo de canales",
@@ -822,6 +830,10 @@
         "Solo hay cortes con dos televisores conectados",
         "Indica si se añadió un repartidor o una toma. No des por válida una medición hecha antes de ese cambio: interesa probar con la instalación en su estado de uso."
       ]
+    ],
+    "tdtGuide": [
+      "Sintonizar desde el televisor o el decodificador",
+      "sintonizar-tdt"
     ]
   },
   {
