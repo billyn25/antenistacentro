@@ -18,6 +18,7 @@ function applyHash(){
  const match=location.hash.match(/^#consulta\?(.+)$/);
  if(!match)return;
  const params=new URLSearchParams(match[1]);
+ if(params.get('tipo')==='comunidad') form.elements.tipo.value='comunidad';
  const zone=params.get('zona'),place=params.get('lugar'),service=params.get('servicio');
  if(Object.hasOwn(zoneNames,zone)){
   form.elements.zona.value=zone;

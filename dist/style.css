@@ -22,3 +22,10 @@
 .contact-number{display:block;width:fit-content;margin:.65rem 0 .8rem;font-weight:760;color:#07585a;font-size:1.45rem;font-variant-numeric:tabular-nums}
 .contact-inner .button{width:100%;justify-content:center}
 @media(max-width:640px){.contact-sheet{margin:auto auto calc(.55rem + env(safe-area-inset-bottom,0px))}}
+
+.community-jumps{display:flex;flex-wrap:wrap;gap:.45rem 1rem;margin-bottom:.6rem}
+.community-jumps a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:.2em;color:var(--brand);font-weight:680}
+#tdt,#portero,#presupuesto,#accesos{max-width:49rem;border-top:1px solid var(--line);scroll-margin-top:1rem}
+#presupuesto ul{padding-left:1.35rem}
+#presupuesto li{margin:.5rem 0}
+@media(max-width:640px){.head nav{flex-wrap:wrap;column-gap:1rem;row-gap:0}}
