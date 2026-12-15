@@ -9,7 +9,14 @@ files=sorted(root.rglob('*.html'))
 seen=Counter()
 local=json.loads(Path('content/localidades.json').read_text())
 directory=json.loads((root/'zonas/lugares.json').read_text())
-pages={e[5]['url'] for e in directory['entries'] if len(e)==6}
+pages={e[5]['url'] for e in directory['entries'] if len(e)==6 and e[5].get('editorial')}
+municipal={e[5]['url'] for e in directory['entries'] if e[3]=='municipio'}
+assert len(municipal)==671
+municipal_ids={e[0] for e in directory['entries'] if e[3]=='municipio'}
+ign=json.loads(Path('content/datos-municipales-ign.json').read_text())
+assert municipal_ids==ign['datos'].keys()
+observed=set()
+routes=municipal|pages
 poster=[]
 for p in files:
  soup=html.parse(str(p))
@@ -42,6 +49,14 @@ for p in files:
   if u.fragment and '?' not in u.fragment and target.suffix=='.html':
    assert html.parse(str(target)).xpath('//*[@id=$id]',id=u.fragment),(p,u.geturl())
  url='/' + str(p.relative_to(root)).removesuffix('index.html')
+ if url in municipal:
+  observed.add(url)
+  near=soup.xpath('//*[@id="municipios-cercanos"]/../div/ol/li/a/@href')
+  assert len(near)==len(set(near))==4 and set(near)<=municipal and url not in near,p
+  assert soup.xpath('//*[@id="municipios-cercanos"]/../div/*[local-name()="svg"]'),p
+  if url not in pages:
+   effective=soup.xpath('//*[@class="town-service-lines"]//a[contains(@href,"#consulta?")]/@href')
+   assert len(effective)==3 and all('lugar=' in v and 'zona=' in v for v in effective),p
  if url in pages:
   assert soup.xpath('//article//*[@class="local-context"]/p') and len(soup.xpath('//article//*[@class="text-step"]'))==3,p
   assert soup.xpath('normalize-space(//aside//*[@class="eyebrow"])')=='Disponibilidad por confirmar',p
@@ -61,7 +76,7 @@ for (pa,a),(pb,b) in combinations(poster,2):
 mx=max(pairs)
 assert mx[0]<0.12,mx
 expect={f"/zonas/{r['p']}/{r['slug']}/" for r in local}
-assert pages==expect and len(poster)==len(local)
+assert pages==expect and len(poster)==len(local) and observed==municipal
 counts=Counter((e[2],e[3]) for e in directory['entries'])
 assert counts=={('madrid','municipio'):179,('toledo','municipio'):204,('guadalajara','municipio'):288,('madrid','distrito'):21,('madrid','barrio'):131},counts
 assert not (root/'sitemap.xml').exists()
@@ -77,6 +92,7 @@ for a,b in [('ffffff','07585a'),('07585a','f2f6f7'),('435969','f2f6f7'),('a54800
  assert val>=4.5,(a,b,val)
  ratios[f'{a}/{b}']=round(val,2)
 print(f'{len(files)} HTML: metadatos, noindex, enlaces, id, guías y fichas correctos.')
-print(f'{len(poster)} fichas, {len(prose)} párrafos locales sin repetición exacta. Similitud máxima de tríos: {mx[0]:.2%}.')
+print(f'{len(municipal)} municipios con ficha y cuatro enlaces de cercanía cada uno.')
+print(f'{len(poster)} fichas editoriales, {len(prose)} párrafos locales sin repetición exacta. Similitud máxima de tríos: {mx[0]:.2%}.')
 print(f'{len(directory["entries"])} entradas territoriales; contrastes comprobados: {ratios}')
 print(Counter(x['p'] for x in local), Counter(x.get('kind','municipio') for x in local))

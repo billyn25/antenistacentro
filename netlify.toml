@@ -1,2 +1,3 @@
 [build]
+command = "node scripts/crear-centro.mjs"
 publish = "dist"
