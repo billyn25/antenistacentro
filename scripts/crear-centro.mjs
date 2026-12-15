@@ -63,6 +63,38 @@ const opt=(values)=>values.map(([val,name])=>`<option value="${E(val)}">${E(name
 const canonicalName=s=>s.normalize('NFD').replace(/\p{Diacritic}/gu,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 const ign=read('content/datos-municipales-ign.json');
 const town=geometry(dir.entries,local,ign.datos);
+// Stable recommendations. Share destinations, not guide copy, and avoid using
+// the same first recommendation in the nearby municipalities shown on a card.
+const tdtLinks=[
+ ['entrada','Qué revisar si la tele dice «Sin señal»'],
+ ['pixel','Qué hacer si la imagen se pixela'],
+ ['canales','Por qué faltan unos canales y otros no'],
+ ['intermitente','Cómo anotar los cortes intermitentes'],
+ ['sintonizar-tdt','Cómo sintonizar la TDT paso a paso'],
+ ['nuevos-canales-tdt','Cómo encontrar La Séptima y comprobar el UHD'],
+ ['tv-autonomica',a=>a.p==='madrid'?'Telemadrid, laOtra y los canales locales':'CMM y la televisión local'],
+ ['/comunidades/#tdt','Qué revisar si faltan canales en la comunidad'],
+];
+const guideSeed=s=>[...s].reduce((h,ch)=>Math.imul(h^ch.codePointAt(0),16777619)>>>0,2166136261);
+const baseTowns=town.rows.filter(a=>!a.editorial);
+const tdtNeighbors=new Map(baseTowns.map(a=>[a.id,new Set()]));
+for(const a of baseTowns) for(const {b} of a.near) if(tdtNeighbors.has(b.id)){
+ tdtNeighbors.get(a.id).add(b.id);
+ tdtNeighbors.get(b.id).add(a.id);
+}
+const chosenTdt=new Map(), tdtUse=tdtLinks.map(()=>0);
+for(const a of [...baseTowns].sort((a,b)=>tdtNeighbors.get(b.id).size-tdtNeighbors.get(a.id).size||guideSeed(a.id)-guideSeed(b.id)||a.id.localeCompare(b.id))){
+ const used=[...tdtNeighbors.get(a.id)].map(k=>chosenTdt.get(k));
+ const options=tdtLinks.map((_,i)=>({i,duplicate:used.filter(x=>x===i).length,seed:guideSeed(a.id+':'+tdtLinks[i][0])}));
+ options.sort((a,b)=>a.duplicate-b.duplicate||tdtUse[a.i]-tdtUse[b.i]||a.seed-b.seed);
+ const i=options[0].i;
+ chosenTdt.set(a.id,i);
+ tdtUse[i]++;
+}
+const tdtLink=a=>{
+ const [target,label]=tdtLinks[chosenTdt.get(a.id)];
+ return link(target.startsWith('/')?target:S('antenas')+'#'+target,typeof label==='function'?label(a):label,'data-guia-tdt');
+};
 const context=a=>municipalContext(a,{E,P,link,zones,source:ign.fuente});
 const provinceList=id=>`<details class="refs province-list"><summary>Ver los ${zones[id].municipios} municipios con ficha</summary><ul>${town.rows.filter(a=>a.p===id).sort((a,b)=>a.name.localeCompare(b.name,'es')).map(a=>`<li>${link(P(id,a.slug),a.name)}</li>`).join('')}</ul></details>`;
 const placesBy={};
@@ -93,7 +125,7 @@ for(const a of town.rows.filter(a=>!a.editorial)){
  const h='Antenas y videoporteros en '+a.name;
  const group=[['antenas','TDT y antenas'],['porteros','Reparar el portero'],['videoportero','Instalar un videoportero']];
  const localTitle=`<div class="intro"><p class="eyebrow">${E(z)} · ficha municipal</p><h1>${E(h)}</h1><p class="lead">Localiza ${E(a.name)}, consulta sus pueblos cercanos y prepara un resumen de lo que falla en tu antena, portero automático o videoportero. La disponibilidad se confirma según la zona y el trabajo.</p></div>`;
- put(route,page({title:h,desc:'Ficha de '+a.name+' ('+z+'): pueblos cercanos y cómo preparar una consulta de TDT, portero automático o videoportero.',tab:'zonas',body:`<div class="shell">${crumbs([['/zonas/','Pueblos y barrios'],[P(a.p),z],['',a.name]])}${localTitle}${context(a)}<section class="block compact"><h2>Prepara el aviso según lo que necesitas</h2><div class="town-service-lines">${group.map(([id,label])=>`<section><h3>${E(label)}</h3><p>${link(S(id),'Abrir guía')} · ${link(query(a,id),'Preparar resumen en '+a.name)}</p></section>`).join('')}</div><p>${link('/comunidades/','Guía para comunidades de vecinos')}</p></section>${tipBox(a.id,['antenas','porteros','videoportero','comunidades'])}</div>`}));
+ put(route,page({title:h,desc:'Ficha de '+a.name+' ('+z+'): pueblos cercanos y cómo preparar una consulta de TDT, portero automático o videoportero.',tab:'zonas',body:`<div class="shell">${crumbs([['/zonas/','Pueblos y barrios'],[P(a.p),z],['',a.name]])}${localTitle}${context(a)}<section class="block compact"><h2>Prepara el aviso según lo que necesitas</h2><div class="town-service-lines">${group.map(([id,label])=>`<section><h3>${E(label)}</h3><p>${id==='antenas'?tdtLink(a):link(S(id),'Abrir guía')} · ${link(query(a,id),'Preparar resumen en '+a.name)}</p></section>`).join('')}</div><p>${link('/comunidades/','Guía para comunidades de vecinos')}</p></section>${tipBox(a.id,['antenas','porteros','videoportero','comunidades'])}</div>`}));
 }
 put('/aprovechar-instalacion/',page({title:'Cómo saber si puedes aprovechar tu instalación de TV',desc:'Qué comprobar al recuperar TDT, añadir una toma o reformar la instalación antes de empezar de cero.',tab:'servicios',body:`<div class="shell">${crumbs([[S('antenas'),'Antenas y TDT'],['','Aprovechar la instalación']])}${title('Guía de antenas','¿Se puede aprovechar mi instalación de TV?','Antes de desmontar cable o comprar amplificación, deja claro qué tiene que conseguir la instalación nueva y en qué puntos falla la actual.')}<div class="article-grid"><article><h2>Tres casos distintos</h2>${block([['Añadir una toma','Anota el lugar de la nueva toma y qué registro se puede abrir. Mide o pide medir en una toma existente antes de añadir una derivación; así tendrás una referencia para la entrega.'],['Recuperar canales','Apunta cuáles conservas y cuáles faltan. Si una vivienda falla y otra no, conviene comprobar los ramales antes de decidir que la antena de cubierta es la causa.'],['Reformar toda la vivienda','Pide un croquis de las canalizaciones que se conservan y qué tomas se van a comprobar al final. Que un tubo exista no significa que esté libre ni que sirva para cualquier recorrido.']])}</article><aside class="brief side"><h2>Resume tu caso</h2><p>Indica el tipo de actuación y cuántos puntos de TV necesitas.</p>${link(query(null,'antenas'),'Preparar consulta','class="button"')}</aside></div></div>`}));
 put('/comunidades/',page({title:'Antenas colectivas y porteros para comunidades de vecinos',desc:'Guía para comunidades y administradores: cómo preparar avisos de antena colectiva, reparar o renovar el videoportero y comparar presupuestos.',tab:'comunidades',body:fs.readFileSync('content/comunidades.html','utf8')}));

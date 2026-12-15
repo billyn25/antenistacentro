@@ -96,3 +96,16 @@ print(f'{len(municipal)} municipios con ficha y cuatro enlaces de cercanía cada
 print(f'{len(poster)} fichas editoriales, {len(prose)} párrafos locales sin repetición exacta. Similitud máxima de tríos: {mx[0]:.2%}.')
 print(f'{len(directory["entries"])} entradas territoriales; contrastes comprobados: {ratios}')
 print(Counter(x['p'] for x in local), Counter(x.get('kind','municipio') for x in local))
+
+# A guide recommendation is one link, never another copy of the guide.
+assign,near={},{}
+for route in municipal-pages:
+ page=html.parse(str(root/route.strip('/')/'index.html'))
+ links=page.xpath('//a[@data-guia-tdt]/@href')
+ assert len(links)==1,(route,links)
+ assign[route]=links[0]
+ near[route]=page.xpath('//ol[contains(@class,"near-links")]//a/@href')
+distribution=Counter(assign.values())
+assert len(distribution)==8,distribution
+assert all(assign.get(n)!=assign[route] for route,ns in near.items() for n in ns), 'Repeated guide between nearby base pages'
+print(f'{len(assign)} fichas base: ocho recomendaciones de TDT, sin repetir entre sus vecinos de ficha base.')
