@@ -56,17 +56,17 @@
 .entry-photo img{width:100%;height:clamp(170px,28vw,330px);display:block;object-fit:cover;object-position:70% 43%;border-radius:.45rem}
 .entry-photo figcaption{font-size:.77rem;color:#dce7ee;margin-top:.38rem}
 
-.home-entry{background:#edf5f2;color:#182c3a;padding-block:clamp(1.35rem,3vw,2.7rem);border-bottom:1px solid #c9ded8}
+.home-entry{background:#f8faf8;color:#182c3a;padding-block:clamp(1.3rem,3vw,2.55rem);border-bottom:1px solid #d5e0dc}
 .home-entry .shell{display:grid;grid-template-columns: minmax(0,1.35fr) minmax(0,1fr);column-gap:clamp(1rem,3vw,3rem);align-items:start}
-.home-entry .entry-kicker,.home-entry h1{grid-column:1/-1}
+.home-entry .entry-kicker,.home-entry h1{grid-column:1}
 .home-entry .entry-kicker{color:#07585a}
-.home-entry h1{color:#152a3a;max-width:29ch;line-height:1.04;font-size:clamp(2rem,4.4vw,3.8rem);margin:.35rem 0 1.15rem}
+.home-entry h1{color:#152a3a;max-width:29ch;line-height:1.04;font-size:clamp(2rem,3.5vw,2.95rem);margin:.35rem 0 .65rem}
 .entry-intro{grid-column:1;color:#41576a;max-width:52ch;margin:0}
 .entry-search{grid-column:1;margin:.75rem 0 .25rem;border:1px solid #afcac4}
 .entry-shortcuts{grid-column:1;color:#41576a}.entry-shortcuts a{color:#07585a}
-.entry-photo{grid-column:2;grid-row:3/6;margin:0}
-.entry-photo img{height:clamp(155px,16vw,224px);object-position:70% 43%}
-.entry-photo figcaption{color:#41576a;text-align:right}
+.entry-photo{grid-column:2;grid-row:1/6;margin:0;align-self:stretch;min-height:0}
+.entry-photo img{height:100%;max-height:355px;object-position:67% 46%}
+
 .near-layout{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:1rem;align-items:center;margin:.7rem 0}
 .near-sketch{width:100%;display:block}
 .near-links{padding-left:1.55rem;margin:.5rem 0}
@@ -77,5 +77,5 @@
 .town-service-lines section{border-top:1px solid var(--line);padding:.75rem 0}
 .town-service-lines h3{margin:0 0 .2rem}
 .town-service-lines p{margin:.2rem 0}
-@media(max-width:700px){.home-entry .shell{display:block}.entry-photo{margin-top:.4rem}.entry-photo img{height:clamp(120px,25vw,165px)}.home-entry h1{max-width:25ch}.province-list ul{columns:2}}
+@media(max-width:700px){.home-entry .shell{display:block}.entry-photo{margin-top:.45rem}.entry-photo img{height:clamp(112px,28vw,175px)}.home-entry h1{max-width:25ch}.province-list ul{columns:2}}
 @media(max-width:480px){.near-layout{grid-template-columns:1fr}.near-sketch{max-width:270px}.province-list ul{columns:1}}
