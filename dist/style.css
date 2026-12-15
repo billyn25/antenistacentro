@@ -28,7 +28,6 @@
 #tdt,#portero,#presupuesto,#accesos{max-width:49rem;border-top:1px solid var(--line);scroll-margin-top:1rem}
 #presupuesto ul{padding-left:1.35rem}
 #presupuesto li{margin:.5rem 0}
-@media(max-width:640px){.head nav{flex-wrap:wrap;column-gap:1rem;row-gap:0}}
 
 .home-entry{background:#202f40;color:#fff;padding-block:clamp(2rem,6vw,4.7rem);border-bottom:5px solid #ac4e31}
 .entry-kicker,.home-guide>.eyebrow{letter-spacing:.13em;font-weight:780}.entry-kicker{color:#f2caab;font-size:.81rem}.entry-kicker span{padding:0 .24rem}
@@ -251,4 +250,41 @@
 @media (min-width: 46rem) {
  .madrid-service-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
  .madrid-north-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+
+/* Top navigation: two balanced rows of touch targets on phones. */
+@media (max-width: 640px) {
+  .site-header .head { padding-block: .65rem .75rem; }
+  .site-header .head nav {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    gap: .45rem;
+    margin-top: .55rem;
+  }
+  .site-header .head nav a {
+    min-height: 44px;
+    justify-content: center;
+    padding: .35rem .5rem;
+    border: 1px solid #d5ccc3;
+    border-radius: .65rem;
+    background: var(--soft);
+    text-align: center;
+    line-height: 1.2;
+    text-decoration: none;
+  }
+  .site-header .head nav a[aria-current] {
+    border-color: var(--copper);
+    color: var(--copper-hover);
+    background: #f9eee8;
+    box-shadow: inset 0 0 0 1px var(--copper);
+  }
+  .site-header .head nav a[href="/#consulta"] {
+    border-color: var(--copper);
+    background: var(--copper);
+    color: var(--white);
+  }
+  .site-header .head nav a[href="/#consulta"]:hover {
+    background: var(--copper-hover);
+  }
 }
