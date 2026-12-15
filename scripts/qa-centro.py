@@ -55,6 +55,10 @@ for p in files:
   if u.fragment and '?' not in u.fragment and target.suffix=='.html':
    assert html.parse(str(target)).xpath('//*[@id=$id]',id=u.fragment),(p,u.geturl())
  url='/' + str(p.relative_to(root)).removesuffix('index.html')
+ if url=='/':
+  assert soup.xpath('//div[@id="output" and @hidden]//a[@href="tel:+34614789945"]/text()')==['Llamar para pedir cita']
+  assert soup.xpath('//div[@id="output"]//button[@id="copy" and @type="button"]/text()')==['Copiar resumen']
+  assert not soup.xpath('//form[@id="brief"]/@action')
  if url in municipal:
   observed.add(url)
   near=soup.xpath('//*[@id="municipios-cercanos"]/../div/ol/li/a/@href')

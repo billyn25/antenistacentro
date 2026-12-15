@@ -191,3 +191,6 @@
 .contact-sheet .button:not(.secondary){background:var(--copper)}
 @media(max-width:850px){.home-guide#servicios{gap:.75rem}}
 @media(max-width:700px){.home-guide#servicios{grid-template-columns:1fr}.home-entry h1{font-size:clamp(1.95rem,7vw,2.8rem)}.entry-photo img{height:clamp(135px,31vw,210px)}}
+
+.summary-actions{display:flex;flex-wrap:wrap;gap:.55rem .7rem;align-items:center;margin-top:.7rem}.summary-actions .button{min-height:44px;justify-content:center;text-align:center}
+@media(max-width:480px){.summary-actions{display:grid;grid-template-columns:minmax(0,1fr)}.summary-actions .button{width:100%}}
