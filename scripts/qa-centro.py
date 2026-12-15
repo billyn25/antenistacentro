@@ -22,6 +22,8 @@ for p in files:
  soup=html.parse(str(p))
  assert len(soup.xpath('//h1'))==1,p
  assert len(soup.xpath('//title'))==1,p
+ assert soup.xpath('//link[@rel="icon"]/@href')==['/assets/monograma-ac.svg?v=1'],p
+ assert soup.xpath('//img[@class="brand-symbol"]/@src')==['/assets/monograma-ac.svg?v=1']*2,p
  assert soup.xpath('//meta[@name="robots"]/@content')[0]=='noindex,nofollow',p
  assert soup.getroot().get('lang')=='es',p
  assert not soup.xpath('//link[@rel="canonical"]'),p
