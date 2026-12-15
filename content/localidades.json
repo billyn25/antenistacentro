@@ -115,7 +115,7 @@
       "videoportero",
       "camaras"
     ],
-    "h": "Reparación de porteros en San Sebastián de los Reyes",
+    "h": "Reparación de porteros y videoporteros en San Sebastián de los Reyes",
     "desc": "Diagnóstico de portero automático o videoportero en San Sebastián de los Reyes: una vivienda, varios vecinos o toda una entrada.",
     "lead": "Cuando un portero no llama, conviene separar una vivienda sin timbre de una entrada que ha dejado de llamar a todo el bloque. Ese dato orienta la visita antes de comprar un terminal.",
     "local": "Dehesa Vieja es uno de los sectores residenciales al norte del casco antiguo. En un aviso de ese sector indica qué portal y qué entrada fallan: que otra placa del entorno funcione no aclara si comparte tu instalación.",
@@ -247,7 +247,7 @@
       "antenas",
       "porteros"
     ],
-    "h": "Reparación de antenas colectivas en Torrijos",
+    "h": "Antenista en Torrijos: antenas colectivas",
     "desc": "Qué anotar si falla la TDT en una comunidad de Torrijos: canales, escaleras y puntos de la red afectados.",
     "lead": "Si falla una sola escalera y las demás ven los mismos canales, informa primero de esa separación. Se puede comprobar la distribución por ramales antes de orientar o sustituir una antena en el tejado.",
     "local": "Si el aviso es en el entorno de la estación de Torrijos, indicar solo «junto a la estación» puede ser insuficiente para un administrador que lleva varios bloques. Identifica el portal y si comparte la sala de antenas con otra entrada; el punto de referencia sirve para ubicar, no para diagnosticar la señal.",
@@ -281,8 +281,8 @@
       "antenas",
       "alarmas"
     ],
-    "h": "Cámaras para fincas en Torija",
-    "desc": "Qué comprobar para una cámara en una finca de Torija o Rebollosa de Hita sin wifi o corriente: grabar, ver en directo y autonomía.",
+    "h": "Antenas TDT y cámaras para fincas en Torija",
+    "desc": "Orienta una avería de TDT en Torija y comprueba qué necesita una cámara en una finca sin wifi o corriente.",
     "lead": "Una cámara puede grabar sin internet fijo, pero para ver la imagen desde fuera necesita una conexión disponible allí. Son dos encargos distintos y conviene elegir cuál importa más.",
     "local": "Torija incluye Rebollosa de Hita. Si el aviso es en la pedanía o en una finca fuera del casco, indica el núcleo y qué parte de la finca quieres cubrir. La conexión que funciona en el pueblo no prueba que funcione en el tejado o el poste desde el que quieres vigilar.",
     "source": [
@@ -315,7 +315,7 @@
       "porteros",
       "camaras"
     ],
-    "h": "Videoporteros para viviendas en El Casar",
+    "h": "Instalación de videoporteros en El Casar",
     "desc": "Instalación o sustitución de videoportero en El Casar, Guadalajara: distancia al portón, placa exterior y monitor de vivienda.",
     "lead": "Si la placa exterior está lejos de la vivienda, comprueba dónde se aplicará la apertura y cómo llegará la señal. Un aviso al móvil no sustituye la comprobación de llamada y apertura en el acceso.",
     "local": "El Casar cuenta con casco y varias urbanizaciones. Indica expresamente en qué núcleo o urbanización está la puerta y si quieres actuar en el acceso común o en el de tu parcela. No son dos nombres para el mismo circuito.",
@@ -448,7 +448,7 @@
       "videoportero",
       "antenas"
     ],
-    "h": "Porteros automáticos y videoporteros en Toledo",
+    "h": "Reparación de porteros y videoporteros en Toledo",
     "desc": "Reparación y sustitución de porteros automáticos en Toledo: terminales de vivienda, portales y paso de audio a vídeo.",
     "lead": "En una comunidad con telefonillos de distintos años, comprar otro con el mismo aspecto no asegura que funcione. Hay que reconocer el sistema y qué viviendas comparten la alimentación.",
     "local": "En Santa María de Benquerencia (el Polígono), identifica si se trata de un portal de viviendas o de un acceso a un local. Indica la entrada y si hay una placa común y otra por bloque: decir «en el Polígono» no permite deducir dónde falla la llamada.",
