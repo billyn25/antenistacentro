@@ -1546,5 +1546,172 @@
         "Villaverde · fallos en accesos compartidos"
       ]
     ]
+  },
+  {
+    "p": "madrid",
+    "slug": "leganes",
+    "name": "Leganés",
+    "topic": "portero que llama pero no abre",
+    "services": [
+      "porteros",
+      "videoportero",
+      "antenas"
+    ],
+    "h": "Antenista y reparación de porteros en Leganés",
+    "desc": "Antenas TDT y reparación de porteros en Leganés. Si el portero llama pero no abre, prepara una hoja para la junta antes de autorizar un cambio.",
+    "lead": "Si en casa se oye al visitante pero la puerta del portal no se abre, una propuesta de cambio de placa no siempre explica qué se ha comprobado. Lleva a la junta lo que habéis observado y lo que queda por diagnosticar, por separado.",
+    "local": "Al solicitar la visita en Leganés, identificad el bloque y el acceso exacto. Si el recinto tiene una cancela y luego varios portales, anotad qué puerta debería abrir cada botón: el mismo número de calle no identifica necesariamente el acceso afectado.",
+    "tips": [
+      [
+        "La decisión no es «placa nueva sí o no»",
+        "Pedid que la reparación puntual y la renovación queden en partidas separadas. Si solo se ha reproducido el fallo en una puerta, no deis por afectadas todas las entradas."
+      ],
+      [
+        "Lo que debe quedar fuera de la aprobación",
+        "No autoricéis como imprescindible un cambio de monitor, placa o cerradura si el presupuesto no explica por qué. Si la puerta no se ha podido probar, anotad quién puede abrir el acceso para completar la visita."
+      ],
+      ["Separad reparación y puesta al día", "Si el equipo ya funciona excepto en la apertura, una reparación puede resolver el problema actual. Si la junta quiere añadir vídeo o accesos, pedid una segunda propuesta que indique qué terminales y puertas se ven afectados."]
+    ],
+    "sheet": {
+      "title": "Una nota para la junta en cuatro líneas",
+      "intro": "Copiad estas líneas en el orden del día o en el parte. No incluyáis nombres de vecinos, códigos ni identificadores de llaves.",
+      "rows": [
+        [
+          "Observado por el edificio",
+          "Entrada afectada: ____ · Desde cuántas viviendas se probó: ____ · Fecha: ____"
+        ],
+        [
+          "Confirmado en la visita",
+          "Prueba realizada: ____ · Resultado: ____ · Si falta la visita, dejad «pendiente de comprobar»."
+        ],
+        [
+          "Alcance de la propuesta",
+          "Reparación del portero, intervención en la apertura o ajuste de la puerta: ____ · Partida independiente: ____"
+        ],
+        [
+          "Acuerdo",
+          "Qué se aprueba: ____ · Qué queda fuera: ____ · Cómo se comprobará la apertura después: ____"
+        ]
+      ]
+    },
+    "portalGuide": [
+      "Qué comprobar si el portero llama pero no abre",
+      "llamada-y-apertura"
+    ],
+    "ask": "Dinos desde qué entrada se llama, qué puerta no abre y si ocurre desde uno o varios pisos."
+  },
+  {
+    "p": "madrid",
+    "slug": "fuenlabrada",
+    "name": "Fuenlabrada",
+    "topic": "comprobación de TDT antes y después de obras",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "h": "Antenista en Fuenlabrada: TDT colectiva antes y después de obras",
+    "desc": "Antenista en Fuenlabrada. Prepara una hoja de comprobación de la TDT antes y después de obras que afecten a la antena o al cableado común.",
+    "lead": "Antes de que una obra alcance la cubierta, la fachada o un paso de cables de la antena colectiva, dejad anotado qué se veía y en qué puntos. Al terminar, repetid la misma comprobación: sin un antes, es difícil separar una avería nueva de una que ya existía.",
+    "local": "El Ayuntamiento ha documentado actuaciones de rehabilitación en ámbitos de Distrito Centro y San Esteban. Si vuestra propia obra toca el paso de cable, la antena o el cuarto técnico, acordad con la dirección de obra y con quien pueda dar acceso cómo se hará la comprobación. El parte sirve con independencia del programa de la obra.",
+    "source": [
+      "Ayuntamiento de Fuenlabrada · ámbitos de rehabilitación",
+      "https://transparencia.ayto-fuenlabrada.es/download/Junio-2026.-Certificado-convenio-Ministerio-de-Vivienda.pdf#page=1"
+    ],
+    "tips": [
+      [
+        "Elegid un punto que funcione, no solo el que falla",
+        "Además de la toma con problemas, elegid una de referencia. Si hay varias escaleras afectadas por la obra, que cada una aporte al menos un punto representativo al parte. No hace falta identificar a los residentes."
+      ],
+      [
+        "Comparad en las mismas condiciones",
+        "Repetid con el mismo canal, la misma toma y, si podéis, el mismo televisor y cable. Si el fallo se daba por la tarde, anotad la hora de ambas pruebas. Una visita con mediciones puede aclarar un resultado que sigue variando."
+      ],
+      ["Si la obra obliga a interrumpir la señal", "Antes de que se desmonte nada, acordad quién avisará de la interrupción, quién podrá entrar al cuarto técnico y a quién se comunicará el resultado al reponer el servicio."]
+    ],
+    "sheet": {
+      "title": "Parte de TDT: una fila por toma y canal",
+      "intro": "Guardad una copia con la documentación de la obra. No subáis a la cubierta ni abráis armarios técnicos para cumplimentarla.",
+      "rows": [
+        [
+          "Punto y canal",
+          "Escalera o planta sin datos personales: ____ · Toma: ____ · Canal: ____"
+        ],
+        [
+          "Antes de la obra",
+          "Fecha y hora: ____ · Bien / pixelado / sin señal: ____ · Punto de referencia comprobado: ____"
+        ],
+        [
+          "Al terminar",
+          "Fecha y hora: ____ · Resultado en la misma toma: ____ · ¿Sigue funcionando el punto de referencia?: ____"
+        ],
+        [
+          "Pendiente al cerrar la obra",
+          "Dónde queda el fallo: ____ · Quién abre el cuarto técnico: ____ · Fecha acordada para verificar: ____"
+        ]
+      ]
+    },
+    "communityGuide": [
+      "tdt",
+      "Guía de antena colectiva para comunidades"
+    ],
+    "ask": "Indica qué parte de la obra afecta a la instalación, qué escaleras queréis comprobar y si ya hay algún canal que falla."
+  },
+  {
+    "p": "madrid",
+    "slug": "mostoles",
+    "name": "Móstoles",
+    "topic": "comparar presupuestos de videoportero",
+    "services": [
+      "videoportero",
+      "porteros",
+      "antenas"
+    ],
+    "h": "Antenista e instalación de videoportero en Móstoles",
+    "desc": "Antenista e instalación de videoportero en Móstoles. Compara dos presupuestos, con reutilización del cable o con renovación, sin perder de vista las pruebas.",
+    "lead": "Dos presupuestos para instalar un videoportero pueden parecer equivalentes hasta que uno excluye los tramos entre portales o la reparación de una canalización. Comparad los dos con las mismas puertas y viviendas antes de votar.",
+    "local": "Para una visita en Móstoles, preparad un esquema sencillo desde la entrada de calle hasta cada bloque y señalad si hay una puerta interior o entre edificios. Si los presupuestos cuentan distinto número de tramos, pedid primero que comparen el mismo recorrido.",
+    "source": [
+      "Fermax · ejemplo técnico de regeneración y tendido existente",
+      "https://fermax.com/spain/single-products/f03268-regenerador-dual-duox-plus-1s"
+    ],
+    "tips": [
+      [
+        "Que quede claro qué se conserva",
+        "Si el proveedor propone reaprovechar cable, pedidle que identifique los recorridos que ha comprobado y cuáles quedan condicionados a que se pueda acceder. Conocer el número de hilos no sustituye la comprobación del trazado y del sistema."
+      ],
+      [
+        "Que quede claro qué se repone",
+        "En la opción de cable nuevo, pedid que conste si se usa la canalización existente, quién repone acabados y qué pasa si un tubo está obstruido. Así podéis comparar la diferencia real, no solo el precio del equipo."
+      ],
+      ["Fijad las mismas prestaciones para las dos ofertas", "Decid antes si todas las viviendas necesitan vídeo, si hay dos entradas y desde dónde debe abrirse cada puerta. Dejad Wi-Fi o llaveros como partidas separadas si no son necesarios para la instalación principal."]
+    ],
+    "sheet": {
+      "title": "Cuadro de oferta: conservar o renovar el cable",
+      "intro": "Completad A y B con el instalador. Si falta una verificación, escribid «pendiente», no «incluida».",
+      "rows": [
+        [
+          "Tramos y punto más desfavorable",
+          "A · tramos que conserva y prueba prevista: ____ / B · trazado nuevo y prueba prevista: ____"
+        ],
+        [
+          "Paso de cable y acabados",
+          "A · qué podría requerir obra adicional: ____ / B · qué obra y reposición están incluidas: ____"
+        ],
+        [
+          "Prueba final al mismo nivel",
+          "A · entradas y terminales que se probarán: ____ / B · entradas y terminales que se probarán: ____"
+        ],
+        [
+          "Fuera de presupuesto",
+          "A · condiciones o exclusiones: ____ / B · condiciones o exclusiones: ____"
+        ]
+      ]
+    },
+    "communityGuide": [
+      "entrega-videoportero",
+      "Guía de comprobación al entregar el videoportero"
+    ],
+    "ask": "Dinos cuántos bloques, puertas y viviendas hay, y qué parte del cableado se propone conservar."
   }
 ]

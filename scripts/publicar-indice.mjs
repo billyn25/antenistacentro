@@ -53,4 +53,7 @@ const name = label => '/sitemap-' + label + '.xml';
 for (const label of labels) fs.writeFileSync(path.join(dist, name(label)), xml('urlset', groups[label].map(r => loc('url', r))));
 fs.writeFileSync(path.join(dist, 'sitemap.xml'), xml('sitemapindex', labels.map(label => loc('sitemap', name(label)))));
 fs.writeFileSync(path.join(dist, 'robots.txt'), 'User-agent: *\nDisallow:\nSitemap: ' + origin + '/sitemap.xml\n');
+const aliases = path.join(dist, '_redirects');
+if (fs.existsSync(aliases)) throw new Error('Revisar las redirecciones existentes antes de publicar.');
+fs.writeFileSync(aliases, 'https://antenistacentro.netlify.app/* ' + origin + '/:splat 301!\n');
 console.log('Índice de producción: ' + seen.size + ' URLs; fuera del índice: ' + (changes.length - seen.size));
