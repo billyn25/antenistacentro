@@ -1,0 +1,98 @@
+[
+  [
+    "antenas",
+    "La tele pone «Sin señal» al encender",
+    "Si estás en HDMI, selecciona el aparato que usas o cambia a TV en directo. No borres la lista de canales para comprobar la entrada.",
+    "/servicios/antenas-tdt/#entrada"
+  ],
+  [
+    "antenas",
+    "La imagen se congela solo en una habitación",
+    "Compara el mismo canal en otra toma. Si allí va bien, anota cuál es la toma que falla antes de pensar en cambiar la antena.",
+    "/servicios/antenas-tdt/#pixel"
+  ],
+  [
+    "antenas",
+    "Faltan canales, pero otros se ven bien",
+    "Apunta uno que falta y otro que funciona. La comparación ayuda más que decir «la tele no se ve».",
+    "/servicios/antenas-tdt/#canales"
+  ],
+  [
+    "antenas",
+    "La TDT falla solo a ciertas horas",
+    "Anota hora y canal durante un par de cortes. En comunidad, apunta si los vecinos lo notan al mismo tiempo.",
+    "/servicios/antenas-tdt/#intermitente"
+  ],
+  [
+    "antenas",
+    "Hay que decidir si conservar el cable de antena",
+    "Antes de desmontar o cambiarlo todo, aclara qué tomas se necesitan y cuáles funcionan con el mismo televisor.",
+    "/aprovechar-instalacion/"
+  ],
+  [
+    "porteros",
+    "Hay llamada, pero la puerta no abre",
+    "Escucha si hay un clic y comprueba si el fallo sucede también desde otros pisos. No fuerces el cerradero.",
+    "/servicios/reparacion-porteros/"
+  ],
+  [
+    "porteros",
+    "En el portero solo se oye en un sentido",
+    "Indica quién no oye a quién: el visitante o quien está en casa. Si hay dos placas, prueba con ambas.",
+    "/servicios/reparacion-porteros/"
+  ],
+  [
+    "porteros",
+    "No llaman a una vivienda concreta",
+    "Antes de elegir otro telefonillo, compara con otro timbre de la misma placa y revisa si el terminal está en silencio.",
+    "/servicios/reparacion-porteros/"
+  ],
+  [
+    "videoportero",
+    "Quiero instalar vídeo sin romper la fachada",
+    "Fotografía la referencia visible de la placa y mide su hueco sin desmontarla. La compatibilidad no se decide solo por el número de cables.",
+    "/servicios/instalacion-videoportero/"
+  ],
+  [
+    "videoportero",
+    "Tengo puerta peatonal y portón de vehículos",
+    "Decide cuál abrirá cada botón. Pide que prueben llamada, imagen y ambas aperturas por separado.",
+    "/servicios/instalacion-videoportero/"
+  ],
+  [
+    "videoportero",
+    "El portal cambia de placa, pero queremos guardar los llaveros",
+    "Confirma si el lector pertenece a la placa o a una central independiente antes de pedir la sustitución.",
+    "/servicios/instalacion-videoportero/#control-accesos"
+  ],
+  [
+    "comunidades",
+    "Dos presupuestos parecen iguales",
+    "Compara qué incluyen en cableado, acceso a las viviendas y pruebas de entrega, no solo el total.",
+    "/comunidades/#presupuesto"
+  ],
+  [
+    "camaras",
+    "En el móvil se ve, pero no hay grabaciones",
+    "Apunta las cámaras afectadas y desde qué fecha. No formatees el disco para comprobarlo.",
+    "/servicios/camaras-videovigilancia/"
+  ],
+  [
+    "camaras",
+    "En la finca no hay internet fijo",
+    "Decide si necesitas grabar allí o ver desde fuera. Son requisitos distintos y la cobertura móvil se comprueba en el punto de instalación.",
+    "/servicios/camaras-videovigilancia/"
+  ],
+  [
+    "alarmas",
+    "La alarma avisa siempre al cerrar",
+    "Apunta hora, zona y mensaje exacto. No dejes la alarma desactivada para ocultar el aviso.",
+    "/servicios/alarmas/"
+  ],
+  [
+    "alarmas",
+    "Vas a comparar dos alarmas",
+    "Separa equipo, mantenimiento y quién recibe los avisos. Mira si hay cuota o permanencia antes de comparar el precio.",
+    "/servicios/alarmas/"
+  ]
+]

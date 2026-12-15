@@ -823,5 +823,143 @@
         "Indica si se añadió un repartidor o una toma. No des por válida una medición hecha antes de ese cambio: interesa probar con la instalación en su estado de uso."
       ]
     ]
+  },
+  {
+    "p": "madrid",
+    "slug": "aranjuez",
+    "name": "Aranjuez",
+    "kind": "municipio",
+    "topic": "sustituir la placa en el casco histórico",
+    "services": [
+      "porteros",
+      "videoportero",
+      "antenas"
+    ],
+    "h": "Reparación e instalación de videoporteros en Aranjuez",
+    "desc": "Guía para revisar un portero en Aranjuez y decidir si conservar el hueco de la placa al pasar a vídeo en un edificio del casco.",
+    "lead": "Cuando el problema es una sola llamada o un pulsador, cambiar todas las viviendas a vídeo puede ser otro encargo completamente distinto. Separa la avería del proyecto de renovación.",
+    "local": "El casco histórico forma parte del Paisaje Cultural de Aranjuez. Si el trabajo afecta a una fachada protegida, no presupuestes ampliar el hueco sin revisar si se puede conservar y qué condiciones tiene ese inmueble en concreto.",
+    "source": [
+      "Ayuntamiento de Aranjuez · Paisaje Cultural",
+      "https://www.aranjuez.es/paisaje-cultural-de-aranjuez-patrimonio-mundial/"
+    ],
+    "ask": "Número de portales, dimensiones visibles de la placa y qué función concreta ha dejado de responder.",
+    "tips": [
+      [
+        "Un pulsador no llama",
+        "Prueba si desde la misma entrada se llama a otra vivienda. Eso permite distinguir un fallo localizado de uno que afecta a todos, sin desmontar la placa."
+      ],
+      [
+        "Quieres pasar a vídeo sin tocar el hueco",
+        "Pide que la oferta explique cómo se adaptará el marco, si el nuevo objetivo de la cámara queda a una altura útil y qué reparación de acabado incluye."
+      ],
+      [
+        "Hay que conservar los dos accesos",
+        "Si una vivienda puede recibir llamadas desde la calle y desde la entrada interior, exige una prueba de ambos recorridos y del abrepuertas que corresponde a cada uno."
+      ]
+    ]
+  },
+  {
+    "p": "toledo",
+    "slug": "ugena",
+    "name": "Ugena",
+    "kind": "municipio",
+    "topic": "TDT al mover el televisor a otra habitación",
+    "services": [
+      "antenas",
+      "porteros"
+    ],
+    "h": "Antenista en Ugena: TDT y tomas en vivienda",
+    "desc": "Cómo comprobar la TDT en una toma que no funciona en Ugena y preparar un aviso sin pedir un cambio de antena a ciegas.",
+    "lead": "Si el fallo aparece justo al mover la televisión, apunta qué combinación de televisor, cable y toma usabas antes y cuál usas ahora. Cambia una sola cosa por prueba.",
+    "local": "El Ayuntamiento de Ugena distingue el municipio y sus urbanizaciones y sitúa su término junto a municipios de Toledo y Madrid. Si el aviso viene de una urbanización, indica nombre y municipio: el técnico necesita saber en qué vivienda ocurre, no decidirlo por el nombre de la zona.",
+    "source": [
+      "Ayuntamiento de Ugena · datos del municipio",
+      "https://www.ugena.es/datos-de-interes/"
+    ],
+    "ask": "Misma cadena, dos tomas comparadas y qué cable usaste en cada una.",
+    "tips": [
+      [
+        "En la toma anterior funciona",
+        "Lleva el mismo cable corto a la toma nueva y verifica que el televisor sigue en TV terrestre. Si el fallo sigue ligado a esa toma, no resintonices para comprobarla."
+      ],
+      [
+        "En la pared hay más de un conector",
+        "Si la placa distingue TV y SAT, conecta el televisor a la salida TV para la prueba de TDT. Fotografía las marcas visibles, sin retirar la tapa."
+      ],
+      [
+        "La toma nueva nunca dio imagen",
+        "Dilo en el aviso: interesa comprobar si realmente está conectada a la distribución y si recibe la misma señal que la toma que sí funciona."
+      ]
+    ]
+  },
+  {
+    "p": "guadalajara",
+    "slug": "abanades",
+    "name": "Abánades",
+    "kind": "municipio",
+    "topic": "cortes de TDT en el casco del Tajuña",
+    "services": [
+      "antenas",
+      "porteros"
+    ],
+    "h": "Antenista en Abánades: cortes de TDT en casa",
+    "desc": "En Abánades, anota canal, hora y tomas afectadas antes de revisar la recepción. Guía para una vivienda o varias casas.",
+    "lead": "La señal se comprueba en el inmueble. Si alguna noche se corta la imagen, un canal concreto y la hora aproximada ayudan más que volver a buscar todos los canales.",
+    "local": "La Diputación sitúa el núcleo de Abánades sobre una elevación junto al Tajuña, con la iglesia de San Pedro en la parte alta. La calle, o una referencia como San Pedro, ayuda a ubicar el aviso; no permite saber qué antena necesitas sin medir.",
+    "source": [
+      "Diputación de Guadalajara · Abánades",
+      "https://www.dguadalajara.es/web/guest/content-detail/-/journal_content/56_INSTANCE_bE0I/10128/61325"
+    ],
+    "ask": "Referencia de la vivienda, canal que se corta y si ocurre en una toma o en todas.",
+    "tips": [
+      [
+        "Corte desde una tormenta",
+        "Desde dentro, prueba una segunda toma. Si fallan las dos, avisa de cuándo empezó y si parpadea o desaparece la señal. No subas a comprobar el mástil."
+      ],
+      [
+        "Falla al mismo tiempo en otra casa",
+        "Apuntad el canal y la hora por separado. Una coincidencia orienta el diagnóstico; no basta para atribuir el problema al repetidor ni al equipo de las casas."
+      ],
+      [
+        "Después de medir",
+        "Pide que te enseñen el canal que provocó el aviso en una toma donde lo veías mal. Si el corte es intermitente, conserva los horarios para comparar."
+      ]
+    ]
+  },
+  {
+    "p": "guadalajara",
+    "slug": "torremocha-del-campo",
+    "name": "Torremocha del Campo",
+    "kind": "municipio",
+    "topic": "avisos por núcleo y fallo de portero",
+    "services": [
+      "porteros",
+      "videoportero",
+      "antenas"
+    ],
+    "h": "Reparar el portero en Torremocha del Campo y sus núcleos",
+    "desc": "Distingue ubicación y síntoma al preparar un aviso de portero en Torremocha del Campo o Torrecuadrada de los Valles.",
+    "lead": "Cuando la misma consulta menciona un municipio y una localidad, anota ambos. Así no se pierde el dato que sitúa realmente la instalación.",
+    "local": "Torrecuadrada de los Valles forma parte de Torremocha del Campo. Torrecuadradilla es otro municipio. Si el portero está en Torrecuadrada, escribe el nombre completo al preparar el resumen.",
+    "source": [
+      "Ministerio de Cultura · Torrecuadrada de los Valles",
+      "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/80850"
+    ],
+    "ask": "Núcleo completo, número de entradas y si se oye, se ve y se puede abrir desde dentro.",
+    "tips": [
+      [
+        "El timbre dejó de sonar al cambiar el terminal",
+        "Conserva la referencia del aparato anterior si la tienes. No basta con que los dos se parezcan: el tipo de llamada y el sistema tienen que ser compatibles."
+      ],
+      [
+        "La puerta abre unas veces y otras no",
+        "Anota si ocurre al pulsar desde el terminal y si con la llave abre normalmente. Diferenciar cerradura y señal de apertura evita pedir un cambio de placa por error."
+      ],
+      [
+        "El terminal es antiguo y quieres vídeo",
+        "Separa en el encargo la reparación que buscas ahora de una renovación futura. Pide confirmar si se puede aprovechar el paso del cable y qué parte habría que sustituir."
+      ]
+    ]
   }
 ]

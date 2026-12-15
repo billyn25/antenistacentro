@@ -8,7 +8,7 @@ const more=document.querySelector('#mas-lugares');
 const start=new URLSearchParams(location.search);
 const provinces={madrid:'Madrid',toledo:'Toledo',guadalajara:'Guadalajara'};
 const key=s=>s.normalize('NFD').replace(/\p{Diacritic}/gu,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
-const aliases={'san blas canillejas':['san blas'],'puente de vallecas':['vallecas'],'villa de vallecas':['vallecas'],'casar el':['el casar'],'yebes':['valdeluz']};
+const aliases={'san blas canillejas':['san blas'],'puente de vallecas':['vallecas'],'villa de vallecas':['vallecas'],'casar el':['el casar'],'yebes':['valdeluz'],'torremocha del campo':['torrecuadrada de los valles']};
 let data,pending,run=0,filtered=[],visible=0;
 const size=18;
 function load(){

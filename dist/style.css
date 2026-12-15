@@ -89,3 +89,14 @@
 .footer-centro nav ul{list-style:none;padding:0;margin:0}
 .footer-centro nav a{display:inline-flex;align-items:center;min-height:33px;color:#07585a;text-underline-offset:.18em}
 @media(max-width:680px){.footer-centro{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.1rem .85rem}.footer-contact{grid-column:1/-1}.footer-centro nav a{min-height:44px}.site-footer{padding-bottom:max(4.7rem,calc(4.1rem + env(safe-area-inset-bottom,0px)))}}
+
+.guide-tips{margin:1rem 0 1.7rem;padding:1.05rem 1.15rem;border:1px solid #c9ded8;border-inline-start:4px solid #07585a;border-radius:.32rem;background:#edf5f2;max-width:48rem}
+.guide-tips-head{display:flex;align-items:center;justify-content:space-between;gap:.45rem 1rem;flex-wrap:wrap}
+.guide-tips h3{margin:.35rem 0}.guide-tips article p{margin:0 0 .45rem}
+.guide-tips-next{border:1px solid #467674;border-radius:.3rem;min-height:44px;padding:.3rem .65rem;background:white;color:#07585a;font:inherit;font-weight:650;cursor:pointer}
+.guide-tips [hidden]{display:none}
+.tip-home .guide-tips{margin-top:0}
+.tdt-sintomas{padding-top:1.4rem}
+.tdt-sintomas dt{font-weight:750;margin:1rem 0 .2rem;scroll-margin-top:1rem}
+.tdt-sintomas dd{margin:0 0 .6rem;color:#344a59}
+.entry-intro a{color:#07585a;font-weight:650;text-underline-offset:.18em}
