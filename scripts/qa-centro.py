@@ -35,7 +35,9 @@ for p in files:
  assert len(ids)==len(set(ids)),p
  assert soup.xpath('//button[@aria-controls="contacto-rapido"]/text()')==['Contactar'],p
  assert soup.xpath('//dialog[@id="contacto-rapido" and not(@open)]'),p
- assert soup.xpath('count(//dialog//a[@href="tel:+34614789945"])')==2,p
+ assert soup.xpath('//dialog//a[@href="tel:+34614789945"]/text()')==['Llamar'],p
+ assert soup.xpath('//dialog//a[@href="https://wa.me/34614789945"]/text()')==['WhatsApp'],p
+ assert soup.xpath('count(//a[contains(@href,"wa.me/")])')==1,p
  assert soup.xpath('count(//footer//a[@href="tel:+34614789945"])')==1,p
  assert soup.xpath('//footer//a[@href="/privacidad/"]/text()')==['Privacidad'],p
  assert soup.xpath('//footer//a[@href="/privacidad/#cookies"]/text()')==['Cookies'],p
