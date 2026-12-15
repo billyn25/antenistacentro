@@ -997,5 +997,252 @@
         "Separa en el encargo la reparación que buscas ahora de una renovación futura. Pide confirmar si se puede aprovechar el paso del cable y qué parte habría que sustituir."
       ]
     ]
+  },
+  {
+    "p": "madrid",
+    "slug": "torrelodones",
+    "name": "Torrelodones",
+    "topic": "videoportero entre la casa y el acceso exterior",
+    "services": [
+      "porteros",
+      "videoportero",
+      "antenas"
+    ],
+    "h": "Instalación y reparación de videoporteros en Torrelodones",
+    "desc": "Diagnóstico del videoportero en Torrelodones: distancia al acceso, timbre sin imagen, dos aperturas y desvío de llamadas al móvil.",
+    "lead": "Si la puerta queda lejos de la vivienda, conviene saber si falla la llamada interior, la imagen o el acceso desde el móvil antes de valorar un monitor nuevo.",
+    "local": "El Ayuntamiento distingue La Colonia del centro del municipio. Para organizar una visita indica la zona y, si un acceso peatonal y otro de vehículos llevan a la misma finca por puntos distintos, cuál tiene la placa y desde cuál se nota el fallo.",
+    "source": [
+      "Ayuntamiento de Torrelodones · La Colonia",
+      "https://torrelodones.es/el-registro-general-del-ayuntamiento-ahora-tambien-en-la-colonia/"
+    ],
+    "tips": [
+      [
+        "La pantalla de casa funciona, pero el móvil no suena",
+        "Haz una llamada real desde la calle mientras alguien mira el monitor. Si la llamada se recibe dentro, comprueba aparte la conexión del equipo y las notificaciones del móvil. No se diagnostica igual que si tampoco suena el monitor."
+      ],
+      [
+        "El pulsador de la cancela funciona pero falta imagen",
+        "Dinos si la pantalla muestra su menú y si se oye al visitante. Si ya hay cable entre la cancela y la casa, interesa saber por dónde pasa y si existe un punto intermedio; no se puede prometer su reutilización solo por el número de hilos."
+      ],
+      [
+        "La cancela y el portón se abren por separado",
+        "Aclara qué mando debe abrir cada acceso. En una instalación nueva prueba la llamada y las dos aperturas con las hojas en su posición normal; ver imagen en el monitor no verifica que funcione el cierre."
+      ]
+    ],
+    "decision": [
+      "Qué debe quedar claro en el presupuesto",
+      "Que indique qué cableado se conserva, qué puerta controla la placa, cómo se alimentará el sistema y si se incluye el desvío al móvil. Si la propuesta añade Wi‑Fi, exige que la llamada local siga comprobada como una función aparte."
+    ],
+    "ask": "Zona, acceso que falla, si se oye en casa, modelo visible y si hay puerta peatonal y portón separados.",
+    "portalGuide": [
+      "El monitor funciona, pero el móvil no avisa",
+      "monitor-wifi"
+    ]
+  },
+  {
+    "p": "madrid",
+    "slug": "coslada",
+    "name": "Coslada",
+    "topic": "lector de llaveros y portero con dos accesos",
+    "services": [
+      "porteros",
+      "videoportero"
+    ],
+    "h": "Reparación de porteros automáticos y videoporteros en Coslada",
+    "desc": "Qué anotar en Coslada si falla el videoportero de una entrada o si la placa del edificio no abre con los llaveros.",
+    "lead": "Una puerta puede seguir abriendo desde el telefonillo aunque su lector deje de aceptar un llavero. Esa diferencia evita pedir un cambio de placa que no toca.",
+    "local": "Si el aviso es para una comunidad del Barrio del Puerto, indica el nombre del acceso que falla y si la comunidad también abre desde un patio o un segundo portal. El barrio por sí solo no identifica qué placa comparten las viviendas.",
+    "source": [
+      "Ayuntamiento de Coslada · Barrio del Puerto",
+      "https://coslada.es/blog/coslada-presenta-la-iv-feria-del-barrio-del-puerto-que-tendra-lugar-el-primer-sabado-de-octubre/"
+    ],
+    "tips": [
+      [
+        "La puerta abre desde casa pero no con el llavero",
+        "Prueba en la misma puerta con otro llavero autorizado, sin cambiar ajustes. Si el segundo funciona, pide al administrador comprobar el alta del primero. Si fallan todos, anota si el lector muestra luz o emite un aviso."
+      ],
+      [
+        "El lector avisa, pero el cierre no se libera",
+        "Pide a alguien del edificio que pruebe la apertura desde el telefonillo. Si tampoco abre, la prueba útil pasa al cierre y a su alimentación. Indica si el fallo solo sucede al estar la hoja completamente cerrada."
+      ],
+      [
+        "Se cambia la placa, no necesariamente todos los llaveros",
+        "Antes de aprobar la obra, identifica si varios accesos usan el mismo lector o central. Pide una prueba con credenciales autorizadas en cada puerta que se pretenda conservar y por quién se tramitarán las bajas."
+      ]
+    ],
+    "decision": [
+      "Una prueba de entrega más útil",
+      "Probad llamada, conversación, imagen si la hay y apertura en el acceso intervenido. Después repetid la apertura con un llavero habitual en la otra puerta. Así se comprueba que la reparación no ha dejado una entrada fuera del sistema."
+    ],
+    "ask": "Barrio, puerta que falla, si reconoce el llavero y si abre desde el telefonillo.",
+    "portalGuide": [
+      "Cuando el lector RFID no abre",
+      "lector-rfid"
+    ]
+  },
+  {
+    "p": "toledo",
+    "slug": "sonseca",
+    "name": "Sonseca",
+    "topic": "Antena 3 y grupos de canales que se pixelan",
+    "services": [
+      "antenas",
+      "porteros"
+    ],
+    "h": "Antenista en Sonseca: Antena 3 y averías de TDT",
+    "desc": "Qué comprobar si Antena 3 se pixela en Sonseca o Casalgordo: misma cadena en varias tomas, recepción irregular y antena colectiva.",
+    "lead": "Si Antena 3 se corta pero otras cadenas funcionan, evita volver a sintonizar mientras falla. Primero interesa saber dónde se repite el corte y qué canales siguen estables.",
+    "local": "La Diputación distingue Sonseca de su pedanía de Casalgordo. Indica cuál es el punto del aviso: la experiencia de otra vivienda o del otro núcleo no permite asegurar que en tu toma llegue el mismo grupo de canales con la misma calidad.",
+    "source": [
+      "Diputación de Toledo · Sonseca y Casalgordo",
+      "https://www.diputoledo.es/global/11/50/169/dir-municipios/S/45163"
+    ],
+    "tips": [
+      [
+        "Solo aparece el defecto en el dormitorio",
+        "Pon la misma cadena en el salón al mismo tiempo, no compares lo que pasó ayer. Si puedes, intercambia solo el cable corto entre el televisor y la toma; cambiar televisor, cable y habitación a la vez oculta dónde se queda el problema."
+      ],
+      [
+        "La escalera se queja del mismo canal",
+        "Pide a dos viviendas que anoten hora y cadena, y que indiquen otra que conservan. Si coincide, el aviso sirve para medir el grupo afectado antes y después de la central en lugar de revisar todos los televisores uno a uno."
+      ],
+      [
+        "El fallo empezó con tiempo lluvioso",
+        "Distingue si los cortes ocurren durante el chaparrón o se mantienen después. Si se repite, interesa revisar conectores de exterior y cable, no decidir por el parte meteorológico que el previo está mojado."
+      ]
+    ],
+    "decision": [
+      "Si la pantalla vuelve a verse antes de la visita",
+      "Guarda una hora aproximada del corte y si se repetía en la misma toma. Una medición con la señal ya recuperada merece interpretarse junto a ese patrón, no dar automáticamente la incidencia por resuelta."
+    ],
+    "ask": "Sonseca o Casalgordo, canal, hora aproximada y tomas o viviendas afectadas.",
+    "tdtGuide": [
+      "Ver la guía cuando Antena 3 se pixela",
+      "antena-3-pixela"
+    ]
+  },
+  {
+    "p": "toledo",
+    "slug": "orgaz",
+    "name": "Orgaz",
+    "topic": "antena exterior y daños después de rachas de viento",
+    "services": [
+      "antenas",
+      "porteros"
+    ],
+    "h": "Antenista en Orgaz y Arisgotas: averías de antena exterior",
+    "desc": "Cómo preparar un aviso en Orgaz o Arisgotas si se ha movido la antena, hay piezas flojas o se pierde televisión después de una racha.",
+    "lead": "Si desde la calle se ve que el mástil se ha torcido, el primer problema es la fijación. Recuperar la imagen no demuestra que la antena haya quedado segura.",
+    "local": "El Ayuntamiento identifica Arisgotas como pedanía. Indica si el aviso es allí o en el núcleo de Orgaz. Si llamas por una segunda vivienda, aclara quién puede abrir o acompañar al técnico sin enviar llaves ni códigos por el formulario.",
+    "source": [
+      "Ayuntamiento de Orgaz · Pedanía de Arisgotas",
+      "https://www.ayto-orgaz.es/comunicacion/gobierno.html"
+    ],
+    "tips": [
+      [
+        "Hay un tramo colgando sobre un patio",
+        "Mantén el paso despejado y no intentes recoger la antena tirando del cable. Describe dónde se ve la pieza desde un punto seguro y si queda sobre un acceso en uso. La prioridad es que nadie pase por debajo."
+      ],
+      [
+        "La antena sigue en pie, pero la señal se corta",
+        "Compara varias tomas y apunta si también se pierde señal sin viento. Una inspección técnica puede distinguir un soporte que se mueve, un conector deteriorado o una avería posterior en el reparto."
+      ],
+      [
+        "Hay una caja de antena rota",
+        "No subas a leer la etiqueta. Si el técnico confirma que es la caja del dipolo y el resto está firme, puede mirar si existe recambio compatible antes de valorar cambiar la antena completa."
+      ]
+    ],
+    "decision": [
+      "Qué verificar al terminar",
+      "Pide comprobar la sujeción y el estado del cable, además de volver a probar en la toma que fallaba. Si se cambia una pieza, que quede claro si fue soporte, conjunto receptor o amplificación."
+    ],
+    "ask": "Orgaz o Arisgotas, pieza visible desde el suelo, si queda sobre un acceso y si falla una o varias tomas.",
+    "tdtGuide": [
+      "Qué hacer si la antena se ha movido con el viento",
+      "antena-caida-viento"
+    ]
+  },
+  {
+    "p": "guadalajara",
+    "slug": "pastrana",
+    "name": "Pastrana",
+    "topic": "sustituir el videoportero sin agrandar el hueco de la placa",
+    "services": [
+      "videoportero",
+      "porteros"
+    ],
+    "h": "Instalación y cambio de videoporteros en Pastrana",
+    "desc": "Opciones para cambiar un portero por videoportero en Pastrana: hueco de la placa, fachada y comprobaciones antes de proponer una obra.",
+    "lead": "Si la placa antigua está empotrada y quieres añadir cámara, no elijas el frontal solo por el tamaño aparente. Importan la caja, el recorrido de cable y el ángulo real desde el que se pulsa.",
+    "local": "La oficina de turismo sitúa el Palacio Ducal en la Plaza de la Hora. Si la entrada está en ese entorno y el proyecto implica modificar lo que se ve desde la calle, consulta antes con el Ayuntamiento y la comunidad. La ubicación no implica por sí sola el mismo condicionante para todos los inmuebles.",
+    "source": [
+      "Turismo de Pastrana · Palacio Ducal y Plaza de la Hora",
+      "https://turismo.pastrana.org/oficina-de-turismo-pastana/"
+    ],
+    "tips": [
+      [
+        "Quieres conservar el hueco original",
+        "Envía una foto frontal y otra lateral tomadas desde el acceso sin abrir la placa. Distinguid el hueco de la caja del tamaño total del embellecedor. Las medidas definitivas se toman al valorar la instalación."
+      ],
+      [
+        "Se puede conservar el portero, pero falla la voz",
+        "Explica quién oye a quién y si una segunda vivienda nota lo mismo. La reparación del módulo de calle es una opción a comprobar, no una razón para sustituir monitores ni agrandar el hueco por adelantado."
+      ],
+      [
+        "Por la tarde hay contraluz en la puerta",
+        "Haced una llamada a una hora problemática y observad si la cara queda en sombra. Pide que la prueba de entrega se repita con esa iluminación y con un visitante a distancia normal del pulsador."
+      ]
+    ],
+    "decision": [
+      "Antes de aceptar una canaleta exterior",
+      "Pide dos alcances si existen alternativas: conservar salida y marco con adaptación, o modificar el paso y rematar la fachada. Debe quedar por escrito cuál se ha presupuestado y qué resuelve cada uno."
+    ],
+    "ask": "Zona, imagen de la placa sin desmontarla, si el equipo funciona y si se quiere conservar el hueco.",
+    "portalGuide": [
+      "Cuándo revisar el grupo fónico antes de cambiar la placa",
+      "grupo-fonico"
+    ]
+  },
+  {
+    "p": "guadalajara",
+    "slug": "siguenza",
+    "name": "Sigüenza",
+    "topic": "previo de mástil mojado y TDT que vuelve al secar",
+    "services": [
+      "antenas",
+      "videoportero"
+    ],
+    "h": "Antenista en Sigüenza: cortes de TDT después de llover",
+    "desc": "Guía de antena en Sigüenza y sus pedanías si la TDT se corta tras llover: previo de mástil, cable coaxial y tomas que fallan.",
+    "lead": "Que la televisión vuelva al secarse no demuestra que el previo esté averiado. Puede entrar agua por un conector o quedar humedad dentro del cable; interesa localizar por dónde antes de cambiar una pieza.",
+    "local": "El Ayuntamiento enumera pedanías como Guijosa y Palazuelos. Si la vivienda no está en el núcleo de Sigüenza, indica cuál es. Para reproducir la avería cuenta lo que ocurre en esa instalación, no qué canales recibe alguien del núcleo principal.",
+    "source": [
+      "Ayuntamiento de Sigüenza · Núcleos y pedanías",
+      "https://www.siguenza.es/archivosUser/Bandos/PROGRAMA_SAN_ROQUE_SIGUENZA_2024.pdf#page=22"
+    ],
+    "tips": [
+      [
+        "Se pierde toda la lista tras la lluvia",
+        "No lances otra búsqueda durante el corte. Comprueba desde un punto seco si pasa en todas las tomas y si todavía se ve algún canal. Solo anota lo que puedes observar desde dentro."
+      ],
+      [
+        "Recupera señal en una toma y no en otra",
+        "No des por bueno el primer televisor que recupera imagen. Deja identificadas ambas tomas para comprobar si el fallo persiste en un tramo interior o si todas empeoran al mismo tiempo cuando entra humedad."
+      ],
+      [
+        "Ya se cambió una fuente y volvió a fallar",
+        "Anota cuándo se cambió y si la recaída coincidió con otra lluvia. Pide revisar por dónde entra el cable, sus conexiones exteriores y el propio previo; no sustituir la misma pieza otra vez sin aclarar la entrada de agua."
+      ]
+    ],
+    "decision": [
+      "Cómo dejar cerrado el aviso",
+      "Además de mostrar los canales, el técnico debe indicar qué encontró húmedo o dañado, qué entrada quedó sellada y si hubo que revisar el coaxial. Si no pudo confirmar humedad, presenta el diagnóstico como pendiente, no como una reparación probada."
+    ],
+    "ask": "Núcleo, cuándo llovió, cuánto duró el corte, número de tomas y si hubo reemplazos previos.",
+    "tdtGuide": [
+      "Guía de previo de mástil mojado y entrada de agua",
+      "previo-mojado"
+    ]
   }
 ]
