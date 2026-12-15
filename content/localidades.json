@@ -1244,5 +1244,251 @@
       "Guía de previo de mástil mojado y entrada de agua",
       "previo-mojado"
     ]
+  },
+  {
+    "p": "madrid",
+    "slug": "ajalvir",
+    "name": "Ajalvir",
+    "topic": "videoportero en naves con acceso de visitas y mercancías",
+    "services": [
+      "porteros",
+      "videoportero",
+      "antenas"
+    ],
+    "h": "Antenista en Ajalvir y reparación de videoporteros",
+    "desc": "Atención de antenas y videoporteros en Ajalvir. Cómo preparar un aviso en el polígono Conmar con entrada peatonal y acceso de mercancías.",
+    "lead": "Si en la nave llaman desde el acceso de mercancías y solo oyes al visitante en recepción, no des por rota la placa: primero reproduce el fallo desde la otra entrada.",
+    "local": "El plano del Consorcio Regional de Transportes identifica por separado el casco y el polígono industrial Conmar. Si el aviso es para una nave, indica el acceso habitual de visitas y si la placa de carga llama a recepción o a un terminal distinto. Así no se prueba una puerta que funciona mientras la otra queda sin revisar.",
+    "source": [
+      "Consorcio Regional de Transportes · plano de Ajalvir",
+      "https://www.crtm.es/media/nlrcuam1/serie_6_ajalvir_plano.pdf#page=1"
+    ],
+    "tips": [
+      [
+        "La llamada se oye en recepción, pero no en el taller",
+        "Haz que alguien llame desde ambas entradas cuando el taller esté funcionando. Anota si el equipo llega a sonar en un lugar que no se oye o si el terminal previsto no activa nada. Son revisiones distintas."
+      ],
+      [
+        "El visitante no oye la respuesta por una sola puerta",
+        "Prueba en el mismo terminal desde ambos accesos. Si el audio de vuelta falla solo en la puerta de carga, indica esa diferencia antes de pedir un monitor nuevo o modificar un sistema que sí funciona desde la entrada peatonal."
+      ],
+      [
+        "Preparar un cambio sin parar los accesos",
+        "Define quién recibirá las llamadas en cada entrada y qué puerta debe abrir cada tecla. Pide una prueba con un visitante y otra con una entrega desde el acceso de mercancías."
+      ]
+    ],
+    "decision": [
+      "Qué dejar por escrito",
+      "Enumera las entradas, los puntos interiores que reciben llamada y las aperturas que quedan en uso. Si la placa actual se puede conservar, pide que distingan una reparación de audio de una ampliación de terminales."
+    ],
+    "ask": "Casco o Conmar, entrada que falla, terminal que recibe la llamada y qué sentido del audio no se oye.",
+    "portalGuide": [
+      "Qué revisar si falla el audio del grupo fónico",
+      "grupo-fonico"
+    ]
+  },
+  {
+    "p": "madrid",
+    "slug": "alcorcon",
+    "name": "Alcorcón",
+    "topic": "videoportero negro en una escalera o una entrada",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "h": "Antenista y reparación de videoporteros en Alcorcón",
+    "desc": "Servicios de antenas y porteros en Alcorcón. Cómo distinguir un monitor sin imagen de una avería de cámara en una entrada compartida.",
+    "lead": "Si el visitante llama y se oye bien, pero solo una entrada se queda sin imagen, no es lo mismo que un monitor apagado. Identifica el acceso y cuántos vecinos lo reproducen.",
+    "local": "El plano municipal diferencia áreas como Ensanche Sur y Parque Oeste. En un conjunto con varios portales, añade el barrio y di si falló la placa exterior, una entrada desde el patio o una placa de escalera. Indica el acceso, no solo el nombre de la comunidad.",
+    "source": [
+      "Ayuntamiento de Alcorcón · plano de barrios del PMUS",
+      "https://www.ayto-alcorcon.es/sites/default/files/2025-12/PMUS%20Alcorcon%202025_0.pdf#page=25"
+    ],
+    "tips": [
+      [
+        "Pantalla negra en una llamada real",
+        "Comprueba si se ve el menú del monitor y si el visitante puede hablar. Si el menú aparece, no describas el aviso como que el monitor no enciende. Anota desde qué acceso sucede y si la pantalla funciona cuando llama la otra placa."
+      ],
+      [
+        "Otro vecino sí ve al visitante",
+        "La comparación vale si ambos prueban desde la misma entrada. Si un piso conserva imagen y otro no, interesa identificar primero si están en la misma escalera y cuándo empezó, antes de proponer otra cámara de calle."
+      ],
+      [
+        "Preparad la prueba con un vecino de otro portal",
+        "Para cerrar la intervención, verificad una llamada con imagen desde la entrada afectada y otra desde la que no fallaba. Así no se da por resuelto el vídeo de un portal al probar el equivocado."
+      ]
+    ],
+    "decision": [
+      "Guarda tres datos antes de cambiar nada",
+      "Entrada exacta, si hay audio y cuántas viviendas reproducen la pantalla negra. No hace falta enviar fotos de visitantes ni tocar la configuración de los vecinos."
+    ],
+    "ask": "Barrio, entrada, si se ve el menú, si hay audio y cuántas viviendas lo han comprobado.",
+    "portalGuide": [
+      "Pantalla azul o negra durante la llamada",
+      "pantalla-sin-imagen"
+    ]
+  },
+  {
+    "p": "toledo",
+    "slug": "fuensalida",
+    "name": "Fuensalida",
+    "topic": "cámaras en muelles y accesos con contraluz",
+    "services": [
+      "antenas",
+      "porteros",
+      "camaras"
+    ],
+    "h": "Antenista y cámaras de videovigilancia en Fuensalida",
+    "desc": "Atención de antenas, porteros y CCTV en Fuensalida. Qué revisar en un acceso de nave con contraluz, faros o grabaciones que no se encuentran.",
+    "lead": "Una cámara puede dar una imagen aceptable de día y perder el detalle cuando se abre el portón. Antes de cambiar el equipo, decide qué detalle necesitas conservar y en qué momento.",
+    "local": "El Ayuntamiento identifica el polígono industrial La Golondrina en su documentación urbanística. Si el aviso es para una nave, indica si la zona afectada es el acceso peatonal, la entrada de vehículos o una puerta de carga. El encuadre necesario no es el mismo y no tiene por qué incluir la vía pública.",
+    "source": [
+      "Ayuntamiento de Fuensalida · documentación de La Golondrina",
+      "https://www.fuensalida.com/areas-y-servicios/urbanismo-y-obras/normas-subsidiarias"
+    ],
+    "tips": [
+      [
+        "El portón abierto deja la entrada a contraluz",
+        "Anota si el visitante se ve desde el interior con el portón abierto y cerrado. Haz la comparación a la hora problemática. Una imagen de prueba tomada solo con luz uniforme no demuestra que la cámara sirva para el acceso."
+      ],
+      [
+        "Hay imagen en directo, pero no encuentras el vídeo",
+        "Antes de tocar el grabador, apunta el nombre de la cámara y la hora que muestra el equipo. Comprueba si hay grabaciones de otros canales en la misma franja. No formatees el disco para probar."
+      ],
+      [
+        "Con los faros encendidos desaparece el detalle",
+        "Define si necesitas distinguir una persona dentro del acceso o revisar una maniobra. Pide una prueba nocturna desde el punto de paso, con la iluminación habitual, en vez de pedir más megapíxeles sin revisar el ángulo."
+      ]
+    ],
+    "decision": [
+      "Comprueba lo que se incluye",
+      "Que el presupuesto distinga mover la cámara, sustituirla o revisar el grabador. Se comprueba por separado la imagen en pantalla y que el equipo pueda recuperar el fragmento guardado."
+    ],
+    "ask": "La Golondrina u otra zona de Fuensalida, acceso, horario y si falla la imagen, la grabación o las dos."
+  },
+  {
+    "p": "toledo",
+    "slug": "mora",
+    "name": "Mora",
+    "topic": "CMM se pierde al cambiar de televisor o receptor",
+    "services": [
+      "antenas",
+      "porteros"
+    ],
+    "h": "Antenista en Mora: diagnóstico de TDT y canales de Castilla-La Mancha",
+    "desc": "Qué comprobar en Mora si no aparece CMM al cambiar de televisor o receptor: antena terrestre, lista de canales y comparación entre tomas.",
+    "lead": "Si cambiaste de televisor y ahora faltan los canales autonómicos, comprueba si el equipo nuevo está buscando por la entrada correcta antes de dar por averiada la antena.",
+    "local": "La Plaza de la Constitución es una referencia del casco que figura en la información municipal. Si allí la televisión está en un local con entrada y sala interior, indica dónde está la toma afectada y si otro televisor del mismo inmueble sigue recibiendo CMM; una prueba desde otro edificio no verifica tu red.",
+    "source": [
+      "Ayuntamiento de Mora · ubicación en el casco",
+      "https://www.mora.es/servicios/obras/contacto"
+    ],
+    "tips": [
+      [
+        "La tele anterior recibía CMM en esa toma",
+        "Comprueba si la anterior usaba un decodificador externo. Si lo conservas, distingue el mando que busca canales del que cambia la entrada HDMI. Si la TV nueva usa su sintonizador, selecciona antena terrestre, no cable ni satélite."
+      ],
+      [
+        "CMM falta en una toma y aparece en otra",
+        "Haz la prueba con el mismo televisor y, si es posible, el mismo cable corto. Así eliminas el cambio de receptor de la comparación. Si la diferencia siempre coincide con una toma, anótala para revisar ese tramo."
+      ],
+      [
+        "Ninguna toma encuentra el canal autonómico",
+        "Guarda el nombre de una cadena que sí funciona y pregunta si otra vivienda de la misma instalación recibe CMM. No uses un número de programa como canal UHF para una búsqueda manual: pide identificar primero la frecuencia que llega al edificio."
+      ]
+    ],
+    "decision": [
+      "Antes de avisar, guarda un contraste",
+      "Indica qué aparato y qué toma funcionaban antes del cambio. Pide una comprobación en la toma habitual y en otra de referencia, no un cambio de antena basado solo en una lista de canales nueva."
+    ],
+    "ask": "Toma afectada, si cambió el televisor o el decodificador, canal autonómico que falta y otro que funciona.",
+    "tdtGuide": [
+      "Televisión autonómica y local",
+      "tv-autonomica"
+    ]
+  },
+  {
+    "p": "guadalajara",
+    "slug": "chiloeches",
+    "name": "Chiloeches",
+    "topic": "TDT que falla al conectar una segunda toma",
+    "services": [
+      "antenas",
+      "videoportero"
+    ],
+    "h": "Antenista en Chiloeches: TDT, tomas y repartidores",
+    "desc": "Averías de antena en Chiloeches y El Clavín. Cómo distinguir recepción exterior, problema de una toma y fallos al añadir un repartidor.",
+    "lead": "Si la TDT iba bien hasta que añadiste un televisor o un repartidor, conserva esa pista. Puede fallar el reparto interior sin que la antena del tejado necesite cambiarse.",
+    "local": "La documentación de Impulsa Guadalajara distingue el núcleo de Chiloeches de El Clavín. Para el aviso indica dónde está la vivienda y qué puntos interiores cuelgan de la misma antena. Un chalet con dos plantas no equivale por defecto a dos instalaciones independientes.",
+    "source": [
+      "Impulsa Guadalajara · núcleos de Chiloeches",
+      "https://www.impulsaguadalajara.com/recursos/documentos/Dossier_ImpulsaGuadalajara_2024.pdf#page=39"
+    ],
+    "tips": [
+      [
+        "Al conectar los dos televisores se corta uno",
+        "Anota qué cambia al usar un televisor y al usar dos. Si el fallo empezó al incorporar un repartidor, identifica el punto añadido sin desmontarlo. La visita debe reproducir el estado que falla, no medir solo con el aparato que funciona enchufado."
+      ],
+      [
+        "Falla la sala de arriba, pero abajo se mantiene",
+        "Compara la misma cadena sin resintonizar y recoge qué tramo se hizo nuevo. Si en un punto también hay SAT, indica de qué toma sale el cable para no confundir señal terrestre con otra instalación."
+      ],
+      [
+        "Quieres añadir una toma a una habitación sin vaciar la pared",
+        "Localiza tomas y registros que estén accesibles. Pide valorar la pérdida del reparto y comprobar al terminar tanto la toma nueva como la anterior. Colocar una salida más sin medir puede restar margen a la toma más alejada."
+      ]
+    ],
+    "decision": [
+      "Prueba final con el uso real de la vivienda",
+      "Que se compruebe el canal que fallaba con ambos televisores en servicio. Anota dónde se midió y si el cambio fue en el reparto o en la captación para tener una referencia si reaparece."
+    ],
+    "ask": "Chiloeches o El Clavín, qué toma falla, si se añadió un repartidor y qué pasa con uno y dos televisores.",
+    "tdtGuide": [
+      "Qué comprobar cuando faltan algunos canales",
+      "canales"
+    ]
+  },
+  {
+    "p": "guadalajara",
+    "slug": "alovera",
+    "name": "Alovera",
+    "topic": "monitor Wi‑Fi que deja de avisar tras cambiar el router",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "h": "Antenista y reparación de videoporteros Wi-Fi en Alovera",
+    "desc": "Averías de videoporteros y antenas en Alovera. Diagnóstico si el monitor interior sigue funcionando pero el aviso no llega al móvil tras cambiar el router.",
+    "lead": "Si el videoportero sigue sonando dentro de casa pero dejó de avisar al móvil tras cambiar el router, comprueba antes la conexión del monitor. El fallo no obliga a modificar la placa comunitaria.",
+    "local": "La Plaza Mayor figura como referencia municipal de Alovera. Si la vivienda tiene accesos por dos calles, apunta cuál se utilizó para la prueba. Antes de comparar el aviso con un vecino, comprobad que estáis llamando desde la misma placa y a la vivienda correcta.",
+    "source": [
+      "Ayuntamiento de Alovera · referencia de la Plaza Mayor",
+      "https://alovera.es/imagenes_2879745/DOCUMENTOS/Ordenanza%20Municipal%20de%20Buen%20Gobierno%20y%20Convivencia%20Ciudadana.pdf#page=3"
+    ],
+    "tips": [
+      [
+        "Empezó al instalar el router nuevo",
+        "Confirma que el portal todavía llama al monitor. Revisa si el monitor muestra la red anterior o un aviso de desconexión. Identifica el fabricante y modelo antes de cambiar la configuración; no borres la vivienda en la app como primera prueba."
+      ],
+      [
+        "Solo un móvil deja de recibir avisos",
+        "Comprueba si el mismo timbre notifica en otro teléfono autorizado. Si el segundo sí avisa, separa permisos y cuenta del primer móvil del estado de la placa. Haz una prueba con la pantalla bloqueada, no solo con la aplicación abierta."
+      ],
+      [
+        "Tampoco llama al monitor interior",
+        "Anota en qué acceso ocurre y si se oye algo al pulsar. Si varios vecinos no reciben llamadas locales, el aviso ya no encaja en un problema de Wi‑Fi de tu vivienda."
+      ]
+    ],
+    "decision": [
+      "Qué se debe comprobar al acabar",
+      "Una llamada desde el portal debe poder verificarse en el monitor y, si el desvío es compatible, en el móvil. Si la revisión cambia una cuenta o una vinculación, anotad qué otros usuarios autorizados conservan los avisos."
+    ],
+    "ask": "Zona de Alovera, placa desde la que se llama, modelo visible, si se cambió el router y si falla el monitor o solo el móvil.",
+    "portalGuide": [
+      "Monitor conectado que no avisa al móvil",
+      "monitor-wifi"
+    ]
   }
 ]
