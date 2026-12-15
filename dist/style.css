@@ -29,3 +29,25 @@
 #presupuesto ul{padding-left:1.35rem}
 #presupuesto li{margin:.5rem 0}
 @media(max-width:640px){.head nav{flex-wrap:wrap;column-gap:1rem;row-gap:0}}
+
+.home-entry{background:#152a3a;color:#fff;padding-block:clamp(2rem,6vw,4.7rem);border-bottom:5px solid #e6a14e}
+.entry-kicker,.home-guide>.eyebrow{letter-spacing:.13em;font-weight:780}.entry-kicker{color:#ffd39e;font-size:.81rem}.entry-kicker span{padding:0 .24rem}
+.home-entry h1{color:#fff;font-size:clamp(2.15rem,6vw,4.55rem);line-height:1.04;letter-spacing:-.035em;max-width:16ch;margin:.55rem 0 .85rem}
+.entry-intro{font-size:clamp(1rem,2vw,1.22rem);max-width:58ch;color:#e8eff3}
+.entry-search{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:.65rem;background:#fff;color:#152a3a;border-radius:.5rem;padding:.8rem;margin:1.35rem 0 .7rem;max-width:44rem}
+.entry-search input{margin-top:.22rem;font-size:1rem}
+.entry-search .button{min-height:44px}
+.entry-shortcuts{display:flex;flex-wrap:wrap;column-gap:1rem;align-items:center;font-size:.93rem;color:#dce7ee}
+.entry-shortcuts a{display:inline-flex;align-items:center;min-height:44px;color:#fff;text-underline-offset:.2em}
+.home-guide h2,.home-community h2{margin-bottom:1rem}
+.home-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.65fr);gap:1rem 2rem;border-top:1px solid var(--line);padding-block:1.18rem;max-width:64rem}
+.home-row h3,.home-case-list h3{margin:0 0 .25rem}
+.home-row p,.home-community p,.home-case-list p{max-width:65ch}
+.home-row a{display:inline-block;margin-top:.35rem;font-weight:700}
+.home-community{background:#edf5f2;border-block:1px solid #c9ded8}.home-community .button{margin-top:.75rem}
+.home-case-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem 1.65rem}
+.home-case-list article{border-top:3px solid #07585a;padding-block:.85rem}
+.home-secondary{list-style:none;padding-left:0;max-width:55rem}.home-secondary li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:.15rem 1rem;padding:.55rem 0;border-bottom:1px solid var(--line)}
+.home-secondary a{font-weight:680}
+@media(max-width:640px){.home-row,.home-case-list,.home-secondary li{grid-template-columns:1fr}.home-row{gap:.15rem}.home-entry h1{max-width:18ch}}
+@media(max-width:470px){.entry-search{grid-template-columns:1fr}.entry-search .button{justify-content:center}.entry-shortcuts>span{width:100%}}
