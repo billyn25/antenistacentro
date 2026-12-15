@@ -203,3 +203,36 @@
 .local-handoff dt { margin: 0.9rem 0 0.2rem; }
 .local-handoff dt:not(:first-child) { border-top: 1px solid currentColor; border-color: #dbd3c7; padding-top: 0.85rem; }
 .local-handoff dd { margin: 0; overflow-wrap: anywhere; }
+
+/* Fichas y panel provincial de televisión: el espaciado no depende del de las listas del directorio. */
+.tdt-directory { margin-block: clamp(1.5rem,4vw,3rem); border-block: 1px solid var(--line); }
+.tdt-directory-head.section-head { margin-bottom: clamp(1.4rem,3vw,2.1rem); }
+.tdt-directory-head p { margin-top: .75rem; }
+.tdt-panels { display: grid; grid-template-columns: minmax(0,1fr); align-items: start; gap: clamp(1.15rem,3vw,1.9rem); }
+.tdt-panel { min-width: 0; padding: clamp(1rem,2.5vw,1.65rem); background: var(--soft); border: 1px solid var(--line); border-radius: .8rem; }
+.tdt-panel header { margin-bottom: 1rem; }
+.tdt-panel header h3 { margin: 0; }
+.tdt-panel header p { margin: .4rem 0 0; color: var(--muted); }
+.tdt-centers { display: grid; gap: .75rem; list-style: none; padding: 0; margin: 0; }
+.tdt-centers li { min-width: 0; padding: .8rem .9rem; background: var(--white); border: 1px solid var(--line); border-radius: .5rem; }
+.tdt-centers li a { display: inline-flex; min-height: 28px; align-items: center; }
+.tdt-centers li span { display: block; margin-top: .22rem; color: var(--muted); }
+.tdt-districts { display: grid; gap: .48rem; }
+.tdt-district { min-width: 0; margin: 0; background: var(--white); border: 1px solid var(--line); border-radius: .5rem; }
+.tdt-district summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: .65rem minmax(0,1fr) max-content; align-items: center; column-gap: .55rem; min-height: 44px; padding: .48rem .7rem; font-weight: 680; }
+.tdt-district summary::-webkit-details-marker { display: none; }
+.tdt-district summary::before { content: ''; width: .44rem; height: .44rem; border-right: 1.65px solid currentColor; border-bottom: 1.65px solid currentColor; transform: rotate(-45deg); }
+.tdt-district[open] summary::before { transform: rotate(45deg); }
+.tdt-district summary:focus-visible { outline: 2px solid currentColor; outline-offset: -2px; border-radius: .45rem; }
+.tdt-uhf { border-radius: 2rem; background: var(--soft); color: var(--ink); padding: .14rem .5rem; font-size: .82rem; white-space: nowrap; }
+.tdt-district-body { border-top: 1px solid var(--line); padding: .7rem .9rem .9rem; overflow-wrap: anywhere; }
+.tdt-district-body p { margin: 0 0 .4rem; color: var(--muted); font-size: .88rem; }
+.tdt-district-body ul { display: grid; gap: .35rem; }
+.tdt-directory-notes { margin-top: clamp(1.25rem,3vw,2rem); max-width: 44rem; }
+.tdt-directory-notes .refs { margin-top: .65rem; }
+.tdt-town-note { margin-block: clamp(1.8rem,4.2vw,3rem); max-width: 54rem; padding: clamp(1rem,2.5vw,1.55rem); background: var(--soft); border-left: 3px solid var(--brand); border-radius: .2rem .65rem .65rem .2rem; }
+.tdt-town-note h2 { margin: 0 0 .7rem; }
+.tdt-town-note p + p { margin-top: .65rem; }
+@media (min-width: 52rem) {
+ .tdt-panels { grid-template-columns: minmax(0, .95fr) minmax(0, 1.15fr); }
+}
