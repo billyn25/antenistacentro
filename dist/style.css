@@ -152,3 +152,11 @@
 .tdt-signal-map{max-width:36rem;margin-block:1rem}
 @media(max-width:900px){.equipment-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.equipment-grid{grid-template-columns:1fr}}
+
+.local-antenna{margin:1.55rem 0;padding:clamp(.95rem,3vw,1.35rem);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:.5rem;background:var(--soft)}
+.local-antenna h2{margin:.3rem 0 .45rem}
+.local-antenna p+p{margin-top:.65rem}
+.local-antenna .local-model{font-weight:750;color:#125356}
+.local-antenna .local-model span{font-size:.85em;font-weight:550;margin-left:.35rem}
+.local-antenna img{display:block;width:100%;height:auto;max-width:38rem;margin-block:1rem .75rem;border-radius:.4rem}
+.local-antenna a{display:inline-flex;align-items:center;min-height:44px}

@@ -1,0 +1,60 @@
+{
+  "models": {
+    "ellipse": {
+      "label": "Televés Ellipse con BOSS",
+      "ref": "148921",
+      "url": "https://www.televes.com/es/catalog/product/view/id/2478/s/14892x_Ellipse700-Antena%20Ellipse/"
+    },
+    "dat-lr": {
+      "label": "Televés DAT BOSS LR",
+      "ref": "149721",
+      "url": "https://www.televes.com/downloadfile/PSH01230896_0_Espanol_1475378.pdf/149721_es_ES_product_sheet_PSH01230896_149721.pdf#page=1"
+    }
+  },
+  "towns": {
+    "alcala-de-henares": {
+      "model": "ellipse",
+      "heading": "¿Una Ellipse nueva o aprovechar la toma que ya funciona?",
+      "body": "Si en la reforma del casco de Alcalá la toma antigua recibe bien la TDT, mide esa referencia antes de mover el punto de TV. Una Ellipse con BOSS actúa en la captación y no arregla por sí sola un conector deficiente en la toma nueva. Si la recepción también está mal a la entrada, entonces tiene sentido valorar un cambio de antena.",
+      "visual": "coax"
+    },
+    "morata-de-tajuna": {
+      "model": "dat-lr",
+      "heading": "Qué comprobar antes de poner una DAT BOSS LR tras una reforma",
+      "body": "Si los cortes empezaron al rehacer la cubierta, pide revisar primero si se movió el soporte, si cambió el punto de recepción o si se dañó un tramo de cable. Una DAT BOSS LR es una opción a medir si la captación sigue siendo insuficiente; no sustituye la revisión de la fijación ni del reparto."
+    },
+    "orgaz": {
+      "model": "ellipse",
+      "heading": "Ellipse con BOSS después de una caída: primero el soporte",
+      "body": "Si el viento ha torcido el mástil en Orgaz o Arisgotas, no elijas modelo hasta saber qué sujeciones siguen siendo aprovechables. Si la antena también ha quedado dañada, la Ellipse es una opción para valorar después de medir. En la entrega hay que comprobar por separado el anclaje y la recepción en la vivienda.",
+      "visual": "coax"
+    },
+    "sonseca": {
+      "model": "dat-lr",
+      "heading": "Antena 3 se pixela: cuándo no compensa montar una DAT BOSS LR",
+      "body": "Si el mismo canal se ve bien en otra toma de la casa, una antena de mayor ganancia no es la primera compra. Si el grupo de Antena 3 llega mal desde la propia antena, entonces sí merece comparar orientación y captación, con la DAT BOSS LR como una de las opciones. Pide la comprobación en la toma que fallaba."
+    },
+    "bargas": {
+      "model": "ellipse",
+      "heading": "Si ya hay una Ellipse, no sumes un amplificador a ciegas",
+      "body": "En Bargas, si los cortes aumentan justo al subir la ganancia de un equipo interior, interesa medir antes y después de ese equipo. El control BOSS de una Ellipse regula el nivel en la antena; eso no garantiza que una cabecera o un amplificador posterior no estén saturados. La calidad del canal en la toma importa más que subir el nivel.",
+      "visual": "signal"
+    },
+    "abanades": {
+      "model": "ellipse",
+      "heading": "Si una Ellipse pierde señal con la lluvia",
+      "body": "No atribuyas el corte al sistema BOSS solo porque la antena lo lleve. Anota si vuelve al secar y si les pasa a todas las tomas. La visita debe revisar la caja, conectores, humedad en el cable y alimentación antes de dar por dañado el dipolo o pedir otra antena."
+    },
+    "siguenza": {
+      "model": "dat-lr",
+      "heading": "En una pedanía, más ganancia no arregla un cable mojado",
+      "body": "Si en Guijosa o Palazuelos la señal desaparece con la lluvia y vuelve al secar, conviene localizar la entrada de humedad. Una DAT BOSS LR solo entra en la comparación si, una vez comprobados cableado y alimentación, queda un problema real de captación en esa vivienda. No hay un modelo que garantice la recepción por estar en el mismo municipio.",
+      "visual": "coax"
+    },
+    "yebes": {
+      "model": "ellipse",
+      "heading": "¿Pedir una Ellipse si falta TDT en un portal de Valdeluz?",
+      "body": "Si el portal de al lado sí ve los canales, no tomes eso como prueba de que hay que cambiar la antena comunitaria. Primero compara la señal que entra en la cabecera con la que sale hacia el portal que falla. La Ellipse tendría sentido como opción solo si la medición sitúa el origen en la captación."
+    }
+  }
+}
