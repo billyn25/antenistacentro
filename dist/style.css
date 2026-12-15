@@ -127,3 +127,28 @@
 .province-all>.province-list{margin-top:1rem}
 .province-find{margin-top:.75rem}
 @media(max-width:640px){.province-jumps{margin-bottom:.55rem}.province-guides .link-list{gap:.65rem}}
+
+/* Equipment references use photos, honest captions and visible brand names. */
+.equipment-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.85rem,2.1vw,1.55rem)}
+.equipment-card{min-width:0;background:#fff;border:1px solid var(--line);border-radius:.7rem;overflow:hidden}
+.equipment-card figure,.equipment-service figure,.local-equipment,.tdt-signal-map{margin:0}
+.equipment-card img,.equipment-service img,.local-equipment img,.tdt-signal-map img{display:block;width:100%;height:auto}
+.equipment-card img{aspect-ratio:3/2;object-fit:cover}
+.equipment-card figcaption,.equipment-service figcaption,.local-equipment figcaption,.tdt-signal-map figcaption{font-size:.82rem;color:var(--muted);line-height:1.45;padding:.45rem 0}
+.equipment-card figcaption{padding:.44rem 1rem 0}
+.equipment-body{padding:.65rem 1rem 1.15rem}
+.equipment-body p{margin-top:.35rem}
+.equipment-brands{display:flex;flex-wrap:wrap;gap:.45rem;padding:0;margin:.85rem 0;list-style:none}
+.equipment-brands li{background:#e8f2ef;border:1px solid #c8ded8;border-radius:.35rem;color:#125356;font-size:.86rem;font-weight:650;padding:.23rem .52rem}
+.equipment-service{border-top:1px solid var(--line);margin-top:1.2rem}
+.equipment-service figure,.local-equipment{max-width:39rem}
+.equipment-service img,.local-equipment img,.tdt-signal-map img{border-radius:.55rem}
+.equipment-service h3{margin-top:1rem}
+.equipment-service p{margin-top:.52rem}
+.local-equipment{margin:1.45rem 0 .85rem}
+.local-equipment details{border:1px solid var(--line);border-radius:.45rem;margin-top:.35rem;padding:0 .85rem .1rem}
+.local-equipment summary{cursor:pointer;min-height:44px;padding:.7rem 0;font-weight:700;color:var(--brand)}
+.local-equipment details[open]>*:not(summary){margin-bottom:.75rem}
+.tdt-signal-map{max-width:36rem;margin-block:1rem}
+@media(max-width:900px){.equipment-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.equipment-grid{grid-template-columns:1fr}}

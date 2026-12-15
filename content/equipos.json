@@ -1,0 +1,44 @@
+{
+  "antenas": {
+    "title": "Antenas, previos y centrales",
+    "label": "Antenas y distribución de TV",
+    "brands": ["Televés", "Satélite Rover", "Fagor", "Ikusi"],
+    "summary": "Antena TDT, amplificador de mástil y central colectiva son equipos distintos. La marca ayuda a encontrar el repuesto; la medida de señal ayuda a decidir si hace falta.",
+    "alt": "Antena de televisión con caja de conexiones y cable coaxial montada sobre un mástil de tejado",
+    "image": "azotea-tdt",
+    "photoCaption": "Antena TDT, caja de conexiones, mástil y cable coaxial.",
+    "example": "Televés Ellipse con BOSS y DAT BOSS LR",
+    "details": "BOSS es el control automático del nivel de salida, no un modelo de antena. Ellipse con BOSS y DAT BOSS LR son modelos distintos. Si se propone uno de ellos, interesa medir la señal disponible y confirmar la referencia, la alimentación y el reparto antes de cambiar nada.",
+    "second": "En centrales Satélite Rover, Fagor e Ikusi, apunta la referencia de la etiqueta, cuántas entradas se usan y qué señales se reparten. No es lo mismo sustituir un previo que reprogramar una cabecera.",
+    "source": ["Televés: catálogo de antenas Ellipse y DAT BOSS", "https://docs.televes.com/web/catalogo/pdf/Guia_de_producto_ES_2025.pdf#page=6"],
+    "href": "/servicios/antenas-tdt/#equipos-del-servicio"
+  },
+  "porteros": {
+    "title": "Placas, telefonillos y monitores",
+    "label": "Porteros y videoporteros",
+    "brands": ["Tegui", "BTicino", "Legrand", "Fermax", "Golmar"],
+    "summary": "Reparación de placas y grupos fónicos, cambio de monitores y revisión de lectores RFID. Para elegir recambio, identifica primero el sistema y no solo el frontal.",
+    "alt": "Placa de videoportero con cámara, pulsadores y un lector de proximidad junto a la puerta",
+    "image": "placa-portal",
+    "photoCaption": "Placa de videoportero con lector de proximidad separado.",
+    "example": "Tegui y BTicino: un monitor conectado no vale para cualquier placa",
+    "details": "Classe 100X es un equipo BTicino de dos hilos con Wi‑Fi que aparece en el catálogo Tegui. Si tu instalación tiene una placa Tegui Serie 8, identifica la referencia y el sistema antes de pedir un monitor, un lector o un grupo fónico. Compartir marca no implica compatibilidad.",
+    "second": "Para Fermax y Golmar se aplica la misma comprobación: referencia de la placa y el terminal, tipo de instalación y qué funciones fallan. Evita presupuestar toda la placa si solo se está investigando un problema de audio.",
+    "source": ["Tegui: monitor BTicino Classe 100X", "https://www.tegui.es/es/sistema-2-hilos/unidades-interiores-conectadas/classe-100X"],
+    "href": "/servicios/reparacion-porteros/#equipos-del-servicio"
+  },
+  "camaras": {
+    "title": "Cámaras y grabadores",
+    "label": "Videovigilancia CCTV",
+    "brands": ["Hikvision", "Dahua", "Uniview"],
+    "summary": "Cámaras IP o analógicas, grabadores y acceso desde el móvil. Una cámara que da imagen en directo puede tener un problema distinto de una que no graba.",
+    "alt": "Cámara de vigilancia tipo torreta orientada hacia el interior de un acceso de garaje",
+    "image": "camara-acceso",
+    "photoCaption": "Cámara de tipo torreta en el acceso interior a un garaje.",
+    "example": "Hikvision ColorVu: verifica el modelo antes de elegir",
+    "details": "La DS-2CD2347G2-L(U) es un ejemplo de cámara IP tipo torreta de la gama ColorVu. Antes de proponerla para un garaje, comprueba el encuadre con la puerta abierta y cerrada, la iluminación nocturna y la compatibilidad con el grabador.",
+    "second": "Si ya tienes Dahua o Uniview y solo necesitas sustituir una cámara, indica las referencias de cámara y grabador, si el cable termina en coaxial o red y si el fallo es de imagen, grabación o acceso remoto.",
+    "source": ["Hikvision: ficha de la cámara DS-2CD2347G2-L(U)", "https://assets.hikvision.com/prd/normal/all/doc/m000032055/DS-2CD2347G2-LU-C_Datasheet_20240417.pdf"],
+    "href": "/servicios/camaras-videovigilancia/#equipos-del-servicio"
+  }
+}

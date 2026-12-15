@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="270" viewBox="0 0 720 270">
+<title>Recorrido de la señal en una antena colectiva: antena, cabecera y tomas</title>
+<rect width="720" height="270" fill="#eef5f3"/>
+<path d="M56 207H664" stroke="#a9c5c2" stroke-width="2"/>
+<g fill="none" stroke="#076063" stroke-linecap="round" stroke-linejoin="round" stroke-width="6">
+ <path d="M144 174V60M80 91h127M92 65v52m22-44v36m23-33v30m25-28v26m23-24v22m19-20v17"/>
+ <path d="M144 175h78v-31h34m208 0h62v-29h33m-33 29v23h33"/>
+ <rect x="260" y="52" width="202" height="126" rx="12" fill="#fff"/><path d="M291 80h138m-138 25h138m-138 25h89"/>
+ <rect x="561" y="92" width="65" height="44" rx="7" fill="#fff"/><rect x="561" y="148" width="65" height="43" rx="7" fill="#fff"/>
+</g>
+<g fill="#be742a"><circle cx="144" cy="92" r="8"/><circle cx="404" cy="132" r="7"/><circle cx="591" cy="114" r="5"/><circle cx="591" cy="169" r="5"/></g>
+<g font-family="system-ui,sans-serif" font-size="21" font-weight="650" fill="#192d3c" text-anchor="middle"><text x="144" y="242">Antena</text><text x="360" y="242">Cabecera</text><text x="591" y="242">Tomas</text></g>
+</svg>
