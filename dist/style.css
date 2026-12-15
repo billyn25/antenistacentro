@@ -236,3 +236,19 @@
 @media (min-width: 52rem) {
  .tdt-panels { grid-template-columns: minmax(0, .95fr) minmax(0, 1.15fr); }
 }
+
+.madrid-service-start { margin-bottom: clamp(.85rem,2.4vw,1.8rem); }
+.madrid-service-grid, .madrid-north-grid { display:grid; grid-template-columns: minmax(0,1fr); gap:clamp(.85rem,2.4vw,1.55rem); }
+.madrid-service-card { min-width:0; display:flex; flex-direction:column; gap:.55rem; padding: clamp(1rem,2.6vw,1.55rem); background:var(--soft); border:1px solid var(--line); border-radius:.72rem; color:var(--ink); text-decoration:none; }
+.madrid-service-card strong { font-size:clamp(1.15rem,2.1vw,1.42rem); line-height:1.28; text-decoration:underline; text-underline-offset:.18em; }
+.madrid-service-card span { font-weight:400; color:var(--muted); line-height:1.52; }
+.madrid-service-card:hover { border-color:var(--brand); }
+.madrid-service-extra { display:flex; flex-wrap:wrap; gap:.3rem 1rem; margin-top:.8rem; }
+.madrid-service-extra a { min-height:44px; display:inline-flex; align-items:center; }
+.madrid-north-grid>div { min-width:0; border-top:1px solid var(--line); padding-top:clamp(.75rem,2vw,1.15rem); }
+.madrid-north-grid h3 { margin:0 0 .7rem; }
+.madrid-north-grid .link-list { max-width:none; }
+@media (min-width: 46rem) {
+ .madrid-service-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+ .madrid-north-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}

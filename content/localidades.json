@@ -2497,5 +2497,434 @@
       "entrega-videoportero",
       "Pruebas que conviene hacer al entregar el videoportero"
     ]
+  },
+  {
+    "p": "madrid",
+    "slug": "alcobendas",
+    "name": "Alcobendas",
+    "topic": "monitor que no suena a ciertas horas",
+    "services": [
+      "porteros",
+      "antenas",
+      "videoportero"
+    ],
+    "h": "Antenista y reparación de videoporteros en Alcobendas",
+    "desc": "Si el videoportero no suena a ciertas horas en Alcobendas, comprueba silencio, imagen y llamadas de otras viviendas antes de cambiar el monitor.",
+    "lead": "Un videoportero puede mostrar quién llama sin emitir sonido. Si solo ocurre en una franja concreta, hay una prueba sencilla antes de pedir un terminal nuevo.",
+    "local": "En La Moraleja o Arroyo de la Vega, indica si la llamada nace en el acceso al recinto o en la placa del edificio. Según la entrada, pueden intervenir equipos distintos aunque el aviso llegue al mismo monitor.",
+    "tips": [
+      [
+        "Guarda lo que muestra la pantalla",
+        "Cuando ocurra, anota si aparece imagen, aviso de llamada o un símbolo de silencio. Si el fabricante contempla un modo nocturno, comprueba su horario sin restablecer el equipo."
+      ],
+      [
+        "Repite la misma llamada fuera de la franja",
+        "Pide que llamen desde la misma entrada a otra hora. No cambies la placa de prueba y el horario a la vez: perderías el dato que ayuda a separar configuración de avería."
+      ],
+      [
+        "Decide qué hay que revisar",
+        "Si vuelve el sonido al desactivar un silencio programado, no hace falta comprar un monitor por ese síntoma. Si tampoco aparece una llamada en pantalla o falla en varios pisos, conviene revisar el sistema común."
+      ]
+    ],
+    "ask": "Entrada, hora, si aparece imagen y modelo del monitor.",
+    "source": [
+      "Ayuntamiento de Alcobendas · distrito Urbanizaciones",
+      "https://www.alcobendas.org/sites/default/files/2021-07/Memoria%20Interna%20de%20gesti%C3%B3n%20Urbanizaciones%202020.pdf#page=4"
+    ],
+    "portalGuide": [
+      "Más comprobaciones de llamada y apertura",
+      "llamada-y-apertura"
+    ]
+  },
+  {
+    "p": "madrid",
+    "slug": "tres-cantos",
+    "name": "Tres Cantos",
+    "topic": "la tele muestra canales HD pero no UHD",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "h": "Antenista en Tres Cantos: TDT HD y UHD",
+    "desc": "Si en Tres Cantos funciona la TDT HD pero falta UHD, revisa sintonizador, descodificación y recepción antes de sustituir la antena.",
+    "lead": "Una pantalla 4K no demuestra por sí sola que el receptor interno pueda descodificar la nueva emisión terrestre. Hay que separar el televisor, la toma y la señal que realmente llega.",
+    "local": "En Nuevo Tres Cantos o en otro sector, indica si la toma pertenece a una antena colectiva. La comparación útil es la del mismo servicio en otra vivienda conectada a esa cabecera, no la de un edificio con otra instalación.",
+    "tips": [
+      [
+        "Comprueba el receptor que usas",
+        "Si miras la TDT con un descodificador externo, revisa su ficha técnica, no solo la de la pantalla. Para las nuevas emisiones UHD, el Ministerio indica DVB-T2 y HEVC/H.265."
+      ],
+      [
+        "Guarda el patrón antes de cambiar nada",
+        "Distingue si UHD no se guarda en la lista, si se guarda pero no reproduce imagen o si solo aparece a ratos. Esos tres resultados dan pistas diferentes; ninguno por sí solo demuestra que la antena esté rota."
+      ],
+      [
+        "Cuándo pedir una medida",
+        "Si un receptor compatible también falla en la misma toma, conviene comprobar la recepción y, si corresponde, qué entrega la cabecera colectiva. No des por necesaria una antena nueva solo por el cambio a UHD."
+      ]
+    ],
+    "ask": "Modelo del receptor, canales HD que se ven y qué ocurre al seleccionar UHD.",
+    "source": [
+      "Ayuntamiento de Tres Cantos · sectores",
+      "https://web.trescantos.es/publicacion/planes-parciales/"
+    ],
+    "extra": [
+      "Ministerio · nueva TDT en DVB-T2 y UHD",
+      "https://television.digital.gob.es/atencion-a-la-ciudadania/notas-prensa/tdt/la-nueva-tdt-en-dvb-t2---que-hacer-si-el-dia-5-de-noviembre-no-p"
+    ],
+    "tdtGuide": [
+      "Guía para comprobar los nuevos canales",
+      "nuevos-canales-tdt"
+    ]
+  },
+  {
+    "p": "madrid",
+    "slug": "colmenar-viejo",
+    "name": "Colmenar Viejo",
+    "topic": "hay satélite en la toma pero no TDT",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "h": "Antenista en Colmenar Viejo: la toma SAT funciona pero la TDT no",
+    "desc": "Si conservas satélite pero no televisión terrestre en Colmenar Viejo, comprueba la salida, la fuente del televisor y quién comparte la instalación.",
+    "lead": "En una toma con varias salidas, conservar el satélite no prueba que la TDT llegue bien. Son servicios distintos aunque puedas tenerlos en la misma placa de pared.",
+    "local": "Para una vivienda en La Estación de Colmenar Viejo, apunta si la toma es la original o se cambió al reformar. Si es comunitaria, especifica si otras viviendas reciben por antena, no solo si «ven televisión».",
+    "tips": [
+      [
+        "Lee la etiqueta sin desmontar",
+        "Anota lo que pone junto a la salida donde está enchufado el televisor. El menú correcto para la prueba es TDT o antena, no satélite."
+      ],
+      [
+        "Prueba ambas vías sin intercambiar aparatos",
+        "Indica qué sucede con la TDT directa y qué sucede en el receptor de satélite. Si solo falla TDT después de sustituir la toma, incluye la fecha del cambio en la consulta."
+      ],
+      [
+        "Qué se puede medir en visita",
+        "Se puede comprobar de forma separada la salida terrestre y la de satélite, y comparar con otra toma antes de decidir si revisar el terminal de pared o la instalación común."
+      ]
+    ],
+    "ask": "Etiquetas de la toma, modo de recepción elegido y qué servicio sigue funcionando.",
+    "source": [
+      "Ayuntamiento de Colmenar Viejo · barrio de La Estación",
+      "https://colmenarviejo.com/comunicacion/noticias/finalizada-la-remodelacion-de-la-pista-deportiva-y-los-juegos-infantiles-del-parque-doctor-bachir"
+    ],
+    "tdtGuide": [
+      "Comprobar la entrada antes de resintonizar",
+      "entrada"
+    ]
+  },
+  {
+    "p": "madrid",
+    "slug": "algete",
+    "name": "Algete",
+    "topic": "placa exterior que falla con lluvia",
+    "services": [
+      "videoportero",
+      "antenas",
+      "porteros"
+    ],
+    "h": "Antenista y reparación de videoporteros en Algete",
+    "desc": "Videoportero en Algete: anota qué función falla con lluvia o humedad sin abrir la placa ni sustituir el equipo a ciegas.",
+    "lead": "Si la placa exterior pierde imagen, sonido o llamada cuando llueve, lo útil es registrar qué funciones desaparecen y cuáles permanecen. La humedad puede orientar la inspección, pero no identifica por sí sola la pieza dañada.",
+    "local": "Para una entrada exterior en Algete, indica si la placa está bajo un porche, en un pilar expuesto o integrada en una cancela. Una foto general desde suelo firme permite ver si queda expuesta al agua sin tocar el equipo.",
+    "tips": [
+      [
+        "Anota la primera función que falla",
+        "Distingue si la pantalla se empaña, si no suena la llamada o si el lector tampoco responde. Si las otras funciones siguen, dilo: hay más de un componente en una placa."
+      ],
+      [
+        "Compara el mismo acceso en seco",
+        "Cuando deje de llover, prueba otra vez desde la misma placa. Si hay una segunda entrada, no la uses como sustituto de esa prueba; sirve como contraste aparte."
+      ],
+      [
+        "Evita tapar o abrir la placa",
+        "No la selles ni apliques aire caliente para recuperar imagen. En visita conviene observar cómo entra la humedad y revisar conexiones antes de proponer una sustitución."
+      ]
+    ],
+    "ask": "Tipo de entrada, primera función que deja de responder y qué cambia al secarse.",
+    "communityGuide": [
+      "entrega-videoportero",
+      "Qué comprobar al entregar el equipo exterior"
+    ]
+  },
+  {
+    "p": "madrid",
+    "slug": "san-agustin-del-guadalix",
+    "name": "San Agustín del Guadalix",
+    "topic": "toma de televisión en una reforma",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "h": "Antenista en San Agustín del Guadalix: nueva toma de TV",
+    "desc": "Si vas a añadir una toma de TDT al reformar en San Agustín del Guadalix, acuerda dónde nace el ramal, qué paso puede usarse y cómo se probará.",
+    "lead": "El mejor momento para decidir el recorrido de una toma de televisión es antes de cerrar paredes o falsos techos. Lo importante no es solo elegir dónde va la televisión: también hay que localizar un punto de partida que funcione.",
+    "local": "En una reforma en San Agustín del Guadalix, indica si el recorrido se queda dentro de tu vivienda o si afecta a un tramo común. Si cruza a un espacio compartido, identifica con el administrador quién puede autorizar y coordinar el acceso.",
+    "tips": [
+      [
+        "Separa la ruta prevista de la ruta disponible",
+        "En el plano, marca punto de partida, paso y toma final. Si no se sabe si un tubo está libre, que quede como pendiente de inspección y no como recorrido ya aprobado."
+      ],
+      [
+        "Evita ocultar un empalme sin acceso",
+        "Si hay que repartir la señal, pide saber dónde quedará el punto de reparto y si seguirá siendo accesible una vez terminada la reforma."
+      ],
+      [
+        "Prueba antes de cerrar la obra",
+        "Comprueba la señal en la toma nueva y en otra que ya se usaba. El objetivo es que la ampliación no deje peor una televisión que antes funcionaba."
+      ]
+    ],
+    "ask": "Habitación de destino, punto de partida previsto y fecha en la que se cierran los pasos de cable.",
+    "tdtGuide": [
+      "Qué significa que empeore la calidad de la señal",
+      "pixel"
+    ]
+  },
+  {
+    "p": "madrid",
+    "slug": "daganzo-de-arriba",
+    "name": "Daganzo de Arriba",
+    "topic": "oír el portero desde otra habitación",
+    "services": [
+      "porteros",
+      "antenas",
+      "videoportero"
+    ],
+    "h": "Antenista y avisador de portero en Daganzo de Arriba",
+    "desc": "Si el portero apenas se oye desde otra habitación en Daganzo de Arriba, revisa si el sistema admite un avisador adicional antes de cambiarlo.",
+    "lead": "Cuando la llamada se oye junto al telefonillo pero no desde el sitio donde se pasa más tiempo, puede interesar un aviso adicional en vez de un videoportero entero.",
+    "local": "Al preparar la consulta en Daganzo de Arriba, indica si se busca recibir el aviso en otra planta, en un despacho o con la puerta cerrada. Esa es la condición que habrá que probar; sonido fuerte al lado del monitor no basta.",
+    "tips": [
+      [
+        "Distingue falta de alcance y falta de timbre",
+        "Si el terminal nunca suena aunque estés al lado, hay una avería de llamada que estudiar. Si suena bien cerca, señala desde qué lugar deja de percibirse."
+      ],
+      [
+        "Comprueba compatibilidad antes de encargar",
+        "Hay prolongadores para modelos concretos. Anota la referencia del terminal y si necesitas un aviso acústico o una señal visual; un dispositivo acústico no sustituye un aviso por luz."
+      ],
+      [
+        "Pide probarlo en la situación real",
+        "Comprueba una llamada desde la calle mientras estás en el lugar acordado. Mantén identificada la diferencia entre recibir un aviso, contestar y abrir: son funciones separadas."
+      ]
+    ],
+    "ask": "Modelo visible, estancia donde se quiere el aviso y si lo necesitas acústico o visual.",
+    "source": [
+      "Fermax · ejemplo de prolongador de llamada",
+      "https://fermax.com/spain/single-products/f02040-prolongador-llamada-telefono"
+    ],
+    "portalGuide": [
+      "Cómo separar llamada y apertura",
+      "llamada-y-apertura"
+    ]
+  },
+  {
+    "p": "madrid",
+    "slug": "cobena",
+    "name": "Cobeña",
+    "topic": "videoportero con imagen blanca solo de noche",
+    "services": [
+      "videoportero",
+      "antenas",
+      "porteros"
+    ],
+    "h": "Antenista y videoportero en Cobeña: imagen blanca de noche",
+    "desc": "Si la imagen del videoportero se vuelve blanca de noche en Cobeña, compara iluminación, reflejos y audio antes de cambiar el monitor.",
+    "lead": "Una pantalla lavada de noche no es lo mismo que una pantalla apagada. Si durante el día la imagen es normal, interesa saber qué cambia alrededor de la placa al oscurecer.",
+    "local": "En una cancela de Cobeña, describe si la placa tiene cerca un vidrio, una superficie brillante o una luminaria. Son cosas que se pueden ver sin desmontar y ayudan a preparar una prueba con la iluminación habitual.",
+    "tips": [
+      [
+        "Repite la llamada desde el mismo lugar",
+        "Compara día y noche con el visitante a una distancia parecida. Anota si aparece un halo junto a la cámara o si la pantalla no muestra nada aunque el audio siga."
+      ],
+      [
+        "Compara con la luz habitual del acceso",
+        "Si hay una luz que puedas encender con su interruptor normal, comprueba si el rostro mejora o empeora. No tapes lentes ni focos y no manipules el cableado de la placa."
+      ],
+      [
+        "Deja la prueba nocturna en el parte",
+        "Si se cambia un elemento, confirma que la visita se puede identificar por la noche. Que el monitor se vea en la prueba de mediodía no cierra un problema nocturno."
+      ]
+    ],
+    "ask": "Entrada concreta, si el audio sigue y si la imagen cambia con la luz del portal.",
+    "portalGuide": [
+      "Distinguir imagen defectuosa de pantalla sin vídeo",
+      "pantalla-sin-imagen"
+    ]
+  },
+  {
+    "p": "madrid",
+    "slug": "paracuellos-de-jarama",
+    "name": "Paracuellos de Jarama",
+    "topic": "separar llamadas de dos viviendas",
+    "services": [
+      "videoportero",
+      "antenas",
+      "porteros"
+    ],
+    "h": "Antenista y videoportero para dos viviendas en Paracuellos",
+    "desc": "Para una entrada compartida en Paracuellos de Jarama, define qué terminal debe recibir cada pulsador y quién puede abrir cada puerta.",
+    "lead": "Si dos viviendas comparten cancela, la visita no tiene por qué sonar en ambas. Lo primero es acordar si se quieren llamadas separadas y qué apertura debe tener cada terminal.",
+    "local": "Para una vivienda de Paracuellos de Jarama, distingue la cancela común de cualquier entrada privativa. Una placa exterior puede ser compartida sin que ambos terminales deban accionar todas las puertas.",
+    "tips": [
+      [
+        "Dibuja el reparto de llamada",
+        "Escribe pulsador A → vivienda A y pulsador B → vivienda B si ese es el funcionamiento deseado. No envíes nombres de vecinos, códigos ni identificadores."
+      ],
+      [
+        "Si antes funcionaba, cuenta desde cuándo cambió",
+        "Indica si el cruce apareció después de instalar un terminal, sustituir la placa o cambiar la rotulación. Esa cronología es más útil que dar por defectuoso un pulsador concreto."
+      ],
+      [
+        "Pide cuatro resultados en la entrega",
+        "Desde cada pulsador, verifica quién recibe la llamada y qué acceso se puede abrir. Incluye la prueba contraria: que el pulsador A no avise a B si se acordaron llamadas independientes."
+      ]
+    ],
+    "ask": "Número de pulsadores, terminal que debe sonar y apertura prevista para cada uno.",
+    "communityGuide": [
+      "entrega-videoportero",
+      "Lista de comprobaciones en la entrega"
+    ]
+  },
+  {
+    "p": "madrid",
+    "slug": "meco",
+    "name": "Meco",
+    "topic": "faltan canales locales del corredor del Henares",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "h": "Antenista en Meco: pérdida de televisión local",
+    "desc": "Si en Meco faltan canales locales pero la TDT nacional sigue, consulta la demarcación y compara el mismo programa en otra toma antes de reorientar.",
+    "lead": "Para revisar una pérdida de TV local, importa saber si el programa falta en todas las tomas de tu edificio o solo en un televisor. El canal que encuentra una vivienda del municipio vecino no es una medida de tu antena.",
+    "local": "Meco figura en la demarcación de Alcalá de Henares del plan de TV local. El canal UHF planificado es una referencia de búsqueda, no una confirmación de qué emisiones están disponibles en una dirección.",
+    "tips": [
+      [
+        "Anota el programa que falta, no solo el número del mando",
+        "Guarda su nombre y si antes se veía. El puesto 46 de la lista no equivale a sintonizar una emisión en el canal UHF 46."
+      ],
+      [
+        "Haz una comparación que sí sirva",
+        "Comprueba otra toma con el mismo televisor si es fácil y seguro, o pregunta a alguien conectado a la misma cabecera. Un edificio con una antena independiente solo sirve como contraste de zona."
+      ],
+      [
+        "Qué se puede reparar",
+        "Si la señal llega al edificio y se pierde en una toma o en el reparto, se puede localizar el defecto. Si la emisora no está disponible en esa dirección, colocar una antena nueva no es una garantía."
+      ]
+    ],
+    "ask": "Canal o programa que falta, si estaba guardado y en cuántas tomas aparece el mismo problema.",
+    "tdtGuide": [
+      "Comprobaciones cuando faltan algunos canales",
+      "canales"
+    ]
+  },
+  {
+    "p": "madrid",
+    "slug": "san-fernando-de-henares",
+    "name": "San Fernando de Henares",
+    "topic": "cámara de acceso se ve pero no queda grabación",
+    "services": [
+      "camaras",
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "h": "Antenista y revisión de cámaras en San Fernando de Henares",
+    "desc": "Si la cámara del acceso se ve en directo pero no graba en San Fernando de Henares, identifica el día, canal y hueco antes de reiniciar el equipo.",
+    "lead": "Una imagen en directo no demuestra que puedas recuperar lo que pasó ayer. En una revisión conviene distinguir entre una cámara sin archivo y un grabador que no guarda nada.",
+    "local": "Para un local o una comunidad en Parque Henares, identifica la entrada concreta y qué grabador la recoge. El Ayuntamiento distingue Parque Henares y el casco en su recorrido comercial; la ubicación de la cámara la tiene que concretar quien gestiona el inmueble.",
+    "tips": [
+      [
+        "Comprueba fecha, hora y canal",
+        "Con el responsable del sistema, busca un tramo autorizado y sin datos innecesarios. Si el reloj del grabador es distinto del real, anota la diferencia antes de buscar un evento concreto."
+      ],
+      [
+        "Distingue si falla una cámara o todo el sistema",
+        "Mira si otra cámara tiene archivo en esas mismas horas. Si el hueco coincide en todos los canales, anota ese dato en vez de pedir directamente una cámara nueva."
+      ],
+      [
+        "Preserva las grabaciones existentes",
+        "No formatees, borres ni reinicies para probar. En la visita se puede revisar programación y almacenamiento con la persona autorizada antes de sustituir un equipo."
+      ]
+    ],
+    "ask": "Entrada, cámara afectada, intervalo sin grabación y quién puede autorizar la revisión.",
+    "source": [
+      "Ayuntamiento de San Fernando de Henares · zonas comerciales",
+      "https://www.ayto-sanfernando.com/comercio-local/"
+    ]
+  },
+  {
+    "p": "madrid",
+    "slug": "velilla-de-san-antonio",
+    "name": "Velilla de San Antonio",
+    "topic": "TDT falla durante la lluvia y luego se recupera",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "h": "Antenista en Velilla de San Antonio: TDT que se corta con lluvia",
+    "desc": "Si en Velilla de San Antonio se corta la TDT al llover, anota tomas, canales y tiempo de recuperación. No subas a comprobar la antena mojada.",
+    "lead": "Una pérdida que se mantiene después de escampar orienta una revisión distinta de un corte de segundos. Para poder acotar la avería hacen falta ejemplos de antes, durante y después.",
+    "local": "En Velilla de San Antonio, indica si el recorrido exterior es de la vivienda o de una antena común. No atribuyas el síntoma al municipio o a la lluvia sin comparar puntos de la misma instalación.",
+    "tips": [
+      [
+        "Haz una secuencia corta y repetible",
+        "Anota el estado de un mismo canal al empezar a llover, al escampar y cuando vuelve a verse. Guarda la hora y si también falló otra toma."
+      ],
+      [
+        "Distingue exterior e interior",
+        "Si la toma cercana mantiene señal y otra se corta, hay motivo para comparar tramos de distribución. Si todas fallan a la vez, se puede comprobar la parte común y la entrada de señal."
+      ],
+      [
+        "Qué conviene pedir en visita",
+        "Solicita que se revisen pasos de cable y conexiones expuestas si las medidas apuntan a humedad. No manipules conectores exteriores ni hagas pruebas en cubierta."
+      ]
+    ],
+    "ask": "Canal usado como referencia, qué tomas se cortaron y cuánto tardó en volver la imagen.",
+    "tdtGuide": [
+      "Cuándo conviene revisar un previo expuesto a humedad",
+      "previo-mojado"
+    ]
+  },
+  {
+    "p": "madrid",
+    "slug": "mejorada-del-campo",
+    "name": "Mejorada del Campo",
+    "topic": "cambiar el telefonillo sin cambiar la placa",
+    "services": [
+      "porteros",
+      "antenas",
+      "videoportero"
+    ],
+    "h": "Antenista y cambio de telefonillo en Mejorada del Campo",
+    "desc": "Antes de cambiar un telefonillo en Mejorada del Campo, identifica el sistema de la comunidad y qué funciones debe conservar el nuevo aparato.",
+    "lead": "Dos telefonillos con el mismo aspecto pueden pertenecer a sistemas distintos. Para sustituir uno sin tocar el portal, lo primero es identificar el modelo exacto y comprobar qué parte falla.",
+    "local": "En Mejorada del Campo, si el edificio cuenta con placa de calle y otra en el portal interior, indica desde cuál llega cada llamada. La compatibilidad del terminal debe cubrir las entradas que se usan, no solo una demostración en una de ellas.",
+    "tips": [
+      [
+        "Documenta sin abrir el equipo",
+        "Busca una referencia visible bajo el auricular o en la documentación de la comunidad. Una foto frontal ayuda, pero no sustituye la identificación del sistema."
+      ],
+      [
+        "Antes de comprar un «universal», pide comprobar funciones",
+        "Indica si las entradas tienen tonos distintos, si se abre más de una puerta o si existen funciones adicionales. Que un aparato permita hablar no confirma que conserve el resto."
+      ],
+      [
+        "Prueba el cambio con el portal funcionando",
+        "Verifica llamada, audio y apertura desde cada entrada acordada. Si solo se cambió una vivienda, comprueba que una vecina autorizada sigue usando el portal como antes."
+      ]
+    ],
+    "ask": "Referencia visible, entradas desde las que llama la placa y puertas que abre el terminal.",
+    "portalGuide": [
+      "Diferenciar una vivienda de un fallo del portal",
+      "una-vivienda-o-portal"
+    ]
   }
 ]
