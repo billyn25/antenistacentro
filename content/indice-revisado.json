@@ -1,0 +1,63 @@
+{
+  "general": [
+    "/",
+    "/aprovechar-instalacion/",
+    "/comunidades/",
+    "/servicios/alarmas/",
+    "/servicios/antenas-tdt/",
+    "/servicios/camaras-videovigilancia/",
+    "/servicios/instalacion-videoportero/",
+    "/servicios/reparacion-porteros/",
+    "/zonas/",
+    "/zonas/guadalajara/",
+    "/zonas/madrid/",
+    "/zonas/toledo/"
+  ],
+  "madrid": [
+    "/zonas/madrid/ajalvir/",
+    "/zonas/madrid/alcala-de-henares/",
+    "/zonas/madrid/alcorcon/",
+    "/zonas/madrid/aranjuez/",
+    "/zonas/madrid/chinchon/",
+    "/zonas/madrid/coslada/",
+    "/zonas/madrid/getafe/",
+    "/zonas/madrid/madrid/",
+    "/zonas/madrid/morata-de-tajuna/",
+    "/zonas/madrid/puente-de-vallecas/",
+    "/zonas/madrid/san-blas-canillejas/",
+    "/zonas/madrid/san-sebastian-de-los-reyes/",
+    "/zonas/madrid/torrejon-de-ardoz/",
+    "/zonas/madrid/torrelodones/",
+    "/zonas/madrid/villaverde/"
+  ],
+  "toledo": [
+    "/zonas/toledo/bargas/",
+    "/zonas/toledo/fuensalida/",
+    "/zonas/toledo/illescas/",
+    "/zonas/toledo/mora/",
+    "/zonas/toledo/ocana/",
+    "/zonas/toledo/orgaz/",
+    "/zonas/toledo/sesena/",
+    "/zonas/toledo/sonseca/",
+    "/zonas/toledo/talavera-de-la-reina/",
+    "/zonas/toledo/toledo/",
+    "/zonas/toledo/torrijos/",
+    "/zonas/toledo/ugena/",
+    "/zonas/toledo/yuncos/"
+  ],
+  "guadalajara": [
+    "/zonas/guadalajara/abanades/",
+    "/zonas/guadalajara/alovera/",
+    "/zonas/guadalajara/azuqueca-de-henares/",
+    "/zonas/guadalajara/cabanillas-del-campo/",
+    "/zonas/guadalajara/chiloeches/",
+    "/zonas/guadalajara/el-casar/",
+    "/zonas/guadalajara/guadalajara/",
+    "/zonas/guadalajara/marchamalo/",
+    "/zonas/guadalajara/pastrana/",
+    "/zonas/guadalajara/siguenza/",
+    "/zonas/guadalajara/torija/",
+    "/zonas/guadalajara/torremocha-del-campo/",
+    "/zonas/guadalajara/yebes/"
+  ]
+}

@@ -1,3 +1,6 @@
 [build]
 command = "node scripts/crear-centro.mjs"
 publish = "dist"
+
+[context.production]
+command = "node scripts/crear-centro.mjs && node scripts/publicar-indice.mjs"
