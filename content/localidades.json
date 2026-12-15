@@ -227,6 +227,13 @@
     "decision": [
       "Antes de comparar dos presupuestos",
       "Pide que separen placa exterior, monitor, cable y adaptación de la entrada existente. Si uno reutiliza la línea del timbre y otro propone renovar cableado, que indiquen qué han comprobado en esa línea; no estás comparando la misma intervención."
+    ],
+    "speakerCase": [
+      "dos-accesos",
+      "¿La cancela y la puerta del chalet deben abrirse desde el monitor?",
+      "Dibuja los dos accesos y marca cuál tiene timbre, alimentación o cable visible. Si se debe abrir cada puerta desde el interior, pide que ambas maniobras se prueben por separado antes de dar el trabajo por terminado. No hace falta enviar fotos de llaves ni códigos.",
+      "Guía para elegir e instalar el videoportero",
+      "/servicios/instalacion-videoportero/"
     ]
   },
   {
@@ -466,15 +473,15 @@
     "p": "toledo",
     "slug": "toledo",
     "name": "Toledo",
-    "topic": "cambio de telefonillos en comunidad",
+    "topic": "TDT, parabólicas y porteros",
     "services": [
+      "antenas",
       "porteros",
-      "videoportero",
-      "antenas"
+      "videoportero"
     ],
-    "h": "Reparación de porteros y videoporteros en Toledo",
-    "desc": "Reparación y sustitución de porteros automáticos en Toledo: terminales de vivienda, portales y paso de audio a vídeo.",
-    "lead": "En una comunidad con telefonillos de distintos años, comprar otro con el mismo aspecto no asegura que funcione. Hay que reconocer el sistema y qué viviendas comparten la alimentación.",
+    "h": "Antenista en Toledo: TDT, parabólicas y porteros",
+    "desc": "Antenista en Toledo capital. Añade una toma de TV, recupera canales de TDT o revisa tu parabólica. También reparamos porteros y videoporteros.",
+    "lead": "¿Necesitas una toma de televisión, has perdido canales o ha dejado de responder la parabólica? Elige el caso y mira qué dato ayuda a preparar la visita. También instalamos y reparamos porteros y videoporteros.",
     "local": "En Santa María de Benquerencia (el Polígono), identifica si se trata de un portal de viviendas o de un acceso a un local. Indica la entrada y si hay una placa común y otra por bloque: decir «en el Polígono» no permite deducir dónde falla la llamada.",
     "source": [
       "Ayuntamiento de Toledo · distrito de Benquerencia",
@@ -494,7 +501,31 @@
         "Anota si otros vecinos abren esa misma puerta. Una prueba cruzada evita confundir un problema del pulsador interior con otro de la cerradura común."
       ]
     ],
-    "ask": "Barrio, portal, modelos visibles y si es una avería o un cambio acordado por la junta."
+    "ask": "Indica el barrio, qué entrada o toma falla y si necesitas instalación o reparación.",
+    "choices": [
+      [
+        "anadir-toma",
+        "Añadir una toma de TV",
+        "Di en qué habitación necesitas la toma y desde qué punto llega el cable. Si hay una toma que funciona, indica dónde está. Podemos comprobar si conviene extender el tendido o si hay que revisar primero la señal que llega al piso."
+      ],
+      [
+        "recuperar-tdt",
+        "Recuperar la TDT",
+        "Si fallan varios canales, prueba el mismo canal en otra toma sin resintonizar. Dinos si el fallo se reproduce en otra vivienda: así podemos revisar la toma, la distribución o la antena colectiva según corresponda."
+      ],
+      [
+        "reparar-parabolica",
+        "Reparar una parabólica",
+        "Comprueba si el receptor avisa de «sin señal» o si solo falla un canal de tu servicio. Son situaciones distintas: podemos revisar la orientación, el LNB y el cableado, pero no solucionar una baja o un cambio en el abono. No subas a mover la antena."
+      ]
+    ],
+    "speakerCase": [
+      "telemadrid",
+      "¿Solo has perdido Telemadrid?",
+      "Si el resto de la TDT funciona, no cambies la antena solo por ese canal. La cobertura terrestre de Telemadrid se ofrece en la Comunidad de Madrid; una recepción puntual en Toledo no está garantizada. Podemos medir si llega señal y comprobar la instalación si también fallan otros canales. Si no llega por antena, consulta las alternativas oficiales por internet.",
+      "Dónde ver Telemadrid",
+      "https://www.telemadrid.es/donde-ver-telemadrid/"
+    ]
   },
   {
     "p": "madrid",
@@ -586,8 +617,8 @@
     ],
     "tips": [
       [
-        "Falla ciertos días o a una hora concreta",
-        "Anota dos episodios con hora y un canal de ejemplo. Si es intermitente, conviene dejar claro si en otra vivienda se corta en el mismo momento en vez de juntar avisos sin fecha."
+        "Comparad el mismo canal y a la misma hora",
+        "Si el corte se repite por la noche, pedid a una vivienda de cada escalera que pruebe el mismo canal en ese momento. Guardad la hora de ambos resultados. Comparar dos canales distintos o registros de días diferentes no aclara si comparten el fallo."
       ],
       [
         "Se congela la imagen con todos los televisores nuevos",
@@ -598,7 +629,14 @@
         "Antes de desplazar al técnico, el administrador puede señalar qué edificio o llave da acceso a la instalación correspondiente. No publiques llaves, códigos ni datos de los vecinos."
       ]
     ],
-    "ask": "Núcleo, número de bloques o escaleras y si se pierde la señal siempre o solo a ciertas horas."
+    "ask": "Núcleo, número de bloques o escaleras y si se pierde la señal siempre o solo a ciertas horas.",
+    "speakerCase": [
+      "ejemplo-aviso-tdt",
+      "Un aviso que permite preparar la visita",
+      "Ejemplo, no avería publicada: «El Quiñón, bloque A. Martes 21:15: La 1 se congela en la escalera 1 y se ve bien en la 2. En la primera escalera también falla en otra vivienda». Con esos datos podemos empezar por los puntos de distribución que comparten las tomas afectadas.",
+      "Ver más comprobaciones cuando se corta la TDT",
+      "/servicios/antenas-tdt/#intermitente"
+    ]
   },
   {
     "p": "guadalajara",

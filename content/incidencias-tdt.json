@@ -1,0 +1,19 @@
+{
+  "toledo/consuegra": {
+    "title": "Se cortan varios canales de TDT en Consuegra",
+    "test": "Comprueba si el mismo canal también falla en otra toma o en casa de otro vecino conectado a esa antena. Anota qué canales se ven bien, cuándo empezó el corte y si afecta a una o varias viviendas. El pixelado por sí solo no demuestra que la causa sea el 4G o el 5G.",
+    "scope": "Si el fallo está en una toma o en la instalación del edificio, podemos revisar la señal, la distribución y la amplificación. Solo tiene sentido proponer un filtro tras comprobar que hay interferencia.",
+    "notice": "El comunicado municipal sobre la actuación de Llega700 tenía de plazo hasta el 28 de febrero de 2026. Es un aviso cerrado, no una confirmación de una incidencia actual.",
+    "end": "2026-02-28",
+    "source": ["Comunicado del Ayuntamiento de Consuegra", "https://aytoconsuegra.es/llega700-servicio-de-atencion-de-incidencias-en-la-tdt-de-consuegra-hasta-el-28-02-2026/"]
+  },
+  "guadalajara/horche": {
+    "title": "Pixelaciones o pérdida de TDT en Horche",
+    "test": "Apunta la hora y dos canales afectados; comprueba si el problema se repite en otra toma. Si es una comunidad, indica si los vecinos comparten antena. El síntoma no identifica por sí solo la causa.",
+    "scope": "Si el problema es de la instalación (una toma, cableado o amplificación), podemos revisarlo. Si se sospecha que coincide con el despliegue móvil, consulta primero el canal oficial de Llega700.",
+    "notice": "El bando de Horche indica el 31 de diciembre de 2026 como fin del plazo comunicado para solicitar a Llega700 una intervención gratuita por las afectaciones cubiertas. No equivale a una reparación gratuita de cualquier avería.",
+    "end": "2026-12-31",
+    "source": ["Bando municipal de Horche", "https://www.bandomovil.com/horche/1692425/1"],
+    "check": ["Comprobar el domicilio en Llega700", "https://www.llega700.es/sel_contacto.php"]
+  }
+}
