@@ -288,3 +288,39 @@
     background: var(--copper-hover);
   }
 }
+
+/* Portada: la provincia encabeza un grupo, no una fila de municipios. */
+.home-provinces { gap: clamp(1.05rem, 2.4vw, 1.75rem); margin-block: 1.4rem; align-items: start; }
+.home-province { min-width: 0; border: 1px solid #d5ccc3; border-radius: .82rem; background: var(--white); }
+.home-province-head {
+  padding: .8rem 1rem .75rem;
+  background: #efe4d9;
+  border-top: 4px solid var(--copper);
+  border-bottom: 1px solid #d5ccc3;
+  border-radius: .78rem .78rem 0 0;
+}
+.home-province-head h3 { margin: 0 0 .25rem; font-size: clamp(1.42rem, 2.4vw, 1.8rem); text-wrap: initial; }
+.home-province-head h3 a {
+  display: flex; align-items: center; justify-content: space-between;
+  min-height: 48px; gap: .55rem; text-decoration: none; color: var(--ink);
+}
+.home-province-head h3 a:hover { text-decoration: underline; }
+.home-province-head h3 small {
+  display: block; margin-bottom: .2rem; color: var(--copper-hover);
+  font-size: .67rem; font-weight: 750; letter-spacing: .13em; text-transform: uppercase;
+}
+.home-province-arrow { flex: none; color: var(--copper-hover); font-size: 1.28rem; }
+.home-province-head p { margin: 0; font-size: .82rem; }
+.home-province-towns { padding: .2rem 1rem .55rem; }
+.home-province-towns .link-list { max-width: none; }
+.home-province-towns li { padding-block: .2rem .48rem; }
+.home-province-towns li:last-child { border-bottom: 0; }
+@media (max-width: 760px) {
+  .home-provinces { grid-template-columns: 1fr; gap: 1.7rem; }
+  .home-provinces .link-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 .85rem; }
+  .home-province-towns li:nth-last-child(2):nth-child(odd) { border-bottom: 0; }
+}
+@media (max-width: 360px) {
+  .home-provinces .link-list { grid-template-columns: 1fr; }
+  .home-province-towns li:nth-last-child(2):nth-child(odd) { border-bottom: 1px solid var(--line); }
+}
