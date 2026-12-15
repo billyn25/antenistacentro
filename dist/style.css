@@ -115,3 +115,15 @@
 .directory-all .province-list li{margin:0;min-width:0}
 .directory-all .province-list a{display:flex;align-items:center;min-height:44px;padding:.35rem 0;line-height:1.35;overflow-wrap:normal}
 @media(max-width:640px){.directory-guides .province-row{gap:1.75rem}.directory-guides .province-row .link-list{grid-template-columns:1fr}}
+
+/* Provincial landing pages do not use the single-column article lists. */
+.province-jumps{margin-top:0;margin-bottom:1.15rem}
+.province-guides>.section-head,.province-find>.section-head{margin-bottom:1.15rem}
+.province-guides .link-list{max-width:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:.8rem}
+.province-guides .link-list li{min-width:0;background:var(--soft);border:1px solid var(--line);border-radius:.5rem;padding:.7rem .95rem .92rem}
+.province-guides .link-list a{min-height:44px;display:flex;align-items:center;padding:0;line-height:1.35}
+.province-guides .link-list span{line-height:1.45}
+.directory-all.province-all{margin-top:0}
+.province-all>.province-list{margin-top:1rem}
+.province-find{margin-top:.75rem}
+@media(max-width:640px){.province-jumps{margin-bottom:.55rem}.province-guides .link-list{gap:.65rem}}
