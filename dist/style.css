@@ -51,3 +51,4 @@
 .home-secondary a{font-weight:680}
 @media(max-width:640px){.home-row,.home-case-list,.home-secondary li{grid-template-columns:1fr}.home-row{gap:.15rem}.home-entry h1{max-width:18ch}}
 @media(max-width:470px){.entry-search{grid-template-columns:1fr}.entry-search .button{justify-content:center}.entry-shortcuts>span{width:100%}}
+.brand-symbol{display:block;flex:none;margin-right:.18rem}
