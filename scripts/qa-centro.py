@@ -87,7 +87,7 @@ def lum(color):
  norm=[v/12.92 if v<=.04045 else ((v+.055)/1.055)**2.4 for v in nums]
  return sum(a*b for a,b in zip(norm,(.2126,.7152,.0722)))
 ratios={}
-for a,b in [('ffffff','07585a'),('07585a','f2f6f7'),('435969','f2f6f7'),('a54800','f2f6f7'),('182c3a','ffffff')]:
+for a,b in [('ffffff','a1462b'),('253c55','f7f3ed'),('495668','f7f3ed'),('9b391d','f7f3ed'),('202f40','ffffff')]:
  x,y=sorted((lum(a),lum(b))); val=(y+.05)/(x+.05)
  assert val>=4.5,(a,b,val)
  ratios[f'{a}/{b}']=round(val,2)

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="164" viewBox="0 0 640 164">
-<title>Esquema de antena activa, cable y fuente</title><rect width="640" height="164" rx="12" fill="#eef5f3"/>
-<g fill="none" stroke="#07585a" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+<title>Esquema de antena activa, cable y fuente</title><rect width="640" height="164" rx="12" fill="#f7f3ed"/>
+<g fill="none" stroke="#253c55" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
 <path d="M119 107V28M67 52h116M78 32v40m18-35v30m18-28v26m18-25v24m18-23v22m19-20v18"/>
 <path d="M128 78v15q0 17 17 17h139q18 0 18-18t18-18h150" stroke-dasharray="6 7"/>
 <rect x="476" y="52" width="98" height="47" rx="9" fill="#fff"/><path d="M574 76h22m-83-8h24m-24 13h24"/>
