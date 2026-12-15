@@ -160,3 +160,7 @@
 .local-antenna .local-model span{font-size:.85em;font-weight:550;margin-left:.35rem}
 .local-antenna img{display:block;width:100%;height:auto;max-width:38rem;margin-block:1rem .75rem;border-radius:.4rem}
 .local-antenna a{display:inline-flex;align-items:center;min-height:44px}
+
+.local-televes-photo{max-width:42rem;padding:0 0 .25rem}
+.local-televes-photo figcaption{line-height:1.55}
+.local-televes-photo .photo-credit{display:block;color:var(--muted)}
