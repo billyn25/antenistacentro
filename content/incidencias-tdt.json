@@ -5,7 +5,10 @@
     "scope": "Si el fallo está en una toma o en la instalación del edificio, podemos revisar la señal, la distribución y la amplificación. Solo tiene sentido proponer un filtro tras comprobar que hay interferencia.",
     "notice": "El comunicado municipal sobre la actuación de Llega700 tenía de plazo hasta el 28 de febrero de 2026. Es un aviso cerrado, no una confirmación de una incidencia actual.",
     "end": "2026-02-28",
-    "source": ["Comunicado del Ayuntamiento de Consuegra", "https://aytoconsuegra.es/llega700-servicio-de-atencion-de-incidencias-en-la-tdt-de-consuegra-hasta-el-28-02-2026/"]
+    "source": [
+      "Comunicado del Ayuntamiento de Consuegra",
+      "https://aytoconsuegra.es/llega700-servicio-de-atencion-de-incidencias-en-la-tdt-de-consuegra-hasta-el-28-02-2026/"
+    ]
   },
   "guadalajara/horche": {
     "title": "Pixelaciones o pérdida de TDT en Horche",
@@ -13,7 +16,28 @@
     "scope": "Si el problema es de la instalación (una toma, cableado o amplificación), podemos revisarlo. Si se sospecha que coincide con el despliegue móvil, consulta primero el canal oficial de Llega700.",
     "notice": "El bando de Horche indica el 31 de diciembre de 2026 como fin del plazo comunicado para solicitar a Llega700 una intervención gratuita por las afectaciones cubiertas. No equivale a una reparación gratuita de cualquier avería.",
     "end": "2026-12-31",
-    "source": ["Bando municipal de Horche", "https://www.bandomovil.com/horche/1692425/1"],
-    "check": ["Comprobar el domicilio en Llega700", "https://www.llega700.es/sel_contacto.php"]
+    "source": [
+      "Bando municipal de Horche",
+      "https://www.bandomovil.com/horche/1692425/1"
+    ],
+    "check": [
+      "Comprobar el domicilio en Llega700",
+      "https://www.llega700.es/sel_contacto.php"
+    ]
+  },
+  "madrid/torrelodones": {
+    "title": "TDT y telefonía móvil: el aviso de Torrelodones",
+    "test": "Si se congela la imagen, apunta cuándo se corta y en qué canales. Si empieza a fallar justo al conectar otro televisor, indica también ese detalle: un comunicado municipal no diagnostica tu instalación.",
+    "scope": "Si sospechas que coincide con el despliegue móvil, consulta primero a Llega700. Para una avería en la instalación particular podemos medir en tomas y revisar las pérdidas de la distribución.",
+    "notice": "El Ayuntamiento señaló el 31 de diciembre de 2026 como plazo de solicitud de la actuación gratuita para afectaciones cubiertas. Un nuevo comunicado puede cambiar las condiciones. No es un aviso de corte general en el municipio.",
+    "end": "2026-12-31",
+    "source": [
+      "Aviso del Ayuntamiento de Torrelodones",
+      "https://torrelodones.es/el-31-de-diciembre-finaliza-el-plazo-para-solicitar-la-reparacion-gratuita-de-incidencias-en-la-recepcion-de-la-tdt/"
+    ],
+    "check": [
+      "Consultar primero con Llega700",
+      "https://www.llega700.es/sel_contacto.php"
+    ]
   }
 }

@@ -54,6 +54,9 @@ for (const label of labels) fs.writeFileSync(path.join(dist, name(label)), xml('
 fs.writeFileSync(path.join(dist, 'sitemap.xml'), xml('sitemapindex', labels.map(label => loc('sitemap', name(label)))));
 fs.writeFileSync(path.join(dist, 'robots.txt'), 'User-agent: *\nDisallow:\nSitemap: ' + origin + '/sitemap.xml\n');
 const aliases = path.join(dist, '_redirects');
-if (fs.existsSync(aliases)) throw new Error('Revisar las redirecciones existentes antes de publicar.');
-fs.writeFileSync(aliases, 'https://antenistacentro.netlify.app/* ' + origin + '/:splat 301!\n');
+const aliasRule = 'https://antenistacentro.netlify.app/* ' + origin + '/:splat 301!';
+const existingAliases = fs.existsSync(aliases) ? fs.readFileSync(aliases,'utf8') : '';
+const aliasLines = existingAliases.split(/\r?\n/).map(line=>line.trim()).filter(line=>line.split(/\s+/)[0]===aliasRule.split(' ')[0]);
+if (aliasLines.some(line=>line!==aliasRule)) throw new Error('La redirección del dominio antiguo no coincide.');
+if (!aliasLines.length) fs.writeFileSync(aliases, existingAliases.trimEnd()+(existingAliases.trim()?'\n':'')+aliasRule+'\n');
 console.log('Índice de producción: ' + seen.size + ' URLs; fuera del índice: ' + (changes.length - seen.size));

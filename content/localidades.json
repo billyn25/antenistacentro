@@ -1751,5 +1751,213 @@
       "Guía de comprobación al entregar el videoportero"
     ],
     "ask": "Dinos cuántos bloques, puertas y viviendas hay, y qué parte del cableado se propone conservar."
+  },
+  {
+    "p": "toledo",
+    "slug": "consuegra",
+    "name": "Consuegra",
+    "topic": "distinguir avería de antena e interferencia",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "h": "Antenista en Consuegra: cortes de TDT y revisión de filtros",
+    "desc": "TDT en Consuegra: qué anotar si fallan varios canales y cuándo revisar un filtro, la toma o la antena colectiva.",
+    "lead": "Los fallos intermitentes se investigan mejor sabiendo qué canales se cortan y en qué tomas. Una avería en el cable no se arregla colocando un filtro.",
+    "local": "En Consuegra hubo un aviso municipal de Llega700 con plazo cerrado. Si hoy vuelve a fallar la televisión, ese antecedente sirve para orientar preguntas, no para dar por hecho que la causa se repite.",
+    "tips": [
+      [
+        "Se corta sobre todo por la tarde",
+        "Registra dos cortes con la hora y el nombre de un canal que deja de verse. Incluye otro que siga funcionando durante el corte: es más útil que anotar únicamente «no hay señal»."
+      ],
+      [
+        "La prueba cambia de una toma a otra",
+        "Si ya has comparado tomas, indica cuál falla y cuál queda estable. Podemos medir en ambos puntos para ver si el problema se introduce dentro de la vivienda o en la instalación común."
+      ],
+      [
+        "Cuándo valorar un filtro",
+        "Deja que la medida indique si existe interferencia fuera de banda. Si la entrada está limpia, poner un filtro no resolverá un conector deteriorado o una fuente que falla."
+      ]
+    ],
+    "ask": "Canales concretos, dos horas de ejemplo y si hay otra toma estable.",
+    "source": [
+      "Llega700 · cómo comprobar posibles interferencias",
+      "https://www.llega700.es/faq.php"
+    ],
+    "tdtGuide": [
+      "Cuándo compensa revisar un filtro",
+      "filtro-5g-diagnostico"
+    ]
+  },
+  {
+    "p": "toledo",
+    "slug": "cobisa",
+    "name": "Cobisa",
+    "topic": "TeleToledo y canales nacionales en la misma toma",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "h": "Antenista en Cobisa: cuando falta TeleToledo",
+    "desc": "En Cobisa, si faltan canales locales pero funciona la TDT nacional, compara tomas y consulta la demarcación antes de encargar una antena.",
+    "lead": "Si siguen viéndose los canales nacionales pero falta TeleToledo, anota esa diferencia. Permite distinguir una pérdida concreta de una avería general de televisión.",
+    "local": "Para Cobisa orienta la demarcación local de Toledo, pero el centro al que apunta una antena y el edificio condicionan la recepción. Usa la referencia de la emisora para orientar la visita, no como garantía de que llega señal.",
+    "tips": [
+      [
+        "Compara dos programas claramente identificados",
+        "Elige TeleToledo y un canal nacional que se vea siempre en ese televisor. Si desaparecen los dos, no prepares el aviso como si solo faltara un canal local."
+      ],
+      [
+        "Confirma si se comparte antena",
+        "Si el televisor del vecino recibe TeleToledo con una antena distinta, el dato orienta sobre el entorno, pero no verifica la señal de tu edificio. Dinos qué instalaciones se compararon."
+      ],
+      [
+        "Revisar sin borrar la lista",
+        "Si el canal local figura en la lista pero se queda en negro, apunta si aparece «sin señal» o un aviso distinto. No borres la lista para obtener ese dato."
+      ]
+    ],
+    "ask": "Qué canal local falta, qué canal nacional se conserva y desde qué toma se comprobó.",
+    "source": [
+      "TeleToledo · sintonización por demarcación",
+      "https://www.teletoledo.es/sintonizanos"
+    ],
+    "tdtGuide": [
+      "Cómo distinguir una pérdida de TV local",
+      "canales-locales-toledo"
+    ]
+  },
+  {
+    "p": "toledo",
+    "slug": "nambroca",
+    "name": "Nambroca",
+    "topic": "canal local en un televisor y no en otro",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "h": "Antenista en Nambroca: falta un canal en un televisor",
+    "desc": "Qué comprobar en Nambroca cuando un televisor pierde un canal local y otro sigue viéndolo, sin cambiar la antena antes de saber dónde falla.",
+    "lead": "Dos televisores con listas distintas no prueban que haya dos calidades de señal. Primero hay que comprobar si el fallo sigue al equipo o se queda en la toma.",
+    "local": "En Nambroca, si el canal que buscas es Canal Diocesano, consulta la referencia del propio canal y comprueba que las dos pantallas estén en modo antena. Una puede estar mostrando una app o un receptor externo.",
+    "tips": [
+      [
+        "Fotografía la entrada seleccionada",
+        "Antes de cambiar cables, anota si cada pantalla está en TV, HDMI o una app. Si una usa un receptor externo, guarda el nombre del aparato: son vías de recepción distintas."
+      ],
+      [
+        "Haz un intercambio controlado",
+        "Solo si son fáciles de mover, prueba el televisor que falla en la toma que sí funciona, con el cable conocido. No cambies al mismo tiempo el equipo, el cable y la lista de canales."
+      ],
+      [
+        "Pide intervenir en el punto correcto",
+        "Si el problema acompaña al televisor, indica modelo y si antes recibía el canal. Si se queda en la toma, podemos revisar ese ramal. Una prueba bien anotada evita sustituir un equipo común por error."
+      ]
+    ],
+    "ask": "Modelo o entrada de cada pantalla y resultado del intercambio, si pudo hacerse con seguridad.",
+    "source": [
+      "Canal Diocesano · centros emisores",
+      "https://rtvd.org/rtvd/nuestra-frecuencia/"
+    ],
+    "tdtGuide": [
+      "Ver cómo comprobar un canal local",
+      "canales-locales-toledo"
+    ]
+  },
+  {
+    "p": "toledo",
+    "slug": "borox",
+    "name": "Borox",
+    "topic": "pérdida de TDT tras conectar una segunda tele",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "h": "Antenista en Borox: fallan canales al añadir otra toma",
+    "desc": "En Borox, comprueba si el fallo de TDT empezó al repartir la señal a otro televisor. Qué revisar antes de instalar un amplificador.",
+    "lead": "Si el primer televisor empezó a pixelar justo al conectar el segundo, conserva el dato. La nueva derivación puede introducir pérdidas y no significa que la antena exterior haya dejado de funcionar.",
+    "local": "Para una consulta en Borox, dibuja el recorrido interior con tres puntos: toma de origen, elemento que reparte y final del cable nuevo. No es necesario abrir registros ni desmontar piezas para describirlo.",
+    "tips": [
+      [
+        "Anota qué cambió al añadir la segunda pantalla",
+        "Indica si se usó un adaptador en la toma, un repartidor en la vivienda o una instalación nueva. Guarda una foto de lo que quede accesible sin desmontar."
+      ],
+      [
+        "Compara la toma de origen con la nueva",
+        "Usa el mismo canal en ambas. Si ya se perdía en el origen antes de derivar, hacerlo constar evita atribuir al tramo nuevo un fallo que ya existía."
+      ],
+      [
+        "Antes de amplificar, mide",
+        "Una ganancia extra no recupera lo perdido por un conector defectuoso. Podemos comparar los puntos de la derivación y decidir si hay que reparar el tramo o corregir el reparto."
+      ]
+    ],
+    "ask": "Dónde estaba la toma que funcionaba y qué se conectó el día que empezó a fallar.",
+    "tdtGuide": [
+      "Ayuda para pérdida de calidad en TDT",
+      "pixel"
+    ]
+  },
+  {
+    "p": "toledo",
+    "slug": "esquivias",
+    "name": "Esquivias",
+    "topic": "parabólica: receptor sin señal o canal de abono",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "h": "Antenista en Esquivias: parabólica sin señal",
+    "desc": "Distingue en Esquivias si la parabólica ha perdido señal o si el problema afecta a un canal o abono. Qué datos necesita el técnico.",
+    "lead": "El texto exacto del aviso importa. Un receptor que indica «sin señal» no plantea la misma revisión que uno que recibe canales pero pide autorización para el programa elegido.",
+    "local": "Al preparar el aviso en Esquivias, indica si el plato solo sirve a tu vivienda o si hay una instalación compartida. Cambiar la orientación sin saber qué servicio alimenta puede dejar sin recepción a otros usuarios.",
+    "tips": [
+      [
+        "El televisor muestra su propio «sin señal»",
+        "Si el aviso aparece antes de cargar el menú del receptor, revisa qué entrada HDMI está seleccionada. No confundas la falta de imagen de esa entrada con falta de señal satélite."
+      ],
+      [
+        "El menú del receptor funciona",
+        "Prueba un programa en abierto que antes se viera. Si la falta afecta solo a programas contratados, conserva el mensaje y consulta al operador antes de cambiar antena o receptor."
+      ],
+      [
+        "Qué puede comprobar la visita",
+        "Si todos los programas han caído, podemos revisar la señal, cableado, orientación y LNB. No muevas el plato ni subas a comprobarlo por tu cuenta."
+      ]
+    ],
+    "ask": "Mensaje exacto, nombre del receptor y si falla también algún canal en abierto."
+  },
+  {
+    "p": "toledo",
+    "slug": "mocejon",
+    "name": "Mocejón",
+    "topic": "pérdida en una sola salida de la antena colectiva",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "h": "Antenista en Mocejón: TDT falla solo en una planta",
+    "desc": "En una comunidad de Mocejón, compara el mismo canal en plantas distintas antes de decidir si hay que revisar cabecera o distribución.",
+    "lead": "Si el bajo ve bien la TDT y una planta superior no, hay que dibujar la diferencia en vez de pedir un cambio de antena para todo el edificio.",
+    "local": "Antes de una visita en Mocejón, identifica el portal y separa las plantas que conservan la señal de las que pierden canales. El acceso acordado a las zonas técnicas debe hacerlo la comunidad.",
+    "tips": [
+      [
+        "Haz una comparación vertical",
+        "Pide el mismo canal en una vivienda por debajo y otra por encima del punto afectado, si es posible a la misma hora. No recopiles nombres ni números de teléfono de vecinos en el aviso."
+      ],
+      [
+        "Distingue vivienda y planta",
+        "Dos habitaciones de un mismo piso pueden depender de un único tramo. Si los pisos contiguos reciben bien, anótalo: no se ha demostrado una avería de toda la planta."
+      ],
+      [
+        "Qué medir antes de aceptar el presupuesto",
+        "Solicita que se compare la señal a la salida de la cabecera y en una toma afectada. Si la cabecera entrega bien y la pérdida aparece después, orienta el presupuesto hacia distribución, no hacia cambiar la antena de entrada."
+      ]
+    ],
+    "ask": "Un canal común, al menos una planta de referencia y el acceso al cuarto técnico."
   }
 ]

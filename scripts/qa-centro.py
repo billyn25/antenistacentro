@@ -46,7 +46,10 @@ for p in files:
  for l in soup.xpath('//*[@href or @src]'):
   u=urlsplit(l.get('href') or l.get('src'))
   if u.scheme=='tel':
-   assert u.geturl()=='tel:+34614789945' and l.tag=='a',(p,u.geturl())
+   centro=u.geturl()=='tel:+34614789945'
+   official=(u.geturl()=='tel:+34900833999' and p.parent.name in {'horche','torrelodones'}
+             and bool(l.xpath('ancestor::section[@id="incidencias-tdt"]')))
+   assert l.tag=='a' and (centro or official),(p,u.geturl())
    continue
   if u.scheme or u.netloc:
    assert u.scheme=='https', (p,u.geturl())
