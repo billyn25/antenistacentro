@@ -1959,5 +1959,543 @@
       ]
     ],
     "ask": "Un canal común, al menos una planta de referencia y el acceso al cuarto técnico."
+  },
+  {
+    "p": "madrid",
+    "slug": "parla",
+    "name": "Parla",
+    "topic": "cuando una voz no se oye en el portero",
+    "services": [
+      "porteros",
+      "antenas",
+      "videoportero"
+    ],
+    "h": "Antenista y reparación de porteros en Parla",
+    "desc": "Reparación de porteros y videoporteros en Parla. Si solo se oye en un sentido, separa el fallo de la placa y el del telefonillo antes de sustituir piezas.",
+    "lead": "Que abra el portal no confirma que la comunicación funcione en ambos sentidos. Para pedir una revisión de audio, lo útil es saber quién oye a quién y desde qué terminal.",
+    "local": "En Parla Este, si una finca tiene varios bloques o accesos, identifica la placa desde la que se hizo la prueba. Un «no se oye» anotado sin el portal no sirve para comparar dos llamadas.",
+    "tips": [
+      [
+        "Probad en dos direcciones",
+        "Una persona habla desde la calle y otra contesta desde la vivienda. Anotad por separado «calle oye» y «vivienda oye». No uséis el teléfono móvil a la vez como comprobación del audio."
+      ],
+      [
+        "Separad vivienda y placa",
+        "Si la llamada y apertura funcionan, repetid solo la prueba de voz en otro piso de la misma placa. Cuando cambia el resultado, el técnico sabe por dónde acotar la avería."
+      ],
+      [
+        "Pide que la reparación cierre ambas pruebas",
+        "Al acabar, comprobad que se entiende una frase corta en cada dirección con la puerta cerrada, sin limitaros a pulsar el abrepuertas."
+      ]
+    ],
+    "ask": "Acceso concreto, quién escucha a quién y si otro piso reproduce el fallo.",
+    "source": [
+      "Ayuntamiento de Parla · anuario demográfico",
+      "https://transparencia.ayuntamientoparla.es/wp-content/uploads/2025/11/Anuario-demografico-2024.pdf#page=8"
+    ],
+    "portalGuide": [
+      "Guía de llamada y apertura del portero",
+      "llamada-y-apertura"
+    ]
+  },
+  {
+    "p": "madrid",
+    "slug": "pinto",
+    "name": "Pinto",
+    "topic": "Telemadrid y laOtra desaparecen juntas",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "h": "Antenista en Pinto: faltan canales de TDT",
+    "desc": "Si desaparecen Telemadrid o laOtra en Pinto, compara canales de televisión y tomas antes de resintonizar o comprar un amplificador.",
+    "lead": "Si faltan dos cadenas concretas y las demás siguen bien, apunta cuáles son. El patrón permite revisar una parte de la recepción sin dar por averiada toda la antena.",
+    "local": "En Pinto, compara la prueba dentro del mismo edificio si quieres comprobar una antena colectiva. Lo que recibe otra finca de la misma calle es contexto, no la medida de tu instalación.",
+    "tips": [
+      [
+        "Distingue si los dos canales faltan siempre",
+        "Prueba Telemadrid y laOtra en el modo antena del mismo televisor y anota un canal nacional que siga estable. No confundas una emisión por internet con la comprobación de la TDT."
+      ],
+      [
+        "Conserva lo que ya sabes",
+        "Si ambas cadenas siguen en la lista pero no dan imagen, guarda el texto que muestra la pantalla. Con una búsqueda nueva se puede perder esa pista sin mejorar la señal."
+      ],
+      [
+        "Qué puede revisar el técnico",
+        "Cuando la pérdida se repite en varias tomas, se puede comprobar en la cabecera y en las salidas si el deterioro empieza en la recepción o en el reparto."
+      ]
+    ],
+    "ask": "Dos canales afectados, uno que conserve imagen y en qué tomas se repite.",
+    "source": [
+      "Telemadrid · sintonización y otras vías de recepción",
+      "https://www.telemadrid.es/donde-ver-telemadrid/"
+    ],
+    "tdtGuide": [
+      "Qué revisar cuando faltan algunos canales",
+      "canales"
+    ]
+  },
+  {
+    "p": "madrid",
+    "slug": "valdemoro",
+    "name": "Valdemoro",
+    "topic": "monitor Wi-Fi que no avisa fuera de casa",
+    "services": [
+      "videoportero",
+      "antenas",
+      "porteros"
+    ],
+    "h": "Antenista y videoportero Wi-Fi en Valdemoro",
+    "desc": "El monitor del videoportero suena en casa pero el móvil no recibe la llamada en Valdemoro: separa placa, conexión y aviso remoto antes de sustituirlo.",
+    "lead": "Si el monitor interior recibe la visita pero el teléfono no avisa fuera de casa, la primera comprobación es distinta a la de un portal que no llama a nadie.",
+    "local": "En El Restón, como en el resto de Valdemoro, indica si el fallo pertenece a tu monitor o también se reproduce en otra vivienda. El nombre del barrio ubica la visita, pero no identifica el sistema instalado.",
+    "tips": [
+      [
+        "Haz una prueba dentro y otra fuera de la red",
+        "Deja que alguien llame desde la placa y confirma que suena el monitor. Luego repite con tu móvil usando datos en lugar del Wi-Fi doméstico. Apunta si la llamada aparece con la pantalla bloqueada."
+      ],
+      [
+        "No borres la vivienda para probar",
+        "Anota el modelo, la aplicación que usas y si uno de los móviles autorizados sigue recibiendo avisos. Desvincular toda la instalación puede afectar al acceso de otras personas."
+      ],
+      [
+        "Qué acordar en la entrega",
+        "Si instalas un monitor nuevo, comprueba con el técnico la llamada en pantalla y en el móvil autorizado. No des por incluida la función remota sin revisar el modelo y la conexión."
+      ]
+    ],
+    "ask": "Modelo, si el monitor interior suena y qué móviles reciben la llamada con datos.",
+    "source": [
+      "Ayuntamiento de Valdemoro · El Restón",
+      "https://www.valdemoro.es/direcciones-y-telefonos"
+    ],
+    "portalGuide": [
+      "Guía de problemas con el monitor Wi-Fi",
+      "monitor-wifi"
+    ]
+  },
+  {
+    "p": "madrid",
+    "slug": "ciempozuelos",
+    "name": "Ciempozuelos",
+    "topic": "TDT que no vuelve tras un apagón",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "h": "Antenista en Ciempozuelos: TDT sin señal tras un apagón",
+    "desc": "Si la luz volvió pero la TDT sigue sin señal en Ciempozuelos, distingue una tele que cambió de entrada de una alimentación de antena que no ha vuelto.",
+    "lead": "Después de un corte eléctrico, una pantalla que enciende y una instalación de antena que vuelve a funcionar son dos cosas distintas.",
+    "local": "Si el fallo coincide con un corte en Ciempozuelos, anota si otras viviendas con la misma antena perdieron también la TDT cuando volvió la luz. No hace falta abrir cuadros ni armarios técnicos.",
+    "tips": [
+      [
+        "Confirma en qué entrada aparece el aviso",
+        "Selecciona la entrada que usabas antes del corte. Si ves televisión mediante un receptor independiente, confirma que su menú sale en pantalla antes de atribuir el problema al tejado."
+      ],
+      [
+        "Separa avería de vivienda y común",
+        "Si la incidencia es colectiva, pregunta al administrador si hay algún aviso pendiente sobre el cuarto de telecomunicaciones. No desconectes la cabecera para hacer pruebas."
+      ],
+      [
+        "Qué conviene comprobar en visita",
+        "Con alimentación normal y varias tomas sin señal, se puede medir a la entrada y a la salida del equipo común para saber si falta recepción o si el equipo dejó de distribuirla."
+      ]
+    ],
+    "ask": "Cuándo volvió la luz, qué equipos encienden y cuántas viviendas siguen sin señal.",
+    "tdtGuide": [
+      "Guía de comprobación de entrada y señal",
+      "entrada"
+    ]
+  },
+  {
+    "p": "madrid",
+    "slug": "san-martin-de-la-vega",
+    "name": "San Martín de la Vega",
+    "topic": "comprobar la última toma tras pasar cable",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "h": "Antenista en San Martín de la Vega: comprobar tomas de TDT",
+    "desc": "Antes de cerrar una instalación de antena en San Martín de la Vega, comprueba la toma más alejada además de la que está cerca del repartidor.",
+    "lead": "Que la televisión funcione en la primera toma no implica que funcione en el extremo de un tendido nuevo. Conviene acordar qué puntos se prueban antes de cerrar la canalización.",
+    "local": "Para una ampliación en San Martín de la Vega, señala la planta y la habitación que queda al final del recorrido. Si hay reformas en paralelo, acordad quién avisará antes de cerrar los pasos del cable.",
+    "tips": [
+      [
+        "Pide dos pruebas de referencia",
+        "Elige una toma cercana y la más alejada de la nueva instalación. Si se prueba un canal diferente en cada una, pide repetir la comprobación con el mismo canal."
+      ],
+      [
+        "No confundas «sintoniza» con «queda bien»",
+        "Ver un canal un momento no basta cuando la señal falla a ratos. Si ya había pixelaciones, pide que quede anotada la calidad comparada y dónde se tomó la medida."
+      ],
+      [
+        "Entrega con un pendiente claro",
+        "Si una habitación aún no es accesible, que conste como punto pendiente y quién puede abrirla. No marques el ramal completo como verificado sin esa toma."
+      ]
+    ],
+    "ask": "Tomas nuevas, habitación al final del recorrido y si se cerrarán registros o canalizaciones.",
+    "tdtGuide": [
+      "Qué comprobar si la televisión sigue fallando a ratos",
+      "intermitente"
+    ]
+  },
+  {
+    "p": "madrid",
+    "slug": "humanes-de-madrid",
+    "name": "Humanes de Madrid",
+    "topic": "videoportero para portón de carga y entrada peatonal",
+    "services": [
+      "porteros",
+      "antenas",
+      "videoportero"
+    ],
+    "h": "Antenista y videoportero para naves en Humanes de Madrid",
+    "desc": "Videoportero en Humanes de Madrid: separa el acceso peatonal y el portón de carga antes de decidir qué debe accionar cada puesto.",
+    "lead": "El puesto que contesta a un repartidor no tiene por qué abrir el mismo acceso que recepción. Antes de pedir presupuesto, decide quién responde y qué puerta puede accionar.",
+    "local": "Si la consulta es para una nave en Humanes de Madrid, facilita el nombre del polígono y señala qué entrada se usa a pie y cuál usan los vehículos. El Ayuntamiento reúne los polígonos del municipio; el plano de accesos lo tiene que dar cada negocio.",
+    "tips": [
+      [
+        "Haz una matriz de puesto y puerta",
+        "Anota «recepción → peatones» y «almacén → acceso de carga» solo si así debe funcionar en tu nave. Si los turnos cambian, indica quién cubre las llamadas cuando el puesto principal no está atendido."
+      ],
+      [
+        "Aísla el fallo antes de cambiar el videoportero",
+        "Si la puerta funciona con su mando habitual pero no con el monitor, informa de ambas pruebas. No manipules el mecanismo del portón ni sus sistemas de seguridad."
+      ],
+      [
+        "Entrega coherente con el uso real",
+        "Simulad una visita a pie y una entrega con vehículo. Comprobad que cada llamada llega al puesto correcto y que solo se acciona la puerta autorizada."
+      ]
+    ],
+    "ask": "Polígono, dos accesos y qué puesto responde a cada uno en el turno habitual.",
+    "source": [
+      "Ayuntamiento de Humanes · polígonos industriales",
+      "https://ayto-humanesdemadrid.es/poligonos-industriales/"
+    ],
+    "communityGuide": [
+      "entrega-videoportero",
+      "Guía de entrega y verificación del videoportero"
+    ]
+  },
+  {
+    "p": "madrid",
+    "slug": "grinon",
+    "name": "Griñón",
+    "topic": "parabólica se corta solo con rachas",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "h": "Antenista en Griñón: la parabólica se corta con viento",
+    "desc": "Si la señal satélite en Griñón falla con rachas y vuelve al calmarse, anota cuándo sucede y qué canales se afectan. No subas a mover el plato.",
+    "lead": "Una parabólica que recupera imagen al cesar el viento no está necesariamente desorientada de forma permanente. La visita debe distinguir un soporte con juego de un cable o conector que se mueve.",
+    "local": "En una vivienda de Griñón, indica si hay una parabólica individual o una instalación compartida con TV terrestre. El alcance del aviso cambia si otro receptor usa el mismo plato.",
+    "tips": [
+      [
+        "Déjalo tal como está para la medida",
+        "No aprietes tornillos ni gires el plato. Desde un punto seguro puedes decir si parece vibrar o si el cable exterior se mueve con la racha."
+      ],
+      [
+        "Compara satélite y terrestre",
+        "Si también tienes TDT, apunta si se corta a la vez. Si el fallo afecta solo al satélite, indica si desaparecen todos los programas o solo algunos."
+      ],
+      [
+        "Acuerda qué se verificará después",
+        "Si se cambia un soporte, pide que se compruebe la sujeción y la señal en el receptor. Una imagen recuperada en un único programa no sustituye ambas comprobaciones."
+      ]
+    ],
+    "ask": "Horas con viento, tipo de plato y si la TDT terrestre falla a la vez.",
+    "tdtGuide": [
+      "Qué observar desde el suelo en la antena exterior",
+      "averias-antena-exterior"
+    ]
+  },
+  {
+    "p": "madrid",
+    "slug": "cubas-de-la-sagra",
+    "name": "Cubas de la Sagra",
+    "topic": "la puerta abre solo si se empuja",
+    "services": [
+      "porteros",
+      "antenas",
+      "videoportero"
+    ],
+    "h": "Antenista y reparación de porteros en Cubas de la Sagra",
+    "desc": "Si la puerta solo abre al empujar en Cubas de la Sagra, distingue un fallo de la orden del portero de un problema en el cierre de la puerta.",
+    "lead": "Si la llamada se oye y al pulsar apertura suena algo en la puerta, anota si esta se libera o se queda presionada contra el marco. Son problemas distintos aunque el síntoma sea «no abre».",
+    "local": "En Cubas de la Sagra, distingue la cancela exterior de la puerta del portal cuando las dos se manejan desde el mismo terminal. Identificar cuál hay que empujar evita presupuestar la entrada equivocada.",
+    "tips": [
+      [
+        "Describe la maniobra normal",
+        "Indica si al pulsar se oye un clic, si hace falta empujar y si sucede siempre. No fuerces el cierre ni pruebes con la hoja bloqueada."
+      ],
+      [
+        "Prueba desde una segunda vivienda si es comunitaria",
+        "Si el acceso falla igual al recibir la orden de distintos terminales, apunta ese resultado. Si solo falla desde uno, no des por defectuoso el cierre común."
+      ],
+      [
+        "Aclara el límite de la reparación",
+        "Pide que se separe la revisión del portero y del abrepuertas de un posible ajuste de la hoja o del marco. No son necesariamente el mismo trabajo."
+      ]
+    ],
+    "ask": "Puerta concreta, si se oye la apertura y si el problema se repite desde varios terminales.",
+    "portalGuide": [
+      "Qué comprobar cuando el portero llama pero no abre",
+      "llamada-y-apertura"
+    ]
+  },
+  {
+    "p": "madrid",
+    "slug": "torrejon-de-la-calzada",
+    "name": "Torrejón de la Calzada",
+    "topic": "renovar la placa manteniendo algunos telefonillos",
+    "services": [
+      "videoportero",
+      "antenas",
+      "porteros"
+    ],
+    "h": "Antenista y cambio de videoportero en Torrejón de la Calzada",
+    "desc": "Cómo preparar la renovación de un portero en Torrejón de la Calzada si parte de las viviendas quiere conservar su telefonillo de audio.",
+    "lead": "En un portal no todo el mundo tiene por qué querer vídeo, pero dejar algunos telefonillos no es una decisión que se pueda tomar solo por el precio. Primero hay que verificar de qué sistema son.",
+    "local": "Para una solicitud en Torrejón de la Calzada, confirmad municipio y bloque antes de acordar el presupuesto. No se debe trasladar automáticamente la solución de otro edificio, aunque las placas parezcan iguales.",
+    "tips": [
+      [
+        "Preparad un inventario sin datos personales",
+        "Contad por tipos los terminales de audio que se quieren conservar y los monitores nuevos. Anotad referencias visibles y dónde hay más de un terminal en la misma vivienda."
+      ],
+      [
+        "Exigid una respuesta por tipo de terminal",
+        "En el presupuesto, pedid que conste qué modelo se conserva, qué adaptaciones necesita o si no se ha podido comprobar. «Compatible» sin referencia ni prueba deja abierta la discusión para después."
+      ],
+      [
+        "No dejéis fuera al vecino que no cambia nada",
+        "En la entrega elegid una vivienda con solo audio y otra con vídeo. Las dos deben poder recibir llamada y abrir la entrada que les corresponde."
+      ]
+    ],
+    "ask": "Modelos a conservar, número de viviendas por tipo y acceso que se va a probar.",
+    "communityGuide": [
+      "entrega-videoportero",
+      "Comprobaciones al entregar el portero modernizado"
+    ]
+  },
+  {
+    "p": "madrid",
+    "slug": "torrejon-de-velasco",
+    "name": "Torrejón de Velasco",
+    "topic": "pixelación y dudas sobre filtros 5G",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "h": "Antenista en Torrejón de Velasco: ¿hace falta un filtro 5G?",
+    "desc": "Antes de instalar un filtro 4G/5G en Torrejón de Velasco, comprueba el alcance del fallo de TDT y qué debe medirse para identificar interferencias.",
+    "lead": "Tener una antena de telefonía cerca no identifica la causa de la pixelación. Un filtro solo merece la pena si la medida permite descartar averías más simples y confirma qué señal hay que rechazar.",
+    "local": "Si la consulta es en Torrejón de Velasco, usa ese municipio y el domicilio exacto al consultar el mapa de Llega700; no des por válido un aviso de otro Torrejón ni uno de un pueblo cercano.",
+    "tips": [
+      [
+        "Primero, identifica el alcance",
+        "Apunta si falla un único televisor, dos tomas de la misma casa o varios vecinos. La cercanía a una antena móvil no sustituye esta comprobación."
+      ],
+      [
+        "Comprueba si hay una vía oficial",
+        "Consulta Llega700 si sospechas que coincide con el despliegue móvil. Un comunicado de otro municipio o sin fecha vigente no acredita que el domicilio entre en una actuación."
+      ],
+      [
+        "Pide explicación antes de añadir piezas",
+        "Si se propone un filtro, pregunta qué se midió y dónde se pondría respecto del amplificador. Si el fallo está en una toma o falta alimentación, el filtro no lo resolverá."
+      ]
+    ],
+    "ask": "Domicilio para comprobar cobertura oficial, síntomas y qué tomas se han comparado.",
+    "source": [
+      "Llega700 · consulta por domicilio",
+      "https://www.llega700.es/sel_contacto.php"
+    ],
+    "tdtGuide": [
+      "Cuándo ayuda un filtro 4G/5G",
+      "filtro-5g-diagnostico"
+    ]
+  },
+  {
+    "p": "madrid",
+    "slug": "casarrubuelos",
+    "name": "Casarrubuelos",
+    "topic": "canales duplicados en el televisor",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "h": "Antenista en Casarrubuelos: canales duplicados en la TDT",
+    "desc": "Si la tele guarda dos versiones del mismo canal en Casarrubuelos, compara las dos entradas antes de borrar toda la lista o resintonizar.",
+    "lead": "La lista del televisor puede conservar dos entradas con el mismo nombre. Que una se corte no significa que la otra esté recibiendo la señal desde la misma vía.",
+    "local": "Para el aviso en Casarrubuelos, separa lo que aparece en tu televisor de lo que sucede en la toma. Si otro aparato de la casa muestra un solo canal, anota si usa antena directa o un descodificador distinto.",
+    "tips": [
+      [
+        "Guarda la posición de las dos entradas",
+        "Anota el número en la lista, si hay imagen y si una de las copias falla siempre. La posición que asigna el televisor no es el canal UHF de emisión."
+      ],
+      [
+        "Identifica de dónde viene cada versión",
+        "Comprueba que las dos entradas sean de TV por antena. Si una es un acceso mediante aplicación o TV por internet, no permite sacar conclusiones sobre la señal terrestre."
+      ],
+      [
+        "Conserva la que funciona hasta diagnosticar",
+        "Si todavía se ve una copia, evita un borrado general. En visita podemos revisar qué señal llega y si interesa ordenar la lista o hay un problema de recepción."
+      ]
+    ],
+    "ask": "Nombre de las entradas duplicadas, posiciones y si alguna conserva imagen de forma estable.",
+    "tdtGuide": [
+      "Cuándo conviene volver a sintonizar",
+      "sintonizar-tdt"
+    ]
+  },
+  {
+    "p": "madrid",
+    "slug": "serranillos-del-valle",
+    "name": "Serranillos del Valle",
+    "topic": "videoportero fácil de usar sin móvil",
+    "services": [
+      "videoportero",
+      "antenas",
+      "porteros"
+    ],
+    "h": "Antenista y videoportero sin móvil en Serranillos del Valle",
+    "desc": "Cómo elegir un videoportero en Serranillos del Valle que permita atender y abrir desde dentro sin depender de un móvil.",
+    "lead": "El mejor monitor para una vivienda no siempre es el que tiene más funciones. Si nadie quiere usar una aplicación para abrir, la llamada interior debe funcionar bien por sí sola.",
+    "local": "Para una visita en Serranillos del Valle, deja indicado quién usa el monitor y desde qué estancia se debe poder oír. No hace falta enviar información personal: cuenta qué operación debe ser sencilla.",
+    "tips": [
+      [
+        "Prueba la secuencia completa",
+        "Antes de elegir, pide que la persona usuaria sepa reconocer la llamada, contestar y localizar el botón de apertura. Si una pantalla táctil le cuesta, compara una opción con pulsadores."
+      ],
+      [
+        "Aclara qué hace el equipo sin internet",
+        "Pide que el presupuesto distinga el funcionamiento interior de las notificaciones remotas. Un accesorio opcional no debe ser necesario para la maniobra básica si no se contrató así."
+      ],
+      [
+        "Haz una prueba en el lugar previsto",
+        "Antes de fijar el monitor, confirma que es alcanzable y que la llamada se distingue desde la estancia habitual. La comodidad se verifica en la vivienda, no en la ficha comercial."
+      ]
+    ],
+    "ask": "Si se quiere monitor sin aplicación, ubicación prevista y cómo prefieren contestar los usuarios.",
+    "communityGuide": [
+      "entrega-videoportero",
+      "Cómo comprobar el equipo en la entrega"
+    ]
+  },
+  {
+    "p": "madrid",
+    "slug": "moraleja-de-enmedio",
+    "name": "Moraleja de Enmedio",
+    "topic": "cambiar lector sin perder acceso autorizado",
+    "services": [
+      "porteros",
+      "antenas",
+      "videoportero"
+    ],
+    "h": "Antenista y revisión de lectores de portal en Moraleja de Enmedio",
+    "desc": "Si hay que cambiar un lector en Moraleja de Enmedio, comprueba qué accesos y llaveros autorizados deben seguir funcionando antes de aprobar el cambio.",
+    "lead": "Si el portero llama bien pero una puerta no reconoce ningún llavero, no des por hecho que hay que sustituir toda la placa. El control de accesos puede ser una parte independiente.",
+    "local": "Para estudiar un cambio en Moraleja de Enmedio, separa el lector del portal y, si existe, el del garaje. Una misma llave puede estar autorizada para una entrada y no para otra.",
+    "tips": [
+      [
+        "Describe lo que falla sin enviar credenciales",
+        "Indica si fallan todos los llaveros válidos o solo uno y si el lector da luz o sonido al presentarlo. No publiques números de credenciales, códigos ni copias."
+      ],
+      [
+        "Quién autoriza y quién custodia",
+        "Con el administrador o responsable del sistema, fija quién conserva el inventario de permisos. Si se propone un lector nuevo, debe constar qué llaveros se podrán usar tras verificarlos."
+      ],
+      [
+        "Entrega con un conjunto de pruebas",
+        "Prueba una credencial autorizada de cada acceso y, con el responsable, confirma que una que no debe abrir sigue sin abrir. Registra el resultado sin adjuntar los identificadores."
+      ]
+    ],
+    "ask": "Puerta afectada, si fallan todos o algunos llaveros y quién administra sus permisos.",
+    "portalGuide": [
+      "Qué anotar si el lector de llaveros falla",
+      "lector-rfid"
+    ]
+  },
+  {
+    "p": "madrid",
+    "slug": "batres",
+    "name": "Batres",
+    "topic": "llevar la TDT a una segunda construcción",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "h": "Antenista en Batres: llevar la TDT a un anexo",
+    "desc": "Cómo preparar una ampliación de antena en Batres cuando el televisor nuevo queda en una construcción separada y no hay una toma útil.",
+    "lead": "Para llevar televisión a otra construcción, importa tanto el recorrido entre edificios como la señal que sale de la instalación principal. Comprar un amplificador sin mirar el recorrido puede no resolverlo.",
+    "local": "Si la vivienda está en Cotorredondo o Montebatres, indica cuál es el acceso y qué dos construcciones se quieren comunicar. Así se puede valorar un paso existente antes de proponer cable visible o una obra nueva.",
+    "tips": [
+      [
+        "Marca el recorrido disponible",
+        "Dibuja de dónde saldría la señal, por dónde hay paso autorizado y dónde quedaría el televisor. No hace falta calcular los metros con exactitud ni abrir canalizaciones para preparar el aviso."
+      ],
+      [
+        "No partas de una toma débil",
+        "Si en el edificio principal ya falta algún canal, anota dónde ocurre. Una ampliación no debe copiar un problema de origen en el nuevo tramo."
+      ],
+      [
+        "Pide que el alcance se vea en el presupuesto",
+        "Separa la instalación interior, el tramo exterior y las comprobaciones en destino. Si hay una canalización que solo se podrá verificar en visita, mejor que conste como pendiente."
+      ]
+    ],
+    "ask": "Construcciones, paso de cable conocido y si la toma del edificio principal ya falla.",
+    "source": [
+      "Ayuntamiento de Batres · urbanizaciones de Cotorredondo y Montebatres",
+      "https://www.batres.es/tu-ciudad/noticias/859-informacion-de-servicios-sociales"
+    ],
+    "tdtGuide": [
+      "Cómo distinguir señal débil y mala distribución",
+      "pixel"
+    ]
+  },
+  {
+    "p": "madrid",
+    "slug": "navalcarnero",
+    "name": "Navalcarnero",
+    "topic": "videoportero en fachada del casco histórico",
+    "services": [
+      "videoportero",
+      "antenas",
+      "porteros"
+    ],
+    "h": "Antenista e instalación de videoportero en Navalcarnero",
+    "desc": "Antes de cambiar la placa de un portal del casco de Navalcarnero, revisa qué hueco y canalización se pueden conservar y qué actuación afectaría a la fachada.",
+    "lead": "Una placa más grande no es una mejora si obliga a picar fachada sin haber previsto la restitución. En un cambio de portero conviene estudiar primero el hueco, el paso del cable y el acabado que va a quedar.",
+    "local": "El Ayuntamiento identifica el entorno de la plaza de Segovia y la iglesia como parte del conjunto histórico. Si el inmueble está en ese ámbito o tiene protección, consulta con el Ayuntamiento antes de dar por permitido modificar la fachada.",
+    "tips": [
+      [
+        "Pide una opción que aproveche el emplazamiento",
+        "Enseña una foto frontal y, si puedes, las medidas exteriores de la placa, sin mostrar nombres ni códigos. La fijación y el hueco útil se confirmarán en visita."
+      ],
+      [
+        "Separa telecomunicaciones de obra",
+        "Si hay que abrir un paso nuevo, pide que el presupuesto especifique dónde, quién repone el acabado y qué autorización queda pendiente, en vez de aceptar un «todo incluido» poco claro."
+      ],
+      [
+        "Prueba imagen, audio y apertura antes de cerrar",
+        "Si el acceso queda en sombra o bajo un soportal, pide comprobar la imagen con la luz habitual del portal. Comprueba también que el cierre funciona sin tener que modificar remates recién terminados."
+      ]
+    ],
+    "ask": "Situación del portal, dimensiones visibles y si se pretende conservar el hueco.",
+    "source": [
+      "Ayuntamiento de Navalcarnero · plaza de Segovia y conjunto histórico",
+      "https://navalcarnero.es/navalcarnero/turismo/que-ver/navalcarnero-de-plaza-en-plaza/plaza-de-segovia/"
+    ],
+    "communityGuide": [
+      "entrega-videoportero",
+      "Pruebas que conviene hacer al entregar el videoportero"
+    ]
   }
 ]
