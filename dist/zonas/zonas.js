@@ -23,7 +23,7 @@ function item([,name,province,level,parent,page]){
  hint.textContent=level==='barrio'?parent+' · barrio de Madrid':level==='distrito'?'Madrid capital · distrito':provinces[province]+' · municipio';
  const place=level==='municipio'?label:level==='distrito'?'Madrid · '+label:'Madrid · '+label+' ('+parent+')';
  a.href=page&&page.url.startsWith('/zonas/')?page.url:'/#consulta?'+new URLSearchParams({zona:province,lugar:place});
- hint.textContent+=page?' · ver ficha':' · preparar consulta';
+ hint.textContent+=page?(page.editorial?' · guía local':' · ver ficha'):' · preparar consulta';
  a.append(title,hint);li.append(a);return li;
 }
 function showNext(focus=false){

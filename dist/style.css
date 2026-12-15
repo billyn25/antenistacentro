@@ -79,3 +79,13 @@
 .town-service-lines p{margin:.2rem 0}
 @media(max-width:700px){.home-entry .shell{display:block}.entry-photo{margin-top:.45rem}.entry-photo img{height:clamp(112px,28vw,175px)}.home-entry h1{max-width:25ch}.province-list ul{columns:2}}
 @media(max-width:480px){.near-layout{grid-template-columns:1fr}.near-sketch{max-width:270px}.province-list ul{columns:1}}
+
+.site-footer{border-top:3px solid #8cc4b6;background:#edf5f2;padding-top:clamp(1.35rem,3vw,2.4rem)}
+.footer-centro{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr) minmax(0,.82fr);gap:1.35rem 2rem;align-items:start}
+.footer-contact .brand{width:fit-content}
+.footer-contact p{margin:.65rem 0;color:#41576a;font-size:.95rem}
+.footer-contact .foot-phone{display:inline-flex;align-items:center;min-height:44px;color:#07585a;font-size:1.3rem;text-underline-offset:.18em}
+.footer-centro nav h2{color:#152a3a;font-size:1.05rem;margin:0 0 .25rem}
+.footer-centro nav ul{list-style:none;padding:0;margin:0}
+.footer-centro nav a{display:inline-flex;align-items:center;min-height:33px;color:#07585a;text-underline-offset:.18em}
+@media(max-width:680px){.footer-centro{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.1rem .85rem}.footer-contact{grid-column:1/-1}.footer-centro nav a{min-height:44px}.site-footer{padding-bottom:max(4.7rem,calc(4.1rem + env(safe-area-inset-bottom,0px)))}}
