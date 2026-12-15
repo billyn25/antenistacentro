@@ -1,0 +1,25 @@
+{
+  "plan": "https://avance.digital.gob.es/espectro/servicio-radiodifusion/television-digital/TDLocal/DemarcacionesTDMadrid.pdf",
+  "regional": "https://www.comunidad.madrid/noticias/2026/10/03/comunidad-madrid-completa-despliegue-television-digital-terrestre-95-municipios-rurales",
+  "coverage": "https://television.digital.gob.es/television-digital/tdt/consulta-la-cobertura-tdt-de-tu-localidad",
+  "groups": [
+    ["TL01M","Alcalá de Henares",46,"alcala-de-henares torrejon-de-ardoz coslada san-fernando-de-henares mejorada-del-campo meco velilla-de-san-antonio villalbilla torres-de-la-alameda loeches campo-real"],
+    ["TL02M","Alcobendas",27,"alcobendas san-sebastian-de-los-reyes tres-cantos colmenar-viejo algete san-agustin-del-guadalix paracuellos-de-jarama daganzo-de-arriba fuente-el-saz-de-jarama el-molar cobena ajalvir"],
+    ["TL03M","Aranjuez",21,"aranjuez rivas-vaciamadrid arganda-del-rey colmenar-de-oreja morata-de-tajuna chinchon villaconejos perales-de-tajuna titulcia"],
+    ["TL04M","Collado Villalba",29,"collado-villalba galapagar torrelodones san-lorenzo-de-el-escorial el-escorial guadarrama alpedrete moralzarzal hoyo-de-manzanares cercedilla colmenarejo collado-mediano becerril-de-la-sierra los-molinos navacerrada"],
+    ["TL05M","Fuenlabrada",42,"fuenlabrada getafe parla valdemoro pinto ciempozuelos san-martin-de-la-vega"],
+    ["TL06M","Madrid capital",39,"madrid"],
+    ["TL07M","Madrid capital",48,"madrid"],
+    ["TL08M","Móstoles",30,"mostoles leganes alcorcon navalcarnero humanes-de-madrid arroyomolinos moraleja-de-enmedio"],
+    ["TL09M","Pozuelo de Alarcón",24,"pozuelo-de-alarcon las-rozas-de-madrid majadahonda boadilla-del-monte villaviciosa-de-odon villanueva-de-la-canada villanueva-del-pardillo brunete sevilla-la-nueva"],
+    ["TL10M","San Martín de Valdeiglesias",43,"san-martin-de-valdeiglesias villa-del-prado cadalso-de-los-vidrios navas-del-rey cenicientos pelayos-de-la-presa aldea-del-fresno chapineria rozas-de-puerto-real"],
+    ["TL11M","Soto del Real",35,"soto-del-real manzanares-el-real miraflores-de-la-sierra el-boalo guadalix-de-la-sierra torrelaguna la-cabrera bustarviejo venturada navalafuente valdemanco cabanillas-de-la-sierra"]
+  ],
+  "network": [
+    {"name":"Emisor de Venturada","slugs":"venturada pedrezuela cabanillas-de-la-sierra la-cabrera el-vellon","note":"La Comunidad de Madrid cita este centro para Venturada y zonas de Pedrezuela, Cabanillas de la Sierra, La Cabrera y El Vellón. Es una referencia para comprobar la recepción, no para orientar una antena sin medir."},
+    {"name":"Repetidor de El Río","slugs":"valdemaqueda","note":"La Comunidad de Madrid documenta un repetidor para mejorar la recepción en la zona de El Río, en Valdemaqueda. Si la TDT funciona en otra toma de la misma vivienda, conviene comprobar el cableado de esa toma antes de mover la antena."},
+    {"name":"Refuerzo en Puebla de la Sierra","slugs":"puebla-de-la-sierra","note":"La Comunidad de Madrid documenta una actuación de refuerzo de la recepción en Puebla de la Sierra. Para diagnosticar un corte, apunta si desaparecen todos los canales o solo un grupo y si ocurre también en otra casa con antena independiente."},
+    {"name":"Repetidor del casco de Villar del Olmo","slugs":"villar-del-olmo","note":"La Comunidad de Madrid documenta un repetidor para problemas detectados en el casco histórico. Si allí se pierde señal, indica la calle y si falla una toma o toda la casa: el anuncio no acredita cobertura en una vivienda concreta."},
+    {"name":"Centro emisor en El Bosque","slugs":"villaviciosa-de-odon","note":"La Comunidad de Madrid documenta un emisor en El Bosque, en Villaviciosa de Odón. No presupongas que es el centro que recibe tu edificio: confirma en qué zona está la antena y qué canales fallan."}
+  ]
+}
