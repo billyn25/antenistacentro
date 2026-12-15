@@ -109,3 +109,13 @@ distribution=Counter(assign.values())
 assert len(distribution)==8,distribution
 assert all(assign.get(n)!=assign[route] for route,ns in near.items() for n in ns), 'Repeated guide between nearby base pages'
 print(f'{len(assign)} fichas base: ocho recomendaciones de TDT, sin repetir entre sus vecinos de ficha base.')
+
+portal={}
+for route in municipal-pages:
+ page=html.parse(str(root/route.strip('/')/'index.html'))
+ links=page.xpath('//a[@data-guia-portal]/@href')
+ assert len(links)==1,(route,links)
+ portal[route]=links[0]
+assert len(Counter(portal.values()))==7
+assert all(portal.get(n)!=portal[r] for r,ns in near.items() for n in ns)
+print(f'{len(portal)} fichas base: siete guías de averías de portero repartidas.')

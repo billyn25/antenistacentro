@@ -82,19 +82,34 @@ for(const a of baseTowns) for(const {b} of a.near) if(tdtNeighbors.has(b.id)){
  tdtNeighbors.get(a.id).add(b.id);
  tdtNeighbors.get(b.id).add(a.id);
 }
-const chosenTdt=new Map(), tdtUse=tdtLinks.map(()=>0);
+function distributeGuides(list){
+const chosen=new Map(), usage=list.map(()=>0);
 for(const a of [...baseTowns].sort((a,b)=>tdtNeighbors.get(b.id).size-tdtNeighbors.get(a.id).size||guideSeed(a.id)-guideSeed(b.id)||a.id.localeCompare(b.id))){
- const used=[...tdtNeighbors.get(a.id)].map(k=>chosenTdt.get(k));
- const options=tdtLinks.map((_,i)=>({i,duplicate:used.filter(x=>x===i).length,seed:guideSeed(a.id+':'+tdtLinks[i][0])}));
- options.sort((a,b)=>a.duplicate-b.duplicate||tdtUse[a.i]-tdtUse[b.i]||a.seed-b.seed);
+ const used=[...tdtNeighbors.get(a.id)].map(k=>chosen.get(k));
+ const options=list.map((_,i)=>({i,duplicate:used.filter(x=>x===i).length,seed:guideSeed(a.id+':'+list[i][0])}));
+ options.sort((a,b)=>a.duplicate-b.duplicate||usage[a.i]-usage[b.i]||a.seed-b.seed);
  const i=options[0].i;
- chosenTdt.set(a.id,i);
- tdtUse[i]++;
+ chosen.set(a.id,i);
+ usage[i]++;
 }
-const tdtLink=a=>{
- const [target,label]=tdtLinks[chosenTdt.get(a.id)];
- return link(target.startsWith('/')?target:S('antenas')+'#'+target,typeof label==='function'?label(a):label,'data-guia-tdt');
+return chosen;
+}
+const portalLinks=[
+ ['pantalla-sin-imagen','Pantalla azul o negra con llamada'],
+ ['monitor-no-enciende','Qué comprobar si el monitor no enciende'],
+ ['monitor-wifi','El monitor funciona, pero el móvil no avisa'],
+ ['lector-rfid','El lector de llaveros no abre la puerta'],
+ ['grupo-fonico','Cuándo revisar el grupo fónico de la placa'],
+ ['llamada-y-apertura','Suena y se oye, pero la puerta no abre'],
+ ['una-vivienda-o-portal','Qué mirar si solo un piso no recibe llamadas'],
+];
+const chosenTdt=distributeGuides(tdtLinks), chosenPortal=distributeGuides(portalLinks);
+const guideFor=(a,id,list,chosen,attr)=>{
+ const [target,label]=list[chosen.get(a.id)];
+ return link(target.startsWith('/')?target:S(id)+'#'+target,typeof label==='function'?label(a):label,attr);
 };
+const tdtLink=a=>guideFor(a,'antenas',tdtLinks,chosenTdt,'data-guia-tdt');
+const portalLink=a=>guideFor(a,'porteros',portalLinks,chosenPortal,'data-guia-portal');
 const context=a=>municipalContext(a,{E,P,link,zones,source:ign.fuente});
 const provinceList=id=>`<details class="refs province-list"><summary>Ver los ${zones[id].municipios} municipios con ficha</summary><ul>${town.rows.filter(a=>a.p===id).sort((a,b)=>a.name.localeCompare(b.name,'es')).map(a=>`<li>${link(P(id,a.slug),a.name)}</li>`).join('')}</ul></details>`;
 const placesBy={};
@@ -114,18 +129,18 @@ for(const [id,z] of Object.entries(zones)){
 }
 for(const [id,s] of Object.entries(services)){
  const related=local.filter(x=>x.services.includes(id));
- put(S(id),page({title:s.h,desc:s.desc,tab:'servicios',body:`<div class="shell">${crumbs([['/#servicios','Servicios'],['',s.name]])}${title('Servicio',s.h,s.lead)}<div class="article-grid"><article><h2>Qué revisar primero</h2>${block(s.blocks)}${id==='antenas'?fs.readFileSync('content/tdt-sintomas.html','utf8'):''}${id==='videoportero'?'<section class="text-step" id="control-accesos"><h3>Control de accesos: llaveros y lectores</h3><p>Si la comunidad quiere conservar sus llaveros al cambiar el videoportero, primero hay que identificar si el lector pertenece a la placa o a una central independiente. Pide confirmar compatibilidad y cómo se gestionan las altas y bajas antes de sustituirlo.</p></section>':''}${s.links.length?`<details class="refs"><summary>Más información</summary><ul>${s.links.map(([l,u])=>`<li>${link(u,l)}</li>`).join('')}</ul></details>`:''}</article><aside class="brief side"><h2>Prepara el aviso</h2><p>${E(s.tip)}</p><p class="fine">La consulta no se envía ni confirma una cita.</p>${link(query(null,id),'Preparar consulta','class="button"')}</aside></div><section class="block compact"><h2>Fichas locales relacionadas</h2>${topics(related)}<p>${link('/zonas/','Buscar otra localidad →')}</p></section></div>`}));
+ put(S(id),page({title:s.h,desc:s.desc,tab:'servicios',body:`<div class="shell">${crumbs([['/#servicios','Servicios'],['',s.name]])}${title('Servicio',s.h,s.lead)}<div class="article-grid"><article><h2>Qué revisar primero</h2>${id==='porteros'?fs.readFileSync('content/porteros-sintomas.html','utf8'):block(s.blocks)}${id==='antenas'?fs.readFileSync('content/tdt-sintomas.html','utf8'):''}${id==='videoportero'?'<section class="text-step" id="control-accesos"><h3>Placas con lector RFID: conservar los llaveros</h3><p>Identifica si el lector está integrado en la placa o conectado a una central independiente. Pide probar una muestra de los llaveros antes de aceptar el presupuesto y acordad quién se encargará de altas y bajas. Dos llaveros de la misma forma pueden usar tecnologías distintas.</p></section><section class="text-step" id="elegir-monitor-wifi"><h3>Antes de instalar un monitor Wi‑Fi</h3><p>Comprueba si el modelo es compatible con la placa y el cableado, si hay cobertura donde irá el monitor y si la conexión depende del Wi‑Fi de la vivienda o del sistema del edificio. En la entrega, probad una llamada en el monitor y otra al móvil con la pantalla bloqueada.</p></section>':''}${s.links.length?`<details class="refs"><summary>Más información</summary><ul>${s.links.map(([l,u])=>`<li>${link(u,l)}</li>`).join('')}</ul></details>`:''}</article><aside class="brief side"><h2>Prepara el aviso</h2><p>${E(s.tip)}</p><p class="fine">La consulta no se envía ni confirma una cita.</p>${link(query(null,id),'Preparar consulta','class="button"')}</aside></div><section class="block compact"><h2>Fichas locales relacionadas</h2>${topics(related)}<p>${link('/zonas/','Buscar otra localidad →')}</p></section></div>`}));
 }
 for(const x of local){
  const related=placesBy[x.p].filter(y=>x!==y&&y.services.some(s=>x.services.includes(s))).slice(0,3);
- put(P(x.p,x.slug),page({title:x.h,desc:x.desc,tab:'zonas',body:`<div class="shell">${crumbs([['/zonas/','Pueblos y barrios'],[P(x.p),zones[x.p].name],['',x.name]])}${title(x.kind==='distrito'?'Distrito de Madrid':'Municipio de '+zones[x.p].name,x.h,x.lead)}<div class="article-grid"><article><section class="local-context"><h2>Qué cambia en esta zona</h2><p>${E(x.local)}</p></section><h2>Qué revisar según tu caso</h2>${block(x.tips)}${x.decision?`<section class="coverage"><h2>${E(x.decision[0])}</h2><p>${E(x.decision[1])}</p></section>`:''}${x.tdtGuide?`<p>${link(S('antenas')+'#'+x.tdtGuide[1],x.tdtGuide[0])}</p>`:''}${refs(x.source,x.extra)}</article><aside class="brief side"><p class="eyebrow">Disponibilidad por confirmar</p><h2>Prepara la consulta</h2><p>${E(x.ask)}</p><ul class="simple-list">${x.services.map(id=>`<li>${link(query(x,id),services[id].name)}</li>`).join('')}</ul><p class="fine">El formulario solo prepara un resumen. No envía datos ni reserva una cita.</p></aside></div><section class="block compact"><h2>Guías sobre el servicio</h2><ul class="simple-list">${x.services.map(id=>`<li>${link(S(id),services[id].name)}</li>`).join('')}</ul>${x.kind==='distrito'&&related.length?`<h2>También en ${zones[x.p].name}</h2>${topics(related)}`:''}</section>${context(x.kind!=='distrito'?town.byKey.get(x.p+':'+canonicalName(x.name)):null)}${tipBox(x.slug,[...x.services,'comunidades'])}</div>`}));
+ put(P(x.p,x.slug),page({title:x.h,desc:x.desc,tab:'zonas',body:`<div class="shell">${crumbs([['/zonas/','Pueblos y barrios'],[P(x.p),zones[x.p].name],['',x.name]])}${title(x.kind==='distrito'?'Distrito de Madrid':'Municipio de '+zones[x.p].name,x.h,x.lead)}<div class="article-grid"><article><section class="local-context"><h2>Qué cambia en esta zona</h2><p>${E(x.local)}</p></section><h2>Qué revisar según tu caso</h2>${block(x.tips)}${x.decision?`<section class="coverage"><h2>${E(x.decision[0])}</h2><p>${E(x.decision[1])}</p></section>`:''}${x.tdtGuide?`<p>${link(S('antenas')+'#'+x.tdtGuide[1],x.tdtGuide[0])}</p>`:''}${x.portalGuide?`<p>${link(S('porteros')+'#'+x.portalGuide[1],x.portalGuide[0])}</p>`:''}${refs(x.source,x.extra)}</article><aside class="brief side"><p class="eyebrow">Disponibilidad por confirmar</p><h2>Prepara la consulta</h2><p>${E(x.ask)}</p><ul class="simple-list">${x.services.map(id=>`<li>${link(query(x,id),services[id].name)}</li>`).join('')}</ul><p class="fine">El formulario solo prepara un resumen. No envía datos ni reserva una cita.</p></aside></div><section class="block compact"><h2>Guías sobre el servicio</h2><ul class="simple-list">${x.services.map(id=>`<li>${link(S(id),services[id].name)}</li>`).join('')}</ul>${x.kind==='distrito'&&related.length?`<h2>También en ${zones[x.p].name}</h2>${topics(related)}`:''}</section>${context(x.kind!=='distrito'?town.byKey.get(x.p+':'+canonicalName(x.name)):null)}${tipBox(x.slug,[...x.services,'comunidades'])}</div>`}));
 }
 for(const a of town.rows.filter(a=>!a.editorial)){
  const z=zones[a.p].name, route=P(a.p,a.slug);
  const h='Antenas y videoporteros en '+a.name;
  const group=[['antenas','TDT y antenas'],['porteros','Reparar el portero'],['videoportero','Instalar un videoportero']];
  const localTitle=`<div class="intro"><p class="eyebrow">${E(z)} · ficha municipal</p><h1>${E(h)}</h1><p class="lead">Localiza ${E(a.name)}, consulta sus pueblos cercanos y prepara un resumen de lo que falla en tu antena, portero automático o videoportero. La disponibilidad se confirma según la zona y el trabajo.</p></div>`;
- put(route,page({title:h,desc:'Ficha de '+a.name+' ('+z+'): pueblos cercanos y cómo preparar una consulta de TDT, portero automático o videoportero.',tab:'zonas',body:`<div class="shell">${crumbs([['/zonas/','Pueblos y barrios'],[P(a.p),z],['',a.name]])}${localTitle}${context(a)}<section class="block compact"><h2>Prepara el aviso según lo que necesitas</h2><div class="town-service-lines">${group.map(([id,label])=>`<section><h3>${E(label)}</h3><p>${id==='antenas'?tdtLink(a):link(S(id),'Abrir guía')} · ${link(query(a,id),'Preparar resumen en '+a.name)}</p></section>`).join('')}</div><p>${link('/comunidades/','Guía para comunidades de vecinos')}</p></section>${tipBox(a.id,['antenas','porteros','videoportero','comunidades'])}</div>`}));
+ put(route,page({title:h,desc:'Ficha de '+a.name+' ('+z+'): pueblos cercanos y cómo preparar una consulta de TDT, portero automático o videoportero.',tab:'zonas',body:`<div class="shell">${crumbs([['/zonas/','Pueblos y barrios'],[P(a.p),z],['',a.name]])}${localTitle}${context(a)}<section class="block compact"><h2>Prepara el aviso según lo que necesitas</h2><div class="town-service-lines">${group.map(([id,label])=>`<section><h3>${E(label)}</h3><p>${id==='antenas'?tdtLink(a):id==='porteros'?portalLink(a):link(S(id),'Abrir guía')} · ${link(query(a,id),'Preparar resumen en '+a.name)}</p></section>`).join('')}</div><p>${link('/comunidades/','Guía para comunidades de vecinos')}</p></section>${tipBox(a.id,['antenas','porteros','videoportero','comunidades'])}</div>`}));
 }
 put('/aprovechar-instalacion/',page({title:'Cómo saber si puedes aprovechar tu instalación de TV',desc:'Qué comprobar al recuperar TDT, añadir una toma o reformar la instalación antes de empezar de cero.',tab:'servicios',body:`<div class="shell">${crumbs([[S('antenas'),'Antenas y TDT'],['','Aprovechar la instalación']])}${title('Guía de antenas','¿Se puede aprovechar mi instalación de TV?','Antes de desmontar cable o comprar amplificación, deja claro qué tiene que conseguir la instalación nueva y en qué puntos falla la actual.')}<div class="article-grid"><article><h2>Tres casos distintos</h2>${block([['Añadir una toma','Anota el lugar de la nueva toma y qué registro se puede abrir. Mide o pide medir en una toma existente antes de añadir una derivación; así tendrás una referencia para la entrega.'],['Recuperar canales','Apunta cuáles conservas y cuáles faltan. Si una vivienda falla y otra no, conviene comprobar los ramales antes de decidir que la antena de cubierta es la causa.'],['Reformar toda la vivienda','Pide un croquis de las canalizaciones que se conservan y qué tomas se van a comprobar al final. Que un tubo exista no significa que esté libre ni que sirva para cualquier recorrido.']])}</article><aside class="brief side"><h2>Resume tu caso</h2><p>Indica el tipo de actuación y cuántos puntos de TV necesitas.</p>${link(query(null,'antenas'),'Preparar consulta','class="button"')}</aside></div></div>`}));
 put('/comunidades/',page({title:'Antenas colectivas y porteros para comunidades de vecinos',desc:'Guía para comunidades y administradores: cómo preparar avisos de antena colectiva, reparar o renovar el videoportero y comparar presupuestos.',tab:'comunidades',body:fs.readFileSync('content/comunidades.html','utf8')}));

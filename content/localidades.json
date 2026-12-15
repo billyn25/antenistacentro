@@ -133,8 +133,8 @@
     ],
     "tips": [
       [
-        "Suena el timbre pero la pantalla queda negra",
-        "Indica si la pantalla se ilumina y si sigue habiendo conversación. Si varios vecinos sin imagen pueden hablar, el fallo no se describe como un corte total del portero."
+        "El vídeo se pierde solo durante la llamada",
+        "Abre el menú del monitor antes de que llamen. Si lo ves bien pero el visitante no aparece cuando pulsa, apunta si es el portal principal o el acceso secundario y si hay audio. Ese contraste vale más que pedir un monitor nuevo."
       ],
       [
         "Una vivienda no recibe llamada",
@@ -145,7 +145,11 @@
         "Prueba, con permiso, una llamada desde la segunda entrada. Explica si también deja de abrir la misma puerta. Es un aviso distinto de «no funciona el monitor»."
       ]
     ],
-    "ask": "Entrada, viviendas afectadas, si se oye y si se abre."
+    "ask": "Entrada, viviendas afectadas, si se oye y si se abre.",
+    "portalGuide": [
+      "Pantalla azul o negra durante la llamada",
+      "pantalla-sin-imagen"
+    ]
   },
   {
     "p": "toledo",
@@ -520,11 +524,15 @@
         "Pregunta si oye el aviso desde más de un pulsador, cuando exista más de un acceso. La confirmación en la calle y el timbre dentro son señales distintas."
       ],
       [
-        "Antes de reemplazar el telefonillo",
-        "Mantén la referencia del equipo existente. Un terminal que se anuncia como compatible no sirve necesariamente en una instalación digital o de otra familia."
+        "¿Módulo de calle o telefonillo?",
+        "Si el visitante no oye a nadie desde una entrada, documenta dos llamadas a viviendas distintas y qué sentido falla. Si el otro acceso sí funciona, la revisión puede empezar por la placa afectada sin pedir el cambio de todos los terminales."
       ]
     ],
-    "ask": "Barrio, entrada desde la que llamas, quién oye a quién y cuántas viviendas fallan."
+    "ask": "Barrio, entrada desde la que llamas, quién oye a quién y cuántas viviendas fallan.",
+    "portalGuide": [
+      "Cuándo revisar el grupo fónico",
+      "grupo-fonico"
+    ]
   },
   {
     "p": "madrid",
@@ -616,15 +624,19 @@
         "Si la instalación tiene varios bloques, acuerda una vivienda de prueba junto a la entrada y otra alejada. Pide verificar comunicación y apertura durante la fase en la que conviven terminales distintos."
       ],
       [
-        "Acceso mediante llave o lector",
-        "Si se mantiene un lector de acceso, distingue qué abre por credencial y qué abre por llamada de videoportero. Una placa nueva no debería dar por hecho que las credenciales existentes son compatibles."
+        "Que funcionen los llaveros al terminar cada fase",
+        "Antes de sustituir la primera placa, pide al administrador una muestra autorizada de los llaveros en uso. Probadla en la entrada renovada y en la que conserva el lector antiguo; anotad qué se mantiene antes de pasar al siguiente portal."
       ],
       [
         "Dejar un aviso claro al vecindario",
         "Separa qué se hace en zona común, qué necesita acceso a viviendas y en qué momento se comprueba la recepción de llamadas. El parte puede montarse sin publicar teléfonos personales."
       ]
     ],
-    "ask": "Número de viviendas, entradas y qué sistema de apertura debe seguir funcionando."
+    "ask": "Número de viviendas, entradas y qué sistema de apertura debe seguir funcionando.",
+    "portalGuide": [
+      "Cómo distinguir un fallo de lector y de apertura",
+      "lector-rfid"
+    ]
   },
   {
     "p": "madrid",
@@ -647,8 +659,8 @@
     "ask": "Fecha de la obra, tomas afectadas y si se movió la antena, anotado desde una zona segura.",
     "tips": [
       [
-        "Si funcionaba antes de cerrar la cubierta",
-        "Pide a quien hizo la obra que indique por dónde pasaba el coaxial y si retiró una fuente o cambió el mástil. Una foto antigua de la instalación, si la tienes, ayuda a reconocer qué cambió."
+        "La antena se mueve después de tocar la cubierta",
+        "Si el mástil ha quedado torcido o se ve una pieza suelta desde el suelo, prioriza el soporte antes de valorar la recepción. Si no hay daño visible, apunta si el fallo empezó justo después de la obra o durante la primera racha posterior."
       ],
       [
         "Si falla una toma nueva",
@@ -658,6 +670,10 @@
         "Si falla toda la casa",
         "No toques la antena en el tejado. Pide que midan en la entrada de la instalación y en la toma más alejada antes de proponerte otro amplificador."
       ]
+    ],
+    "tdtGuide": [
+      "Qué hacer si la antena queda suelta o cae",
+      "antena-caida-viento"
     ]
   },
   {
@@ -758,9 +774,13 @@
         "Prueba el mismo canal a la misma hora con un cable corto que sepas que funciona. Si el fallo se queda en el recorrido largo, hay que comprobar conectores, derivaciones y toma."
       ],
       [
-        "Hay bajadas o subidas a ciertas horas",
-        "Anota dos momentos en que el canal falla y uno en que funciona. Una lectura puntual puede no reproducir un corte intermitente."
+        "Antena 3 falla tras aumentar la ganancia",
+        "Anota si se pixelaba ya antes del ajuste y si ahora ocurre también en la toma más cercana. El técnico puede comparar la calidad de ese grupo en ambos puntos para decidir si el amplificador ayuda o está empeorando la señal."
       ]
+    ],
+    "tdtGuide": [
+      "Si solo se pixela Antena 3",
+      "antena-3-pixela"
     ]
   },
   {
@@ -926,8 +946,8 @@
     "ask": "Referencia de la vivienda, canal que se corta y si ocurre en una toma o en todas.",
     "tips": [
       [
-        "Corte desde una tormenta",
-        "Desde dentro, prueba una segunda toma. Si fallan las dos, avisa de cuándo empezó y si parpadea o desaparece la señal. No subas a comprobar el mástil."
+        "Corta con la lluvia y vuelve al secar",
+        "Si puedes, anota la primera hora del corte y si sigue sin verse después de escampar. Comparar dos episodios ayuda a distinguir una avería permanente de una intermitente. No subas a revisar la caja del previo."
       ],
       [
         "Falla al mismo tiempo en otra casa",
@@ -937,6 +957,10 @@
         "Después de medir",
         "Pide que te enseñen el canal que provocó el aviso en una toma donde lo veías mal. Si el corte es intermitente, conserva los horarios para comparar."
       ]
+    ],
+    "tdtGuide": [
+      "Cómo orientar un aviso de humedad en el previo",
+      "previo-mojado"
     ]
   },
   {
