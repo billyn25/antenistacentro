@@ -1608,7 +1608,10 @@
         "Lo que debe quedar fuera de la aprobación",
         "No autoricéis como imprescindible un cambio de monitor, placa o cerradura si el presupuesto no explica por qué. Si la puerta no se ha podido probar, anotad quién puede abrir el acceso para completar la visita."
       ],
-      ["Separad reparación y puesta al día", "Si el equipo ya funciona excepto en la apertura, una reparación puede resolver el problema actual. Si la junta quiere añadir vídeo o accesos, pedid una segunda propuesta que indique qué terminales y puertas se ven afectados."]
+      [
+        "Separad reparación y puesta al día",
+        "Si el equipo ya funciona excepto en la apertura, una reparación puede resolver el problema actual. Si la junta quiere añadir vídeo o accesos, pedid una segunda propuesta que indique qué terminales y puertas se ven afectados."
+      ]
     ],
     "sheet": {
       "title": "Una nota para la junta en cuatro líneas",
@@ -1665,7 +1668,10 @@
         "Comparad en las mismas condiciones",
         "Repetid con el mismo canal, la misma toma y, si podéis, el mismo televisor y cable. Si el fallo se daba por la tarde, anotad la hora de ambas pruebas. Una visita con mediciones puede aclarar un resultado que sigue variando."
       ],
-      ["Si la obra obliga a interrumpir la señal", "Antes de que se desmonte nada, acordad quién avisará de la interrupción, quién podrá entrar al cuarto técnico y a quién se comunicará el resultado al reponer el servicio."]
+      [
+        "Si la obra obliga a interrumpir la señal",
+        "Antes de que se desmonte nada, acordad quién avisará de la interrupción, quién podrá entrar al cuarto técnico y a quién se comunicará el resultado al reponer el servicio."
+      ]
     ],
     "sheet": {
       "title": "Parte de TDT: una fila por toma y canal",
@@ -1722,7 +1728,10 @@
         "Que quede claro qué se repone",
         "En la opción de cable nuevo, pedid que conste si se usa la canalización existente, quién repone acabados y qué pasa si un tubo está obstruido. Así podéis comparar la diferencia real, no solo el precio del equipo."
       ],
-      ["Fijad las mismas prestaciones para las dos ofertas", "Decid antes si todas las viviendas necesitan vídeo, si hay dos entradas y desde dónde debe abrirse cada puerta. Dejad Wi-Fi o llaveros como partidas separadas si no son necesarios para la instalación principal."]
+      [
+        "Fijad las mismas prestaciones para las dos ofertas",
+        "Decid antes si todas las viviendas necesitan vídeo, si hay dos entradas y desde dónde debe abrirse cada puerta. Dejad Wi-Fi o llaveros como partidas separadas si no son necesarios para la instalación principal."
+      ]
     ],
     "sheet": {
       "title": "Cuadro de oferta: conservar o renovar el cable",
@@ -2926,5 +2935,757 @@
       "Diferenciar una vivienda de un fallo del portal",
       "una-vivienda-o-portal"
     ]
+  },
+  {
+    "p": "madrid",
+    "slug": "valdemaqueda",
+    "name": "Valdemaqueda",
+    "kind": "municipio",
+    "topic": "El Río: distinguir un fallo común de uno doméstico",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "h": "Antenista en Valdemaqueda",
+    "desc": "Antenista en Valdemaqueda: el Río: distinguir un fallo común de uno doméstico.",
+    "lead": "Antes de comprar un amplificador, comprueba si el corte afecta a tu instalación o también a viviendas con antenas independientes.",
+    "local": "La Comunidad de Madrid documenta un repetidor para el núcleo de El Río. Eso no confirma la recepción en todas las direcciones de Valdemaqueda ni que exista una avería general. Indica si el aviso es de El Río o de otro punto del municipio.",
+    "tips": [
+      [
+        "Compara instalaciones",
+        "Pregunta si coinciden las cadenas y el momento del corte en dos viviendas que no compartan distribución."
+      ],
+      [
+        "No borres la pista",
+        "Anota los grupos que faltan antes de resintonizar. Si desaparecen a la vez en instalaciones independientes, consulta por una incidencia externa antes de cambiar equipos."
+      ],
+      [
+        "Delimita el fallo",
+        "Si en casa falla una toma y las demás funcionan, empieza por ese ramal. Un repetidor no explica por sí solo esa diferencia."
+      ]
+    ],
+    "ask": "Núcleo, cadenas afectadas y si hay otra antena independiente con el mismo fallo.",
+    "source": [
+      "Comunidad de Madrid · actuación en El Río",
+      "https://www.comunidad.madrid/noticias/2026/10/03/comunidad-madrid-completa-despliegue-television-digital-terrestre-95-municipios-rurales"
+    ],
+    "tdtGuide": [
+      "Qué anotar si faltan unos canales y otros no",
+      "canales"
+    ],
+    "stableGuideRoster": true
+  },
+  {
+    "p": "madrid",
+    "slug": "robledo-de-chavela",
+    "name": "Robledo de Chavela",
+    "kind": "municipio",
+    "topic": "Más nivel, peor calidad de TDT",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "h": "Antenista en Robledo de Chavela",
+    "desc": "Antenista en Robledo de Chavela: más nivel, peor calidad de TDT.",
+    "lead": "Una barra de potencia alta no descarta pixelaciones. Lo importante es si la señal mantiene calidad suficiente para que el receptor la descodifique.",
+    "local": "Para una revisión en Robledo de Chavela es útil saber si hay una antena propia o una red compartida; la lectura de la tele no indica de dónde viene el fallo.",
+    "tips": [
+      [
+        "Mismo grupo, dos mediciones",
+        "Pide comparar nivel y MER del mismo múltiplex antes y después del equipo activo."
+      ],
+      [
+        "Si empeora al amplificar",
+        "Busca saturación o ajuste inadecuado antes de aumentar la ganancia. Una lectura de salida alta no prueba que falte potencia."
+      ],
+      [
+        "Si ya llega mal",
+        "Revisa captación y conectores exteriores. Añadir potencia no reconstruye una señal degradada de entrada."
+      ]
+    ],
+    "ask": "Qué cadenas fallan y si el síntoma empezó después de incorporar algún equipo.",
+    "tdtGuide": [
+      "Ver la guía: Más nivel, peor calidad de TDT",
+      "nivel-calidad-tdt"
+    ],
+    "stableGuideRoster": true
+  },
+  {
+    "p": "madrid",
+    "slug": "santa-maria-de-la-alameda",
+    "name": "Santa María de la Alameda",
+    "kind": "municipio",
+    "topic": "Una fuente de antena no se elige por el conector",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "h": "Antenista en Santa María de la Alameda",
+    "desc": "Antenista en Santa María de la Alameda: una fuente de antena no se elige por el conector.",
+    "lead": "Dos fuentes con el mismo conector pueden entregar tensiones distintas. No sustituyas la caja solo porque encaje en el coaxial.",
+    "local": "Indica si la instalación está en La Estación, Robledondo u otro núcleo de Santa María de la Alameda. La ubicación orienta la visita; la referencia del previo determina qué fuente corresponde.",
+    "tips": [
+      [
+        "Foto de la etiqueta",
+        "Si la fuente está accesible, fotografía su referencia y los valores impresos sin abrirla."
+      ],
+      [
+        "Comprueba compatibilidad",
+        "Hay fuentes comerciales de 12 V y de 24 V. Son ejemplos, no opciones intercambiables: importan tensión y corriente, además del esquema de la instalación."
+      ],
+      [
+        "Revisa todo el recorrido",
+        "El técnico comprobará si la alimentación llega al equipo exterior y si un repartidor o una conexión intermedia la está bloqueando."
+      ]
+    ],
+    "ask": "Núcleo, foto de etiqueta accesible y qué parte de la instalación dejó de funcionar.",
+    "tdtGuide": [
+      "Ver la guía: Una fuente de antena no se elige por el conector",
+      "fuente-antena"
+    ],
+    "stableGuideRoster": true
+  },
+  {
+    "p": "madrid",
+    "slug": "zarzalejo",
+    "name": "Zarzalejo",
+    "kind": "municipio",
+    "topic": "Sin TDT después de sustituir un repartidor",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "h": "Antenista en Zarzalejo",
+    "desc": "Antenista en Zarzalejo: sin TDT después de sustituir un repartidor.",
+    "lead": "Si los canales desaparecen justo después de cambiar un repartidor, el nuevo elemento puede estar bloqueando la alimentación que subía por el coaxial.",
+    "local": "En Zarzalejo, distingue el casco de la zona de la Estación al pedir visita. Para diagnosticar la avería cuenta qué caja se cambió y dónde está la fuente, si la instalación la lleva.",
+    "tips": [
+      [
+        "Guarda la referencia anterior",
+        "Una foto del reparto original ayuda a identificar qué salida llevaba corriente hacia el previo."
+      ],
+      [
+        "TDT en otras salidas",
+        "Si sobrevive una rama, marca qué tomas dependen de ella antes de mover cables."
+      ],
+      [
+        "Comprueba el paso DC",
+        "No todos los repartidores dejan pasar corriente por las mismas salidas. Pide verificar la rama correcta sin improvisar puentes."
+      ]
+    ],
+    "ask": "Referencias de ambos repartidores y lista de tomas que aún funcionan.",
+    "tdtGuide": [
+      "Ver la guía: Sin TDT después de sustituir un repartidor",
+      "fuente-antena"
+    ],
+    "stableGuideRoster": true
+  },
+  {
+    "p": "madrid",
+    "slug": "fresnedillas-de-la-oliva",
+    "name": "Fresnedillas de la Oliva",
+    "kind": "municipio",
+    "topic": "Pixelación de TDT que solo aparece a ciertas horas",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "h": "Antenista en Fresnedillas de la Oliva",
+    "desc": "Antenista en Fresnedillas de la Oliva: pixelación de TDT que solo aparece a ciertas horas.",
+    "lead": "Una inspección en un momento en que la imagen va bien puede pasar por alto un fallo que se repite por franjas.",
+    "local": "En Fresnedillas de la Oliva, anota si el problema se repite con el mismo múltiplex en más de una instalación antes de atribuirlo a un emisor concreto.",
+    "tips": [
+      [
+        "Un registro corto",
+        "Escribe la hora de inicio, cuánto dura y dos cadenas que fallen juntas. Añade una que siga funcionando."
+      ],
+      [
+        "Separa calidad de potencia",
+        "Si el nivel no cae durante los cortes, conviene medir calidad y valorar también ecos o interferencias; no es prueba de una sola causa."
+      ],
+      [
+        "Mide cuando ocurre",
+        "Si hay un patrón claro, organiza la comprobación en esa franja. Un ajuste hecho en otro momento puede ocultar la pista."
+      ]
+    ],
+    "ask": "Franja aproximada, lista de cadenas y si afecta a una o varias tomas.",
+    "tdtGuide": [
+      "Ver la guía: Pixelación de TDT que solo aparece a ciertas horas",
+      "nivel-calidad-tdt"
+    ],
+    "stableGuideRoster": true
+  },
+  {
+    "p": "madrid",
+    "slug": "navalagamella",
+    "name": "Navalagamella",
+    "kind": "municipio",
+    "topic": "Cable largo o señal débil: dónde se pierde",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "h": "Antenista en Navalagamella",
+    "desc": "Antenista en Navalagamella: cable largo o señal débil: dónde se pierde.",
+    "lead": "Un tramo largo introduce pérdidas, pero no es lo mismo perder señal en la bajada que recibirla ya deteriorada en la antena.",
+    "local": "Para una vivienda en Navalagamella, describe si el coaxial va directo o hace una parada en un registro o anexo. Esa diferencia permite elegir los puntos de medida.",
+    "tips": [
+      [
+        "Una frecuencia, ambos extremos",
+        "Compara el mismo grupo de canales a la entrada y a la salida del tramo, sin atribuir al cable pérdidas de un repartidor que quede entre ambos."
+      ],
+      [
+        "Revisa la pérdida esperable",
+        "Mira la referencia y longitud del coaxial. Si pierde mucho más de lo esperable a esa frecuencia, revisa conectores y estado del cable."
+      ],
+      [
+        "Previo solo si ayuda",
+        "Si la señal es limpia al inicio pero hay pérdidas inevitables de bajada, se puede valorar un previo cerca de la antena."
+      ]
+    ],
+    "ask": "Recorrido aproximado, número de registros y tomas con cortes.",
+    "tdtGuide": [
+      "Ver la guía: Cable largo o señal débil: dónde se pierde",
+      "amplificador-mastil"
+    ],
+    "stableGuideRoster": true
+  },
+  {
+    "p": "madrid",
+    "slug": "villamanta",
+    "name": "Villamanta",
+    "kind": "municipio",
+    "topic": "La TDT funciona y la parabólica no",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "h": "Antenista en Villamanta",
+    "desc": "Antenista en Villamanta: la TDT funciona y la parabólica no.",
+    "lead": "Que funcione la televisión por antena no demuestra que la parte de satélite se haya quedado bien tras una modificación de cableado.",
+    "local": "Si en Villamanta ambas señales comparten bajante, explica si el SAT tiene receptor separado o se usa en el mismo televisor. El aviso cambia según dónde aparezca «sin señal».",
+    "tips": [
+      [
+        "Confirma la entrada",
+        "Distingue si falla la entrada SAT o si el televisor está en otra fuente. Conserva la lista del receptor mientras se comprueba la instalación."
+      ],
+      [
+        "Aísla la parte de satélite",
+        "Si la TDT funciona, revisa el itinerario SAT, desde su toma hasta el equipo, sin cambiar ajustes de toda la antena terrestre."
+      ],
+      [
+        "Presupuesto por tramo",
+        "Pide que separen un fallo de receptor o latiguillo de uno en la distribución, la parabólica o su electrónica."
+      ]
+    ],
+    "ask": "Equipo que muestra el error y cambios recientes en toma o reparto.",
+    "tdtGuide": [
+      "Ver la guía: La TDT funciona y la parabólica no",
+      "amplificador-interior"
+    ],
+    "stableGuideRoster": true
+  },
+  {
+    "p": "madrid",
+    "slug": "colmenar-del-arroyo",
+    "name": "Colmenar del Arroyo",
+    "kind": "municipio",
+    "topic": "Falla la televisión en una planta del edificio",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "h": "Antenista en Colmenar del Arroyo",
+    "desc": "Antenista en Colmenar del Arroyo: falla la televisión en una planta del edificio.",
+    "lead": "Si una planta pierde señal y otra se ve bien, no tiene sentido presupuestar una central antes de acotar la distribución.",
+    "local": "Para una antena compartida de Colmenar del Arroyo, indica planta afectada y si las demás viviendas de esa altura comparten el fallo. No hace falta dar nombres de vecinos.",
+    "tips": [
+      [
+        "Una toma sana de referencia",
+        "Compara la más cercana que funcione con una del tramo afectado y anota si les faltan los mismos canales."
+      ],
+      [
+        "Traza derivación y paso",
+        "Un derivador alimenta viviendas y deja continuar la línea. El técnico puede separar una salida local de un fallo que afecte al tramo siguiente."
+      ],
+      [
+        "Decide tras medir",
+        "Si cabecera y ramal sano dan buena señal, concentra la revisión en la derivación y las tomas de ese tramo."
+      ]
+    ],
+    "ask": "Plantas afectadas, cadenas que faltan y una planta de referencia que se vea bien.",
+    "tdtGuide": [
+      "Ver la guía: Falla la televisión en una planta del edificio",
+      "central-multibanda"
+    ],
+    "stableGuideRoster": true
+  },
+  {
+    "p": "madrid",
+    "slug": "chapineria",
+    "name": "Chapinería",
+    "kind": "municipio",
+    "topic": "Al cambiar de salida empeora una toma",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "h": "Antenista en Chapinería",
+    "desc": "Antenista en Chapinería: al cambiar de salida empeora una toma.",
+    "lead": "Las salidas de algunos amplificadores de vivienda no son iguales: puede haber una de menor ganancia pensada para conectar un televisor próximo.",
+    "local": "Para diagnosticar este problema en Chapinería, distingue el aparato que reparte a las habitaciones de una caja que solo esté alimentando un previo exterior.",
+    "tips": [
+      [
+        "Fotografía las siglas",
+        "Apunta qué cable estaba en cada salida. La etiqueta TV puede indicar un uso distinto del de las otras conexiones."
+      ],
+      [
+        "Compara con la configuración anterior",
+        "Si solo empeoró la habitación cuyo cable se movió, revisa esa salida y el latiguillo antes de ajustar todo el equipo."
+      ],
+      [
+        "No iguales por intuición",
+        "La toma cercana y la alejada pueden necesitar un reparto diferente; la medición se hace en las tomas finales."
+      ]
+    ],
+    "ask": "Referencia del equipo y salida usada antes y después del fallo.",
+    "tdtGuide": [
+      "Ver la guía: Al cambiar de salida empeora una toma",
+      "amplificador-interior"
+    ],
+    "stableGuideRoster": true
+  },
+  {
+    "p": "madrid",
+    "slug": "navas-del-rey",
+    "name": "Navas del Rey",
+    "kind": "municipio",
+    "topic": "Añadir una toma de TV sin perder la que ya funciona",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "h": "Antenista en Navas del Rey",
+    "desc": "Antenista en Navas del Rey: añadir una toma de TV sin perder la que ya funciona.",
+    "lead": "Una toma nueva no se valora solo por si da imagen. Hay que comprobar que el reparto no deje sin margen a la toma más delicada.",
+    "local": "En Navas del Rey indica desde qué habitación sale hoy el cable y si la toma nueva queda en otra planta. Eso ayuda a preparar el recorrido y evitar empalmes innecesarios.",
+    "tips": [
+      [
+        "Antes de dividir",
+        "Anota qué cadenas llegan bien a la toma actual. Una medida previa permite comparar el cambio con algo real."
+      ],
+      [
+        "Aprovecha conductos cuando se pueda",
+        "Distingue un conducto libre de uno ocupado; no abras cajas ni pases coaxial junto a un tendido eléctrico por tu cuenta."
+      ],
+      [
+        "Después de montar",
+        "Prueba ambas tomas y, si un grupo pierde calidad, revisa la pérdida de reparto y conexiones antes de pedir más ganancia."
+      ]
+    ],
+    "ask": "Punto de origen, estancia de destino y si el cableado queda oculto.",
+    "tdtGuide": [
+      "Ver la guía: Añadir una toma de TV sin perder la que ya funciona",
+      "amplificador-interior"
+    ],
+    "stableGuideRoster": true
+  },
+  {
+    "p": "madrid",
+    "slug": "pelayos-de-la-presa",
+    "name": "Pelayos de la Presa",
+    "kind": "municipio",
+    "topic": "Qué pedir al entregar una central reprogramada",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "h": "Antenista en Pelayos de la Presa",
+    "desc": "Antenista en Pelayos de la Presa: qué pedir al entregar una central reprogramada.",
+    "lead": "Una cabecera reprogramada no está comprobada solo porque se vea la televisión junto al equipo.",
+    "local": "Al preparar una revisión para una comunidad de Pelayos de la Presa, identifica el portal y qué servicios distribuye hoy: TDT y, si procede, FM o satélite.",
+    "tips": [
+      [
+        "Anota lo que debe mantenerse",
+        "Antes del trabajo, acordad si hay servicios adicionales que deban seguir en las mismas tomas."
+      ],
+      [
+        "Comprueba qué grupos faltaban",
+        "Pide un registro breve de los grupos que entran y salen, no solo el mensaje de configuración completada."
+      ],
+      [
+        "Acepta desde una toma útil",
+        "Comprueba los canales recuperados desde una vivienda al final del recorrido y desde la zona en la que se avisó del problema."
+      ]
+    ],
+    "ask": "Portal, canales recuperados que esperáis validar y servicios adicionales a conservar.",
+    "tdtGuide": [
+      "Ver la guía: Qué pedir al entregar una central reprogramada",
+      "central-programable"
+    ],
+    "stableGuideRoster": true
+  },
+  {
+    "p": "madrid",
+    "slug": "san-martin-de-valdeiglesias",
+    "name": "San Martín de Valdeiglesias",
+    "kind": "municipio",
+    "topic": "¿Reparar un módulo o cambiar la cabecera?",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "h": "Antenista en San Martín de Valdeiglesias",
+    "desc": "Antenista en San Martín de Valdeiglesias: ¿Reparar un módulo o cambiar la cabecera?.",
+    "lead": "Cuando falta un único grupo en todo el edificio, una cabecera modular se puede diagnosticar por partes antes de proponer sustituirla entera.",
+    "local": "Para una instalación colectiva de San Martín de Valdeiglesias, señala qué programas desaparecieron juntos y si pasa también en la toma más cercana a cabecera.",
+    "tips": [
+      [
+        "Comprueba que entra",
+        "Si el grupo ni siquiera llega al módulo, cambiarlo no lo recuperará. Primero localiza si el problema viene de captación o configuración."
+      ],
+      [
+        "Compara con su salida",
+        "Cuando la entrada es correcta y la salida no, verifica el módulo y su compatibilidad antes de elegir recambio."
+      ],
+      [
+        "Pide dos alcances si encajan",
+        "Distingue reparar la avería puntual de renovar una cabecera sin repuestos o con varios fallos. El presupuesto debe explicar la razón."
+      ]
+    ],
+    "ask": "Grupo de canales, foto accesible de referencias y número de viviendas afectadas.",
+    "tdtGuide": [
+      "Ver la guía: ¿Reparar un módulo o cambiar la cabecera?",
+      "amplificador-monocanal"
+    ],
+    "stableGuideRoster": true
+  },
+  {
+    "p": "madrid",
+    "slug": "villa-del-prado",
+    "name": "Villa del Prado",
+    "kind": "municipio",
+    "topic": "La TDT falla después de cerrar una reforma",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "h": "Antenista en Villa del Prado",
+    "desc": "Antenista en Villa del Prado: la TDT falla después de cerrar una reforma.",
+    "lead": "Que un cable esté dentro de un tubo nuevo no significa que también se haya renovado el coaxial. Antes de abrir otra vez, comprueba ambos extremos.",
+    "local": "En una reforma en Villa del Prado, recupera fotos del recorrido anterior si las tienes. Lo importante es localizar registros accesibles sin descubrir paredes a ciegas.",
+    "tips": [
+      [
+        "Define qué se cambió",
+        "Apunta si se sustituyó el cable, solo el tubo o únicamente las tomas. Son tres intervenciones distintas."
+      ],
+      [
+        "Descarta el último metro",
+        "Prueba un latiguillo de tele conocido en la misma toma antes de atribuirlo al tramo que quedó oculto."
+      ],
+      [
+        "Localiza el extremo opuesto",
+        "Pide identificar y medir el tramo desde sus dos extremos antes de decidir si compensa abrir o usar otro conducto."
+      ]
+    ],
+    "ask": "Alcance de la obra, tomas que fallan y registros que siguen visibles.",
+    "tdtGuide": [
+      "Ver la guía: La TDT falla después de cerrar una reforma",
+      "amplificador-mastil"
+    ],
+    "stableGuideRoster": true
+  },
+  {
+    "p": "madrid",
+    "slug": "valdemorillo",
+    "name": "Valdemorillo",
+    "kind": "municipio",
+    "topic": "Dos portales: localizar qué red comparte el fallo",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "h": "Antenista en Valdemorillo",
+    "desc": "Antenista en Valdemorillo: dos portales: localizar qué red comparte el fallo.",
+    "lead": "Dos escaleras pueden tener cabeceras distintas o compartir una. El número de accesos no dice cómo se distribuye la TDT.",
+    "local": "Indica si tu aviso en Valdemorillo es de casco o de una urbanización y cuántos accesos tienen problemas. El técnico necesita saber qué instalaciones comparten mantenimiento, no presuponer que están unidas.",
+    "tips": [
+      [
+        "Haz un pequeño mapa de avisos",
+        "Cruza entrada y planta; anota si faltan todos los canales o solo un grupo en cada punto."
+      ],
+      [
+        "Identifica el elemento común",
+        "Antes de tocar ganancia, confirma qué armarios y bajantes alimentan a cada escalera."
+      ],
+      [
+        "Valida por puerta",
+        "Tras la reparación, prueba una toma en cada parte que fallaba; ver señal en la primera no confirma la segunda."
+      ]
+    ],
+    "ask": "Zona, escaleras implicadas y si el fallo coincide en canales y horarios.",
+    "tdtGuide": [
+      "Ver la guía: Dos portales: localizar qué red comparte el fallo",
+      "central-multibanda"
+    ],
+    "stableGuideRoster": true
+  },
+  {
+    "p": "madrid",
+    "slug": "cenicientos",
+    "name": "Cenicientos",
+    "kind": "municipio",
+    "topic": "En una tele veo HD, pero no UHD",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "h": "Antenista en Cenicientos",
+    "desc": "Antenista en Cenicientos: en una tele veo HD, pero no UHD.",
+    "lead": "Si una tele recibe HD y otra UHD, no pidas una antena nueva hasta probar ambos equipos en la misma toma.",
+    "local": "En Cenicientos no presupongas que una emisión se recibe en toda dirección: empieza con una toma de referencia en la propia instalación, sin comparar viviendas con antenas distintas.",
+    "tips": [
+      [
+        "Revisa el sintonizador",
+        "Que el panel sea 4K no basta: el equipo tiene que admitir el estándar y el códec de la emisión que buscas."
+      ],
+      [
+        "Usa una prueba cruzada",
+        "Pon un receptor compatible en la misma toma. Si ve el canal, orienta el diagnóstico hacia la tele o su configuración."
+      ],
+      [
+        "Si fallan los dos",
+        "Ahora sí conviene comprobar si llega el grupo correspondiente y con qué calidad. Un amplificador no añade compatibilidad al televisor."
+      ]
+    ],
+    "ask": "Modelo de los dos equipos y qué canal no aparece.",
+    "tdtGuide": [
+      "Ver la guía: En una tele veo HD, pero no UHD",
+      "nivel-calidad-tdt"
+    ],
+    "stableGuideRoster": true
+  },
+  {
+    "p": "madrid",
+    "slug": "cadalso-de-los-vidrios",
+    "name": "Cadalso de los Vidrios",
+    "kind": "municipio",
+    "topic": "Un latiguillo defectuoso puede parecer una avería de antena",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "h": "Antenista en Cadalso de los Vidrios",
+    "desc": "Antenista en Cadalso de los Vidrios: un latiguillo defectuoso puede parecer una avería de antena.",
+    "lead": "En una sola toma que se pixela, cambiar el cable corto entre pared y televisor es una comprobación más útil que subir la ganancia de todo el edificio.",
+    "local": "Si en Cadalso de los Vidrios la vivienda usa una antena común, pregunta primero si el mismo programa se ve en otra toma o piso. Una única pantalla no define la avería colectiva.",
+    "tips": [
+      [
+        "Cambia solo el latiguillo",
+        "Mantén televisor, toma y canal. Usa un cable que sepas que funciona; evita cambiar a la vez todas las conexiones."
+      ],
+      [
+        "Observa de nuevo",
+        "Si la imagen se estabiliza, no hace falta reemplazar el amplificador por esa prueba. Si sigue igual, prueba el televisor en otra toma."
+      ],
+      [
+        "Sigue la pista",
+        "Si el fallo continúa en el mismo punto con dos equipos, pide revisar toma y distribución de ese ramal."
+      ]
+    ],
+    "ask": "Qué prueba dio resultado, habitación y cadena que se corta.",
+    "tdtGuide": [
+      "Ver la guía: Un latiguillo defectuoso puede parecer una avería de antena",
+      "amplificador-interior"
+    ],
+    "stableGuideRoster": true
+  },
+  {
+    "p": "madrid",
+    "slug": "aldea-del-fresno",
+    "name": "Aldea del Fresno",
+    "kind": "municipio",
+    "topic": "El portero abre, pero no se oye en un sentido",
+    "services": [
+      "porteros",
+      "videoportero",
+      "antenas"
+    ],
+    "h": "Reparación de porteros automáticos en Aldea del Fresno",
+    "desc": "Reparación de porteros automáticos en Aldea del Fresno: el portero abre, pero no se oye en un sentido.",
+    "lead": "Antes de pedir un telefonillo nuevo, deja claro quién oye a quién. El fallo puede estar en la placa, en la vivienda o entre ambas.",
+    "local": "Para un aviso en Aldea del Fresno, precisa si estás probando una puerta particular o un acceso compartido; en el segundo caso, compara con otra vivienda del mismo portal.",
+    "tips": [
+      [
+        "Haz dos frases cortas",
+        "Prueba una desde la calle y otra desde el teléfono. Anota por separado qué lado no recibe sonido."
+      ],
+      [
+        "Conserva el dato de apertura",
+        "Que la puerta abra no descarta la avería de audio. Dilo al técnico para que no empiece por el abrepuertas."
+      ],
+      [
+        "Prueba otra vivienda",
+        "Si el mismo sentido falla también ahí, conviene revisar la parte común antes de comprar un teléfono interior."
+      ]
+    ],
+    "ask": "Sentido de audio perdido, si abre y si otra vivienda reproduce el fallo.",
+    "portalGuide": [
+      "Más pruebas de llamada, audio y apertura",
+      "grupo-fonico"
+    ],
+    "stableGuideRoster": true
+  },
+  {
+    "p": "madrid",
+    "slug": "rozas-de-puerto-real",
+    "name": "Rozas de Puerto Real",
+    "kind": "municipio",
+    "topic": "Distinguir el timbre de casa de la llamada del portal",
+    "services": [
+      "porteros",
+      "videoportero",
+      "antenas"
+    ],
+    "h": "Reparación de porteros automáticos en Rozas de Puerto Real",
+    "desc": "Reparación de porteros automáticos en Rozas de Puerto Real: distinguir el timbre de casa de la llamada del portal.",
+    "lead": "El monitor puede recibir la llamada de la calle y no la del rellano, o al revés. No son pruebas equivalentes.",
+    "local": "Para una revisión en Rozas de Puerto Real, indica desde qué puerta se hace cada prueba y dónde esperas oír el aviso. La palabra «timbre» por sí sola puede referirse a dos circuitos.",
+    "tips": [
+      [
+        "Prueba los dos orígenes",
+        "Pulsa primero en la calle y después en el rellano, con alguien junto al equipo interior."
+      ],
+      [
+        "Anota lo que sí responde",
+        "Si aparece imagen o se puede abrir, indica desde qué llamada. Eso evita confundir silencio con un equipo totalmente apagado."
+      ],
+      [
+        "Foto sin desmontar",
+        "Si la referencia del monitor es visible, anótala. La compatibilidad del timbre auxiliar no se deduce por la forma del monitor."
+      ]
+    ],
+    "ask": "Botón que no llama, referencia si está a la vista y funciones que sí responden.",
+    "portalGuide": [
+      "Más pruebas de llamada, audio y apertura",
+      "llamada-y-apertura"
+    ],
+    "stableGuideRoster": true
+  },
+  {
+    "p": "madrid",
+    "slug": "quijorna",
+    "name": "Quijorna",
+    "kind": "municipio",
+    "topic": "Un acceso llama y el otro no",
+    "services": [
+      "videoportero",
+      "porteros",
+      "antenas"
+    ],
+    "h": "Instalación y reparación de videoporteros en Quijorna",
+    "desc": "Instalación y reparación de videoporteros en Quijorna: un acceso llama y el otro no.",
+    "lead": "En un sistema con dos entradas, no cambies el monitor por una prueba hecha solo desde una puerta.",
+    "local": "Si una vivienda o comunidad de Quijorna tiene acceso peatonal y portón, nómbralos por separado en el aviso para localizar la placa afectada sin confundir recorridos.",
+    "tips": [
+      [
+        "Haz una prueba por entrada",
+        "Comprueba llamada, imagen y apertura en cada acceso; apunta las funciones que funcionan junto a las que no."
+      ],
+      [
+        "Compara otro terminal",
+        "En un sistema compartido, si la misma entrada falla en dos monitores, revisa primero la parte común de ese acceso."
+      ],
+      [
+        "Inclúyelo en la entrega",
+        "Si hay que renovar equipo, que el presupuesto diga qué entradas y qué funciones debe conservar. Pruébalas desde ambas puertas."
+      ]
+    ],
+    "ask": "Puerta que falla, funciones afectadas y si otro monitor presenta el mismo fallo.",
+    "stableGuideRoster": true
+  },
+  {
+    "p": "madrid",
+    "slug": "villamantilla",
+    "name": "Villamantilla",
+    "kind": "municipio",
+    "topic": "Cambiar el monitor sin perder el timbre auxiliar",
+    "services": [
+      "videoportero",
+      "porteros",
+      "antenas"
+    ],
+    "h": "Instalación y reparación de videoporteros en Villamantilla",
+    "desc": "Instalación y reparación de videoporteros en Villamantilla: cambiar el monitor sin perder el timbre auxiliar.",
+    "lead": "Pasar a un monitor nuevo no debería dejar fuera un timbre auxiliar que sí se usaba. Decláralo antes de elegir el equipo.",
+    "local": "En Villamantilla, distingue si el segundo aviso es un pulsador junto a la vivienda, un repetidor de llamada o un segundo monitor. Cada uno plantea una comprobación de compatibilidad distinta.",
+    "tips": [
+      [
+        "Inventario desde fuera",
+        "Anota qué aparatos suenan hoy sin abrir las cajas ni mover cables."
+      ],
+      [
+        "Comprueba el equipo elegido",
+        "Pide que el presupuesto identifique cómo se conserva cada aviso, incluso si exige un accesorio compatible."
+      ],
+      [
+        "Prueba antes de cerrar",
+        "Desde el portal y desde el pulsador auxiliar, verifica por separado qué equipo debe sonar y cuál muestra imagen."
+      ]
+    ],
+    "ask": "Qué timbres suenan actualmente y en qué puntos quieres mantenerlos.",
+    "stableGuideRoster": true
+  },
+  {
+    "p": "madrid",
+    "slug": "villanueva-de-perales",
+    "name": "Villanueva de Perales",
+    "kind": "municipio",
+    "topic": "El monitor muestra imagen, pero una puerta no abre",
+    "services": [
+      "porteros",
+      "videoportero",
+      "antenas"
+    ],
+    "h": "Reparación de porteros automáticos en Villanueva de Perales",
+    "desc": "Reparación de porteros automáticos en Villanueva de Perales: el monitor muestra imagen, pero una puerta no abre.",
+    "lead": "Tener imagen no significa que el circuito de apertura esté bien. Si hay varias puertas, el detalle decisivo es cuál responde y con qué botón.",
+    "local": "Al solicitar visita en Villanueva de Perales, distingue la puerta peatonal del portón y especifica si ambos se accionaban desde el monitor antes del fallo.",
+    "tips": [
+      [
+        "Repite el uso normal",
+        "Prueba una vez cada botón con alguien junto a la puerta. Anota si se oye actuar el mecanismo sin que llegue a abrir."
+      ],
+      [
+        "Distingue mando y mecánica",
+        "Si se oye el abrepuertas, el problema puede estar en el cierre. Si no responde, pide revisar orden de apertura y circuito específico."
+      ],
+      [
+        "Pregunta a otra vivienda",
+        "En equipos compartidos, una prueba desde otro monitor ayuda a separar un pulsador interior de un fallo común de esa puerta."
+      ]
+    ],
+    "ask": "Puerta y botón afectados, si suena el mecanismo y si el resto puede abrir.",
+    "portalGuide": [
+      "Más pruebas de llamada, audio y apertura",
+      "llamada-y-apertura"
+    ],
+    "stableGuideRoster": true
   }
 ]
