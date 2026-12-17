@@ -3687,5 +3687,345 @@
       "llamada-y-apertura"
     ],
     "stableGuideRoster": true
+  },
+  {
+    "p": "madrid",
+    "slug": "buitrago-del-lozoya",
+    "name": "Buitrago del Lozoya",
+    "kind": "municipio",
+    "topic": "Mover o conservar la antena en el casco antiguo",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "h": "Antenista en Buitrago del Lozoya: revisar la antena antes de moverla",
+    "desc": "Si vas a sustituir o mover una antena en Buitrago del Lozoya, separa el fallo de señal del cambio visible de soporte, fachada o cubierta.",
+    "lead": "Si la TDT falla y te hablan de trasladar la antena, pide primero distinguir qué pierde señal de qué habría que cambiar fuera del edificio.",
+    "localAnchor": "antena-casco-antiguo",
+    "local": "El casco antiguo de Buitrago del Lozoya es un conjunto histórico reconocido por la Comunidad de Madrid. Si la ubicación que se propone cambia la fachada o la cubierta, comprueba con el Ayuntamiento qué condiciones se aplican al inmueble concreto antes de aceptar ese punto del presupuesto.",
+    "tips": [
+      [
+        "Pide dos alternativas por separado",
+        "Una es reparar en el sitio actual, si el soporte y el paso del cable se pueden conservar. La otra es trasladar el equipo. No las compares solo por el precio: pide saber qué cambia por fuera en cada una."
+      ],
+      [
+        "Haz la prueba desde el interior",
+        "Compara un canal afectado en dos tomas con el mismo televisor si puedes. Si la avería solo está en una toma, hay un motivo para revisar ese tramo antes de plantear un nuevo anclaje."
+      ],
+      [
+        "Prepara una foto sin subir al tejado",
+        "Fotografía desde un lugar seguro lo que se vea del mástil o de la bajada de cable. Indica si el equipo está en fachada, cubierta o patio, y qué parte no se puede ver."
+      ]
+    ],
+    "ask": "Ubicación visible de la antena, si se quiere conservar o desplazar y qué toma pierde señal.",
+    "source": [
+      "Comunidad de Madrid · casco antiguo de Buitrago",
+      "https://www.comunidad.madrid/patrimonio-cultural/casco-antiguo-villa-buitrago-lozoya"
+    ],
+    "tdtGuide": [
+      "Qué comprobar si la antena exterior se ha dañado",
+      "averias-antena-exterior"
+    ],
+    "stableGuideRoster": true
+  },
+  {
+    "p": "madrid",
+    "slug": "rascafria",
+    "name": "Rascafría",
+    "kind": "municipio",
+    "topic": "La parabólica se corta solo con lluvia",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "h": "Antenista en Rascafría: parabólica que falla con lluvia",
+    "desc": "Si la televisión por satélite falla con lluvia en Rascafría, Oteruelo del Valle o Los Grifos, distingue el receptor afectado antes de cambiar la parabólica.",
+    "lead": "Si el satélite vuelve solo cuando escampa, no muevas la parabólica ni borres la lista de canales. Primero acota si falla todo lo que llega del plato o un solo receptor.",
+    "localAnchor": "satelite-lluvia-rascafria",
+    "local": "El callejero regional distingue el núcleo de Rascafría, Oteruelo del Valle y Los Grifos. Indica el núcleo exacto al pedir cita y si el plato está en una cubierta común o en tu parcela. El mapa no dice qué recibe cada edificio ni identifica un fallo compartido.",
+    "tips": [
+      [
+        "Separa la antena terrestre de la parabólica",
+        "Si las cadenas terrestres siguen bien y falla solo el receptor de satélite, anótalo. Si tienes dos receptores que comparten plato, comprueba si pierden imagen a la vez sin tocar la instalación."
+      ],
+      [
+        "Deja constancia de cómo vuelve",
+        "Apunta la hora, dos canales de satélite afectados y si la imagen regresa sola al dejar de llover. Si un receptor se bloquea también en seco, coméntalo aparte."
+      ],
+      [
+        "Mide antes de sustituir",
+        "La visita puede comparar el margen de señal en un punto accesible con la medida de la toma. Así se comprueba si merece revisar orientación y conexiones exteriores o buscar la pérdida dentro de casa."
+      ]
+    ],
+    "ask": "Núcleo, tipo de instalación, receptores que fallan a la vez y qué ocurre cuando escampa.",
+    "source": [
+      "Comunidad de Madrid · núcleos del municipio de Rascafría",
+      "https://gestiona.comunidad.madrid/iestadis/fijas/estructu/general/territorio/descarga/nomenme24.pdf#page=32"
+    ],
+    "extra": [
+      "PROMAX · medición del margen de recepción por satélite",
+      "https://www.promax.es/downloads/manuals/Spanish/SATHUNTERp.pdf#page=22"
+    ],
+    "tdtGuide": [
+      "Revisiones seguras sin manipular el equipo exterior",
+      "averias-antena-exterior"
+    ],
+    "stableGuideRoster": true
+  },
+  {
+    "p": "madrid",
+    "slug": "venturada",
+    "name": "Venturada",
+    "kind": "municipio",
+    "topic": "Cuándo comparar una pérdida de TDT con otro municipio",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "h": "Antenista en Venturada: pérdida de TDT en más de un edificio",
+    "desc": "Si faltan los mismos canales en instalaciones de Venturada y de un municipio cercano, reúne las dos pruebas antes de tocar la antena.",
+    "lead": "Si faltan las mismas cadenas en dos edificios independientes, conserva una prueba de cada sitio. Dos televisores de un mismo bloque no sirven para hacer esa comparación.",
+    "localAnchor": "comparar-la-tdt-entre-municipios",
+    "local": "La Comunidad de Madrid documentó que el centro emisor de Venturada presta servicio también a Pedrezuela, La Cabrera, Cabanillas de la Sierra y El Vellón. Eso permite elegir un segundo punto de comparación si ya hay otro aviso allí; no significa que todas las viviendas usen ese emisor ni que haya una incidencia activa.",
+    "tips": [
+      [
+        "Pide la misma prueba, no un «aquí tampoco va»",
+        "En cada edificio apunta un canal que falta, otro que sigue bien y desde cuándo. Comprueba que las dos personas estén viendo TDT y no la aplicación del canal."
+      ],
+      [
+        "Distingue dos portales de dos antenas",
+        "Si las viviendas comparten cabecera, registra un único aviso de comunidad. Si son instalaciones independientes con pérdidas simultáneas, facilita ambos municipios y horarios al comunicar la incidencia."
+      ],
+      [
+        "Si el segundo punto funciona, acota el primero",
+        "No hace falta descartar una avería general para empezar: compara dos tomas en el edificio que falla y evita comprar un amplificador por esa única pista."
+      ]
+    ],
+    "ask": "Municipio de cada comprobación, cadenas, hora y si son instalaciones independientes.",
+    "source": [
+      "Comunidad de Madrid · centro emisor de Venturada y municipios asociados",
+      "https://www.comunidad.madrid/noticias/2026/10/03/comunidad-madrid-completa-despliegue-television-digital-terrestre-95-municipios-rurales"
+    ],
+    "extra": [
+      "Ministerio · dónde comunicar una incidencia de recepción",
+      "https://television.digital.gob.es/footer/contacto"
+    ],
+    "communityGuide": [
+      "tdt",
+      "Si comparten antena, usa la guía de antena colectiva"
+    ],
+    "stableGuideRoster": true
+  },
+  {
+    "p": "madrid",
+    "slug": "puebla-de-la-sierra",
+    "name": "Puebla de la Sierra",
+    "kind": "municipio",
+    "topic": "Primera recepción terrestre frente a una pérdida reciente",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "h": "Antenista en Puebla de la Sierra: primera recepción TDT",
+    "desc": "Guía para distinguir en Puebla de la Sierra una casa que nunca recibió la TDT de una antena que funcionaba y ha perdido la señal.",
+    "lead": "Si acabas de entrar en una casa y nunca se ha comprobado su TDT, no des por rota la antena que hay en el tejado. Una primera prueba y una avería reciente se atienden de forma distinta.",
+    "localAnchor": "primera-prueba-tdt-en-la-vivienda",
+    "local": "La Comunidad de Madrid incluyó Puebla de la Sierra en una ampliación de señal terrestre anunciada en octubre de 2026. La actuación no sustituye la comprobación en tu vivienda. Cuando no hay historial de recepción, una predicción por código postal orienta la visita, pero no decide por sí sola el equipo.",
+    "tips": [
+      [
+        "Si nunca se probó, parte del registro del domicilio",
+        "Anota el código postal y si ves una antena terrestre, una parabólica o no puedes identificarlas. Tras consultar la predicción, pide medir en el lugar y en la toma antes de dar por buena una solución concreta."
+      ],
+      [
+        "Si funcionaba, conserva una referencia",
+        "Anota un canal que se veía, desde qué fecha falta y si hay alguna toma que aún lo recibe. Si solo falla una, revisar ese ramal tiene prioridad sobre cambiar el sistema completo."
+      ],
+      [
+        "No confundas las dos instalaciones por satélite",
+        "Si se confirma que la recepción terrestre no es viable, consulta con un instalador registrado si procede la solución complementaria SAT-TDT. No es lo mismo que instalar una parabólica para cualquier paquete de televisión."
+      ]
+    ],
+    "ask": "Código postal, si alguna vez se recibió la TDT y qué equipos o tomas hay ahora.",
+    "source": [
+      "Comunidad de Madrid · ampliación de la TDT en Puebla de la Sierra",
+      "https://www.comunidad.madrid/noticias/2026/10/03/comunidad-madrid-completa-despliegue-television-digital-terrestre-95-municipios-rurales"
+    ],
+    "extra": [
+      "Ministerio · predicción terrestre y solución complementaria",
+      "https://television.digital.gob.es/television-digital/tdt/problemas-recepcion"
+    ],
+    "tdtGuide": [
+      "Qué comprobar si el televisor dice «sin señal»",
+      "entrada"
+    ],
+    "stableGuideRoster": true
+  },
+  {
+    "slug": "puentes-viejas",
+    "name": "Puentes Viejas",
+    "topic": "El portero llama, pero el portón exterior no abre",
+    "h": "Antenista y reparación de porteros en Puentes Viejas",
+    "desc": "Portero que llama pero no abre el portón en Mangirón, Cinco Villas, Paredes de Buitrago o Serrada de la Fuente: comprueba qué acceso falla antes de pedir cita.",
+    "lead": "Si puedes hablar desde casa pero no abrir el portón, no des por averiado todo el portero. Una segunda entrada que sí abre ayuda a identificar qué parte se debe revisar.",
+    "localAnchor": "porton-exterior-no-abre",
+    "local": "Puentes Viejas reúne Mangirón, Cinco Villas, Paredes de Buitrago y Serrada de la Fuente. Para coordinar una visita indica el núcleo y cuál de las entradas falla. Paredes de Buitrago pertenece a Puentes Viejas, no al municipio de Buitrago del Lozoya.",
+    "tips": [
+      [
+        "Compara los dos accesos",
+        "Si hay puerta peatonal y portón, prueba cada uno desde el mando que usas normalmente. Anota si el problema afecta al portero, a la apertura del portón o a los dos."
+      ],
+      [
+        "Escucha antes de insistir",
+        "Si es un abrepuertas eléctrico, comprueba si se oye actuar cuando alguien pulsa desde dentro. Si suena pero la hoja no libera, indica si roza o queda bajo presión; no la fuerces."
+      ],
+      [
+        "Describe cómo abres habitualmente",
+        "Indica si el portón tiene mando propio o si se abre con el monitor. Esa diferencia evita pedir un repuesto del portero cuando la revisión debe centrarse en la apertura del acceso."
+      ]
+    ],
+    "ask": "Núcleo, puerta afectada y qué funciona: llamada, voz y apertura desde cada mando.",
+    "source": [
+      "Ayuntamiento de Puentes Viejas · núcleos del municipio",
+      "https://www.puentesviejas.org/puentes-viejas/"
+    ],
+    "portalGuide": [
+      "Distingue una avería de llamada de una de apertura",
+      "llamada-y-apertura"
+    ],
+    "p": "madrid",
+    "kind": "municipio",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "stableGuideRoster": true
+  },
+  {
+    "slug": "patones",
+    "name": "Patones",
+    "topic": "Preparar una reparación de antena con acceso restringido",
+    "h": "Antenista en Patones: reparación de antenas y visita con cita",
+    "desc": "Reparación de antenas en Patones de Arriba y Patones de Abajo. Identifica el acceso a la vivienda y la posible avería sin subir a la cubierta.",
+    "lead": "Si la antena ha dejado de funcionar y está en una cubierta de difícil acceso, prepara primero una comprobación desde el interior. Así se puede organizar la visita adecuada sin subir al tejado por tu cuenta.",
+    "localAnchor": "preparar-visita-antena-patones",
+    "local": "Patones de Arriba y Patones de Abajo son dos núcleos distintos. El Ayuntamiento señala restricciones de acceso con vehículo a Patones de Arriba. Si la revisión es allí, indica el acceso y confirma cómo se puede llegar con el equipo técnico antes de la cita.",
+    "tips": [
+      [
+        "Antes de preparar trabajo en cubierta",
+        "Comprueba el televisor con un latiguillo conocido en buen estado. Si hay otra toma accesible, prueba con el mismo televisor sin cambiar la lista de canales."
+      ],
+      [
+        "Ubica el equipo desde un lugar seguro",
+        "Una foto desde la calle o el patio, si se ve la antena, ayuda a identificar si el acceso es por una cubierta común o por la propia vivienda. No subas a comprobarlo."
+      ],
+      [
+        "Separa acceso y reparación",
+        "Explica quién puede abrir la entrada o la terraza técnica. Si una toma funciona bien, esa pista puede permitir empezar por el cableado interior en lugar de intervenir en la cubierta."
+      ]
+    ],
+    "ask": "Patones de Arriba o de Abajo, tomas que fallan y cómo se accede de forma segura al equipo.",
+    "source": [
+      "Ayuntamiento de Patones · cómo llegar y acceso",
+      "https://turismo.patones.net/como-llegar/"
+    ],
+    "tdtGuide": [
+      "Qué hacer si la antena exterior parece dañada",
+      "averias-antena-exterior"
+    ],
+    "p": "madrid",
+    "kind": "municipio",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "stableGuideRoster": true
+  },
+  {
+    "slug": "lozoyuela-navas-sieteiglesias",
+    "name": "Lozoyuela-Navas-Sieteiglesias",
+    "topic": "Por qué el videoportero va dentro, pero falla en el móvil",
+    "h": "Instalación y reparación de videoporteros en Lozoyuela, Navas y Sieteiglesias",
+    "desc": "Videoportero Wi-Fi que funciona en el monitor pero no llama al móvil en Lozoyuela, Navas de Buitrago o Sieteiglesias.",
+    "lead": "Si el monitor interior recibe la llamada y abre bien, pero el móvil dejó de avisar tras cambiar de operador o router, revisa la conexión antes de sustituir la placa de la calle.",
+    "localAnchor": "monitor-entra-llamada-movil-no",
+    "local": "El municipio se compone de Lozoyuela, Navas de Buitrago y Sieteiglesias. Indica el núcleo exacto y desde qué vivienda está conectado el monitor. Usar la app desde otro lugar no permite comprobar si el videoportero conserva conexión en la casa donde está montado.",
+    "tips": [
+      [
+        "Prueba la llamada local con la puerta a la vista",
+        "Haz una llamada desde la placa y confirma audio, imagen y apertura en el monitor interior. Si también falla ahí, la revisión no debe limitarse al teléfono."
+      ],
+      [
+        "Distingue el aviso de la conexión",
+        "Abre la aplicación manualmente. Si puedes ver la cámara pero no recibes el timbre, revisa los permisos de notificación del móvil. Si la app muestra el equipo desconectado, anota si cambió el router o la red."
+      ],
+      [
+        "No restablezcas un equipo comunitario",
+        "Anota la marca y el modelo del monitor y qué cambio precedió al fallo. Si otros vecinos también han perdido la conexión, comunícalo antes de desvincular cuentas o tocar la placa."
+      ]
+    ],
+    "ask": "Núcleo, modelo del monitor y si fallan la app, las notificaciones o también la llamada interior.",
+    "source": [
+      "Ayuntamiento · los tres núcleos del municipio",
+      "https://www.lozoyuela.com/conoce-el-pueblo/"
+    ],
+    "portalGuide": [
+      "Guía de monitor Wi-Fi y avisos en el móvil",
+      "monitor-wifi"
+    ],
+    "p": "madrid",
+    "kind": "municipio",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "stableGuideRoster": true
+  },
+  {
+    "slug": "la-hiruela",
+    "name": "La Hiruela",
+    "topic": "Conservar una bajada de antena durante una reforma",
+    "h": "Antenista en La Hiruela: conservar la antena durante una reforma",
+    "desc": "Planifica qué conservar del cable de antena al reformar una casa en La Hiruela: recorrido, tubo y tomas accesibles antes de cerrar paredes.",
+    "lead": "Si estás reformando una casa y la antena funcionaba antes de la obra, comprueba el recorrido del cable mientras aún está accesible. Evita cerrar una pared sin saber si la bajada podrá revisarse más adelante.",
+    "localAnchor": "cable-antena-antes-cerrar-pared",
+    "local": "La Comunidad de Madrid recoge La Hiruela entre los conjuntos de arquitectura tradicional de la región. Si se está rehabilitando una vivienda, describe qué recorridos ya existen y marca qué partes de la fachada o cubierta no se van a intervenir. No todas las obras permiten utilizar el mismo trazado.",
+    "tips": [
+      [
+        "Localiza el inicio y el final",
+        "Antes de retirar una roseta o tapar un paso, identifica qué tramo va desde la antena al reparto y cuál alimenta la tele. Una foto del tubo y su salida ayuda al instalador a valorar si se puede reutilizar."
+      ],
+      [
+        "No dejes una unión inaccesible",
+        "Si el cable necesita un empalme o un repartidor, prevé un punto registrable. Pide que se compruebe la señal desde la toma de uso habitual antes de cerrar la obra."
+      ],
+      [
+        "Conserva una referencia antes de mover equipos",
+        "Anota qué cadenas se ven bien y desde qué toma. Si después de la reforma falla solo una habitación, esa referencia ayuda a separar un daño en el ramal de un problema en la antena exterior."
+      ]
+    ],
+    "ask": "Qué partes de la obra siguen abiertas, tomas previstas y si la antena funcionaba antes de empezar.",
+    "source": [
+      "Comunidad de Madrid · arquitectura tradicional de la región",
+      "https://www.comunidad.madrid/sites/default/files/doc/vivienda/tomo1_0.pdf#page=125"
+    ],
+    "tdtGuide": [
+      "Distingue cableado, amplificación y antena",
+      "amplificacion-tdt"
+    ],
+    "p": "madrid",
+    "kind": "municipio",
+    "services": [
+      "antenas",
+      "porteros",
+      "videoportero"
+    ],
+    "stableGuideRoster": true
   }
 ]
