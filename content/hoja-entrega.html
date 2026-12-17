@@ -1,0 +1,23 @@
+<section id="hoja-entrega" class="block entrega-sheet" aria-labelledby="hoja-entrega-titulo">
+  <header class="entrega-head">
+    <div><p class="eyebrow">ANTENISTA CENTRO · COMUNIDADES</p>
+      <h2 id="hoja-entrega-titulo">Hoja de comprobación del videoportero</h2>
+      <p>Una fila por entrada o punto de prueba. Si no hubo acceso, deja las pruebas sin marcar y anótalo en pendientes.</p>
+    </div>
+    <button class="button entrega-print-button" id="imprimir-hoja-entrega" type="button" hidden>Imprimir o guardar PDF</button>
+  </header>
+  <div class="entrega-meta">
+    <label>Portal o nombre de la instalación <input type="text" maxlength="70" placeholder="Ej.: portal 1 y acceso al garaje" autocomplete="off" data-entrega><span class="entrega-valor" data-blank="____________________________"></span></label>
+    <label>Fecha de la prueba <input type="date" data-entrega><span class="entrega-valor" data-blank="____ / ____ / ______"></span></label>
+  </div>
+  <div class="entrega-table" role="group" aria-label="Comprobaciones por entrada">
+    <div class="entrega-columns" aria-hidden="true"><span>Entrada o acceso</span><span>Llamada</span><span>Audio</span><span>Imagen</span><span>Apertura</span></div>
+    <!-- filas-entrega -->
+  </div>
+  <label class="entrega-notes">Pendientes de acceso o de revisión
+    <textarea rows="3" maxlength="220" placeholder="Ej.: Garaje sin acceso. Repetir la prueba de apertura." data-entrega></textarea>
+    <span class="entrega-valor entrega-note-value"></span>
+  </label>
+  <p class="entrega-privacy">Rellena la hoja aquí o imprímela en blanco. La web no guarda ni envía lo que escribas. No anotes nombres, teléfonos ni códigos de acceso.</p>
+  <p class="entrega-foot">Guía de referencia: antenistacentro.com/comunidades/</p>
+</section>
