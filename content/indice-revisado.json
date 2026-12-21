@@ -14,6 +14,7 @@
     "/zonas/toledo/"
   ],
   "madrid": [
+    "/zonas/madrid/villavieja-del-lozoya/",
     "/zonas/madrid/puentes-viejas/",
     "/zonas/madrid/patones/",
     "/zonas/madrid/lozoyuela-navas-sieteiglesias/",
@@ -87,7 +88,9 @@
     "/zonas/madrid/rozas-de-puerto-real/",
     "/zonas/madrid/quijorna/",
     "/zonas/madrid/villamantilla/",
-    "/zonas/madrid/villanueva-de-perales/"
+    "/zonas/madrid/villanueva-de-perales/",
+    "/zonas/madrid/torrelaguna/",
+    "/zonas/madrid/horcajuelo-de-la-sierra/"
   ],
   "toledo": [
     "/zonas/toledo/bargas/",
@@ -123,6 +126,7 @@
     "/zonas/guadalajara/siguenza/",
     "/zonas/guadalajara/torija/",
     "/zonas/guadalajara/torremocha-del-campo/",
-    "/zonas/guadalajara/yebes/"
+    "/zonas/guadalajara/yebes/",
+    "/zonas/guadalajara/tortola-de-henares/"
   ]
 }

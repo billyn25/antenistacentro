@@ -636,6 +636,18 @@
       "Ejemplo, no avería publicada: «El Quiñón, bloque A. Martes 21:15: La 1 se congela en la escalera 1 y se ve bien en la 2. En la primera escalera también falla en otra vivienda». Con esos datos podemos empezar por los puntos de distribución que comparten las tomas afectadas.",
       "Ver más comprobaciones cuando se corta la TDT",
       "/servicios/antenas-tdt/#intermitente"
+    ],
+    "decision": [
+      "¿Encaja con el aviso municipal sobre 4G/5G?",
+      "El Ayuntamiento publicó un aviso en mayo de 2026. No acredita que haya una incidencia activa hoy ni que el mismo aviso cubra tu calle. Si ha empezado a fallar la TDT por antena, comprueba primero si Llega700 tiene una actuación aplicable a tu domicilio. Si en la misma vivienda funcionan otras tomas con el mismo televisor, indica esa diferencia antes de pedir un filtro."
+    ],
+    "extra": [
+      "Ayuntamiento de Seseña · aviso del 12 de mayo de 2026",
+      "https://ayto-sesena.org/%F0%9F%93%BA%E2%9A%A0%EF%B8%8F-informacion-sobre-posibles-incidencias-en-la-tdt-%E2%9A%A0%EF%B8%8F%F0%9F%93%BA/"
+    ],
+    "tdtGuide": [
+      "Cuándo consultar a Llega700 y cuándo revisar una toma",
+      "filtro-5g-diagnostico"
     ]
   },
   {
@@ -4025,6 +4037,157 @@
       "antenas",
       "porteros",
       "videoportero"
+    ],
+    "stableGuideRoster": true
+  },
+  {
+    "p": "madrid",
+    "slug": "torrelaguna",
+    "name": "Torrelaguna",
+    "kind": "municipio",
+    "topic": "Cambiar la placa del videoportero sin agrandar el hueco",
+    "services": [
+      "videoportero",
+      "porteros"
+    ],
+    "h": "Videoportero en Torrelaguna: conservar el hueco de la placa",
+    "desc": "Qué medir y fotografiar antes de sustituir la placa de un portal de Torrelaguna, especialmente si el acceso está en el conjunto histórico.",
+    "lead": "Si el portero funciona a medias y quieres pasar a vídeo, pide que comprueben si el recambio cabe antes de dar por hecho que hay que abrir la fachada.",
+    "localAnchor": "conservar-hueco-placa",
+    "local": "En el conjunto histórico de Torrelaguna, separa una sustitución dentro del hueco existente de una propuesta que modifique el frente visible. Si hace falta cambiar el hueco o desplazar la placa, confirma con el Ayuntamiento qué condiciones se aplican a esa fachada antes de aceptar la intervención.",
+    "tips": [
+      [
+        "Mide sin desmontar",
+        "Haz una foto de frente, otra de perfil si sobresale y anota ancho y alto del marco. Con una foto exterior no se sabe la profundidad de la caja: esa medida se comprueba en la visita."
+      ],
+      [
+        "Indica qué se quiere conservar",
+        "Aclara si deben seguir funcionando varios pulsadores, un lector o un abrepuertas. Pide confirmar la compatibilidad con los monitores y el cableado por separado: que el frontal quepa no significa que el sistema sirva."
+      ],
+      [
+        "Compara dos acabados",
+        "Pregunta si existe un marco que cubra la marca de la placa antigua sin agrandar el hueco. Si no, pide que el presupuesto separe el equipo de cualquier trabajo de obra."
+      ]
+    ],
+    "ask": "Foto frontal y lateral, medidas visibles de la placa, número de viviendas y si se debe conservar el aspecto exterior.",
+    "source": [
+      "Comunidad de Madrid · conjunto histórico de Torrelaguna",
+      "https://www.comunidad.madrid/patrimonio-cultural/conjunto-historico-artistico-villa-torrelaguna"
+    ],
+    "stableGuideRoster": true
+  },
+  {
+    "p": "madrid",
+    "slug": "horcajuelo-de-la-sierra",
+    "name": "Horcajuelo de la Sierra",
+    "kind": "municipio",
+    "topic": "Segundo monitor de videoportero entre plantas",
+    "services": [
+      "videoportero",
+      "porteros"
+    ],
+    "h": "Videoportero en Horcajuelo de la Sierra: un segundo monitor arriba",
+    "desc": "Cómo preparar la ampliación de un videoportero a otra planta sin comprar una pantalla incompatible ni dar por hecho que llega la red inalámbrica.",
+    "lead": "Si la llamada se oye abajo pero quieres contestar desde el piso de arriba, decide primero si necesitas otra pantalla fija o si te basta con recibirla en el móvil.",
+    "localAnchor": "segundo-monitor-entre-plantas",
+    "local": "El Ayuntamiento documenta casas tradicionales de varias plantas y muros de pizarra en Horcajuelo. Si tu vivienda tiene esa construcción, anota por dónde pasa el cable existente y comprueba la conexión en el punto exacto donde quieres el equipo antes de decidir una solución inalámbrica.",
+    "tips": [
+      [
+        "Comprueba qué ampliación admite tu equipo",
+        "Fotografía la etiqueta del monitor actual. Si quieres dos pantallas fijas, el instalador debe confirmar que pueden llamar las dos, cómo se alimentan y qué recorrido existe. No compres la segunda solo por marca."
+      ],
+      [
+        "Si te basta el móvil, prueba arriba",
+        "Si el equipo actual tiene app, recibe una llamada con el móvil bloqueado en la habitación donde lo necesitas. Si ese ensayo falla, no asumas que la pantalla nueva o un repetidor lo van a resolver sin revisar el enlace."
+      ],
+      [
+        "Si ya hay dos pantallas, registra qué hace cada una",
+        "Llama una vez desde la calle y anota cuál suena, en cuál aparece la imagen y desde cuál abre. Por ejemplo, Fermax distingue un monitor principal en su kit MEET; la configuración de otros sistemas no tiene por qué ser igual."
+      ]
+    ],
+    "ask": "Marca y referencia del monitor, planta de destino y si necesitas llamada, imagen y apertura en ambos equipos.",
+    "source": [
+      "Ayuntamiento de Horcajuelo · casa tradicional y su distribución",
+      "https://horcajuelodelasierra.es/municipio/turismo/patrimonio-arquitectonico/museo-etnologico/"
+    ],
+    "extra": [
+      "Fermax · más de un monitor en el kit MEET",
+      "https://soporte.fermax.com/portal/es/kb/articles/meet-si-tiene-mas-de-1-monitor-meet-conectado-al-kit"
+    ],
+    "stableGuideRoster": true
+  },
+  {
+    "p": "guadalajara",
+    "slug": "tortola-de-henares",
+    "name": "Tórtola de Henares",
+    "kind": "municipio",
+    "topic": "Falla la televisión: red municipal o antena propia",
+    "services": [
+      "antenas",
+      "porteros"
+    ],
+    "h": "Televisión sin señal en Tórtola de Henares: a quién avisar",
+    "desc": "Si en Tórtola de Henares falla la televisión, comprueba si tu toma usa la red CATV municipal antes de contratar una visita por una antena particular.",
+    "lead": "Antes de pagar un desplazamiento, averigua si la toma recibe la televisión de la antena colectiva municipal, de una antena propia o de otro servicio.",
+    "localAnchor": "red-catv-o-antena-propia",
+    "local": "Tórtola de Henares tiene un servicio municipal de mantenimiento de su antena colectiva CATV. Si el domicilio pertenece a esa red, el Ayuntamiento indica que debe recibir el aviso primero para trasladarlo al mantenedor, aunque el fallo solo se haya observado en una casa.",
+    "tips": [
+      [
+        "Si no sabes de dónde llega la señal",
+        "Pregunta al Ayuntamiento si tu domicilio está conectado al servicio municipal. La forma de la toma de pared o que un vecino vea los canales no lo demuestra."
+      ],
+      [
+        "Si usa la red municipal",
+        "Comunica qué canales fallan, desde cuándo y si afecta a todas las tomas que has probado. Pide un número de aviso si lo facilitan. No contrates una intervención sobre la red para comprobarlo por tu cuenta."
+      ],
+      [
+        "Si confirmas que usa una antena propia",
+        "Prueba el mismo televisor y cable en otra toma accesible. Si la segunda funciona, cuenta cuál falla. Si fallan las dos, indica si el problema empezó de golpe o tras una obra o un cambio de equipo."
+      ]
+    ],
+    "ask": "Si la toma usa la red municipal o una antena propia, tomas que fallan, canales y fecha de inicio. Si está en la red municipal, avisa primero al Ayuntamiento.",
+    "source": [
+      "Ayuntamiento de Tórtola de Henares · mantenimiento de la red CATV y comunicación de avisos",
+      "https://tortoladehenares.es/actualidad/noticias/el-ayuntamiento-refuerza-el-mantenimiento-de-la-antena-colectiva-de-television/"
+    ],
+    "stableGuideRoster": true
+  },
+  {
+    "p": "madrid",
+    "slug": "villavieja-del-lozoya",
+    "name": "Villavieja del Lozoya",
+    "kind": "municipio",
+    "topic": "Recuperar la TV al volver a una vivienda que llevaba cerrada",
+    "services": [
+      "antenas"
+    ],
+    "h": "Sin TDT al volver a casa en Villavieja del Lozoya",
+    "desc": "Tras meses sin usar la televisión, separa un cambio de canales, una toma sin señal o un equipo apagado antes de pedir el cambio de antena.",
+    "lead": "Si llegas a la casa y la TDT no se ve, anota cuándo fue la última vez que funcionó. El día que descubres el fallo no siempre es el día que empezó.",
+    "localAnchor": "tdt-al-volver-a-la-vivienda",
+    "local": "En Villavieja del Lozoya, siete de cada diez viviendas familiares convencionales no eran principales en el censo de 2021. Si llevas semanas o meses sin usar la tuya, empieza por distinguir qué ha cambiado desde la última vez: la lista de cadenas, los equipos que trajiste o cómo se alimenta la instalación.",
+    "tips": [
+      [
+        "Si trajiste otro televisor o receptor",
+        "Conecta el equipo que antes funcionaba, si aún lo tienes, en la misma toma y con el mismo cable. Elige Antena o TDT en el menú, o la entrada HDMI si usas un receptor externo. Una lista guardada en otro domicilio no demuestra que falte señal aquí."
+      ],
+      [
+        "Si no cambiaste ningún equipo",
+        "Comprueba si se ve alguna cadena guardada y si pasa lo mismo en otra toma. Si conoces una fuente de antena que quedó desenchufada al cerrar la casa, comprueba su conexión accesible. No abras equipos ni subas a comprobar el mástil."
+      ],
+      [
+        "Cuándo conviene resintonizar",
+        "Si se ven otros canales con estabilidad pero alguno ha desaparecido de la lista, prueba a añadir canales antes de borrar los guardados. Si ninguna toma tiene señal o todos los canales se cortan, primero hay que comprobar alimentación y recepción; una búsqueda repetida no devuelve la señal."
+      ]
+    ],
+    "ask": "Última fecha en que funcionó, si es el mismo televisor o receptor, si quedó apagado algún equipo de la antena y en qué tomas se repite.",
+    "source": [
+      "Instituto de Estadística de Madrid · viviendas principales y no principales (censo 2021, pág. 10)",
+      "https://gestiona.comunidad.madrid/desvan/almudena/FichaMunicipalPdf.icm?codFicha=1&codMunZona=1821&codSolapaActiva=3&tipoFicha=M#page=10"
+    ],
+    "extra": [
+      "Televés · cómo se alimenta un amplificador de mástil desde la vivienda",
+      "https://www.televes.com/es/distribucion-tv/filtrado-y-amplificacion/fuentes-de-alimentacion-de-vivienda.html"
     ],
     "stableGuideRoster": true
   }

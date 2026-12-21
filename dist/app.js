@@ -3,6 +3,7 @@ const form=document.querySelector('#brief');
 const output=document.querySelector('#output');
 const summary=document.querySelector('#summary');
 const status=document.querySelector('#status');
+const share=document.querySelector('#enviar-whatsapp');
 const hint=document.querySelector('#hint');
 const zoneNames={madrid:'Madrid',toledo:'Toledo',guadalajara:'Guadalajara'};
 const guidance={
@@ -14,23 +15,31 @@ const guidance={
  otro:'Describe qué quieres resolver, sin incluir datos privados.'
 };
 function updateHint(){hint.textContent=guidance[form.elements.servicio.value]??'';}
+function clearSummary(){output.hidden=true;summary.value='';status.textContent='';}
 function applyHash(){
  const match=location.hash.match(/^#consulta\?(.+)$/);
  if(!match)return;
  const params=new URLSearchParams(match[1]);
- if(params.get('tipo')==='comunidad') form.elements.tipo.value='comunidad';
  const zone=params.get('zona'),place=params.get('lugar'),service=params.get('servicio');
  if(Object.hasOwn(zoneNames,zone)){
+  const nextPlace=place?.slice(0,form.elements.pueblo.maxLength)??'';
+  if(form.elements.zona.value!==zone||(place&&form.elements.pueblo.value.trim()!==nextPlace)){
+   form.elements.detalle.value='';
+   form.elements.tipo.value='';
+   form.elements.servicio.value='';
+   form.elements.pueblo.value=nextPlace;
+  }
   form.elements.zona.value=zone;
-  if(place)form.elements.pueblo.value=place.slice(0,form.elements.pueblo.maxLength);
  }
+ if(params.get('tipo')==='comunidad') form.elements.tipo.value='comunidad';
  if(Object.hasOwn(guidance,service))form.elements.servicio.value=service;
+ clearSummary();
  updateHint();
  history.replaceState(null,'','#consulta');
  document.querySelector('#consulta').scrollIntoView();
 }
-form.addEventListener('change',updateHint);
-form.addEventListener('input',()=>{if(!output.hidden){output.hidden=true;status.textContent='';}});
+form.addEventListener('change',()=>{clearSummary();updateHint();});
+form.addEventListener('input',clearSummary);
 form.addEventListener('submit',e=>{
  e.preventDefault();
  const d=new FormData(form),s=form.elements.servicio,t=form.elements.tipo,v=d.get('pueblo').trim();
@@ -39,7 +48,16 @@ form.addEventListener('submit',e=>{
  status.textContent='';output.hidden=false;summary.focus();
 });
 document.querySelector('#copy').addEventListener('click',async()=>{
- try{await navigator.clipboard.writeText(summary.value);status.textContent='Resumen copiado.';}catch{summary.select();status.textContent='Texto seleccionado para copiar.';}
+ const current=summary.value;
+ if(output.hidden||!current)return;
+ try{await navigator.clipboard.writeText(current);if(!output.hidden&&summary.value===current)status.textContent='Resumen copiado.';}
+ catch{if(!output.hidden&&summary.value===current){summary.select();status.textContent='Texto seleccionado para copiar.';}}
+});
+share?.addEventListener('click',()=>{
+ if(output.hidden||!summary.value)return;
+ const url=new URL(share.dataset.destino);
+ url.searchParams.set('text','Hola, os escribo desde Antenista Centro.\n'+summary.value);
+ location.assign(url.href);
 });
 form.hidden=false;
 applyHash();
